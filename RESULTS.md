@@ -60,3 +60,7 @@ The run built six modules and reported 59 axiom-clean theorem declarations. By m
 
 ## Correction 2026-12-18
 The earlier statement that the nontrivial Jordan block sits at the eigenvalues +-1 only was incomplete. Exact rational Jordan decomposition over all cyclotomic factors shows a staircase of block sizes max(1, min(v_3(c)+1, a) - i) at levels i (CONJECTURE, a<=4, 23 cases; see the Jordan chapter section 7). The proved part is unchanged.
+
+
+## Complete Jordan decomposition 2026-12-18
+Hand proof (unreviewed, depends on a classical Gauss-sum fact cited from memory) of the complete cyclotomic Jordan decomposition for the 3-adic operator, via multiplicative characters inside Fourier levels, normalised Ramanujan sums, and a conductor argument excluding indirect resonant paths: mathematics/spectral/RAMANUJAN-SUMS-AND-THE-JORDAN-GEOMETRY-OF-ARITHMETIC-TRANSFER-OPERATORS-2026-12-18.md. Status PROVED_INFORMAL_UNCHECKED; supersedes the conjecture. Odd primes: OPEN. Lean: not started. Lean run 2 (50384804711): PhaseV.PrimeResonance failed (comment error, fixed locally, not re-run); six other drafts compiled, no axiom audit.

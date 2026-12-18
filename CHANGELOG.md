@@ -17,3 +17,6 @@
 
 ## 2026-12-18d
 - This repository's own Lean run 50383519557 recorded (21 axiom-clean; CollatzMap and PermutationObstruction compiled, no axiom audit). check_slu: COMPILED_NO_AXIOM_AUDIT status, computational_evidence field, regression tests. Complete cyclotomic Jordan decomposition and corrected block pattern.
+
+## 2026-12-18e
+- Run #2 receipts; PrimeResonance comment fix; workflow now reports failed draft builds (pipefail, summary, annotation); Ramanujan/Jordan chapter, 12 SLU records, coupling and mod-p experiments.

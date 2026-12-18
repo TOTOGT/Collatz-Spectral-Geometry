@@ -1,0 +1,27 @@
+a=3 c=1: v3=0; pairs checked 120, nonzero couplings 80, mismatches 0
+a=3 c=2: v3=0; pairs checked 120, nonzero couplings 80, mismatches 0
+a=3 c=3: v3=1; pairs checked 120, nonzero couplings 28, mismatches 0
+a=3 c=6: v3=1; pairs checked 120, nonzero couplings 28, mismatches 0
+a=3 c=9: v3=2; pairs checked 120, nonzero couplings 14, mismatches 0
+a=3 c=18: v3=2; pairs checked 120, nonzero couplings 14, mismatches 0
+a=3 c=27: v3=inf; pairs checked 120, nonzero couplings 8, mismatches 0
+a=3 c=0: v3=inf; pairs checked 120, nonzero couplings 8, mismatches 0
+a=3 c=-3: v3=1; pairs checked 120, nonzero couplings 28, mismatches 0
+a=3 c=4: v3=0; pairs checked 120, nonzero couplings 80, mismatches 0
+a=4 c=1: v3=0; pairs checked 1092, nonzero couplings 728, mismatches 0
+a=4 c=3: v3=1; pairs checked 1092, nonzero couplings 244, mismatches 0
+a=4 c=9: v3=2; pairs checked 1092, nonzero couplings 86, mismatches 0
+a=4 c=27: v3=3; pairs checked 1092, nonzero couplings 44, mismatches 0
+a=4 c=0: v3=inf; pairs checked 1092, nonzero couplings 26, mismatches 0
+a=4 c=5: v3=0; pairs checked 1092, nonzero couplings 728, mismatches 0
+a=4 c=-9: v3=2; pairs checked 1092, nonzero couplings 86, mismatches 0
+a=4 c=18: v3=2; pairs checked 1092, nonzero couplings 86, mismatches 0
+a=5 c=1: v3=0; pairs checked 9840, nonzero couplings 6560, mismatches 0
+a=5 c=3: v3=1; pairs checked 9840, nonzero couplings 2188, mismatches 0
+a=5 c=9: v3=2; pairs checked 9840, nonzero couplings 734, mismatches 0
+a=5 c=27: v3=3; pairs checked 9840, nonzero couplings 260, mismatches 0
+a=5 c=81: v3=4; pairs checked 9840, nonzero couplings 134, mismatches 0
+a=5 c=0: v3=inf; pairs checked 9840, nonzero couplings 80, mismatches 0
+a=5 c=7: v3=0; pairs checked 9840, nonzero couplings 6560, mismatches 0
+a=5 c=-27: v3=3; pairs checked 9840, nonzero couplings 260, mismatches 0
+total mismatches 0

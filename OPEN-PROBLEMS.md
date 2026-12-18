@@ -25,3 +25,7 @@ Ordered roughly by how much they would change the programme.
 
 ## Correction 2026-12-18
 The earlier statement that the nontrivial Jordan block sits at the eigenvalues +-1 only was incomplete. Exact rational Jordan decomposition over all cyclotomic factors shows a staircase of block sizes max(1, min(v_3(c)+1, a) - i) at levels i (CONJECTURE, a<=4, 23 cases; see the Jordan chapter section 7). The proved part is unchanged.
+
+
+## Update 2026-12-18
+The 3-adic Jordan block pattern now has a hand proof (see RESULTS.md); remaining: independent review, verification of the classical Gauss-sum input, Lean formalization, odd primes, exact checks beyond a=4 (only mod-p corroboration at a=5 and part of a=6).

@@ -65,11 +65,30 @@ jobs:
           curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
           sh elan-init.sh -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
-      - working-directory: lean/ci
+      - id: build
+        continue-on-error: true
+        working-directory: lean/ci
         run: |
+          set -o pipefail
           lake update
           lake exe cache get || echo "cache unavailable"
           lake build CollatzDrafts 2>&1 | tee ../../draft-build.log
+      - name: Report draft results (compilation only, no axiom audit)
+        if: always()
+        run: |
+          {
+            echo "## Draft modules: compilation status (NOT axiom-audited)"
+            if grep -q "^✖" draft-build.log 2>/dev/null; then
+              echo "**FAILED draft modules:**"; grep "^✖" draft-build.log | sed 's/^/- /'
+              grep -E "^error: " draft-build.log | head -20 | sed 's/^/    /'
+            else
+              echo "No failed targets in the log."
+            fi
+            echo; echo "Built: "; grep -E "^(✔|⚠) " draft-build.log | sed 's/^/- /'
+            echo; echo "A green workflow does not mean the drafts compile: this job is allowed to fail. Check this summary."
+          } >> "$GITHUB_STEP_SUMMARY"
+          grep "^✖" draft-build.log 2>/dev/null | sed 's/^✖ \[[0-9/]*\] Building \([^ ]*\).*/::error title=Lean draft failed::\1 did not compile/' || true
+          if [ "${{ steps.build.outcome }}" != "success" ]; then echo "::error title=Lean drafts job::draft build FAILED (see summary)"; exit 1; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: lean-draft-log, path: draft-build.log, retention-days: 30 }

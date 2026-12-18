@@ -1,0 +1,16 @@
+a=5 c=1 p=1048573: kernel-dimension comparisons 20, differences 0
+a=5 c=1 p=1048571: kernel-dimension comparisons 20, differences 0
+a=5 c=3 p=1048573: kernel-dimension comparisons 22, differences 0
+a=5 c=3 p=1048571: kernel-dimension comparisons 22, differences 0
+a=5 c=9 p=1048573: kernel-dimension comparisons 26, differences 0
+a=5 c=9 p=1048571: kernel-dimension comparisons 26, differences 0
+a=5 c=27 p=1048573: kernel-dimension comparisons 32, differences 0
+a=5 c=27 p=1048571: kernel-dimension comparisons 32, differences 0
+a=5 c=81 p=1048573: kernel-dimension comparisons 40, differences 0
+a=5 c=81 p=1048571: kernel-dimension comparisons 40, differences 0
+a=5 c=0 p=1048573: kernel-dimension comparisons 40, differences 0
+a=5 c=0 p=1048571: kernel-dimension comparisons 40, differences 0
+a=6 c=1 p=1048573: kernel-dimension comparisons 24, differences 0
+a=6 c=1 p=1048571: kernel-dimension comparisons 24, differences 0
+a=6 c=3 p=1048573: kernel-dimension comparisons 26, differences 0
+# run stopped by hand (too slow) after a=6 c=3 p=1048573; remaining a=6 cases NOT run
