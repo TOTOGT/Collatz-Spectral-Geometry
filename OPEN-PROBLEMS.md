@@ -29,3 +29,6 @@ The earlier statement that the nontrivial Jordan block sits at the eigenvalues +
 
 ## Update 2026-12-18
 The 3-adic Jordan block pattern now has a hand proof (see RESULTS.md); remaining: independent review, verification of the classical Gauss-sum input, Lean formalization, odd primes, exact checks beyond a=4 (only mod-p corroboration at a=5 and part of a=6).
+
+## Reconciliation addendum 2026-12-18 (baseline 8a0e03d)
+Open now, in priority order: (1) independent review of the Jordan proof (steps 10-18); (2) Lean: modules 2-7 of lean/PLAN-ramanujan-jordan.md, the Jordan classification being the primary target; (3) odd-prime selection rule, then odd-prime Jordan classification (open on paper; Wieferich-type levels); (4) uniform obstruction to nontrivial positive cycles of primitive parity words (b=1); (5) exact checks beyond a=4; (6) statement-correspondence review of the 21 gated declarations. Closed since the older lines above: the block-size conjecture (now hand-proved, unreviewed), the units-class question for 3 not dividing c.

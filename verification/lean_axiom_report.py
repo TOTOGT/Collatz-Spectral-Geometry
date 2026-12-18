@@ -45,7 +45,7 @@ def scan(path):
 def gen(src,out,mods):
     os.makedirs(out,exist_ok=True); alld=[];viol=[]
     for m in mods:
-        raw,d,v=scan(os.path.join(src,m+".lean")); alld+=d; viol+=v
+        raw,d,v=scan(os.path.join(src,m.replace(".","/")+".lean")); alld+=d; viol+=v
     # vacuity flag from statement head (single line only)
     for d in alld:
         d["vacuity_flag"]= d["class"]=="THEOREM" and bool(re.search(r"\bTrue\b",d["head"]))
@@ -82,7 +82,7 @@ def check(src,out,outfile,tcfile,mods):
     errlines=[l for l in text.split("\n") if re.search(r"\berror\b",l)]
     if errlines: errs.append(f"compiler output contains {len(errlines)} error line(s)")
     receipt=dict(created_utc=datetime.datetime.utcnow().isoformat()+"Z",toolchain=open(tcfile).read().strip(),
-        sources={m:sha(os.path.join(src,m+".lean")) for m in mods},compiler_output_sha256=hashlib.sha256(text.encode()).hexdigest(),
+        sources={m:sha(os.path.join(src,m.replace(".","/")+".lean")) for m in mods},compiler_output_sha256=hashlib.sha256(text.encode()).hexdigest(),
         approved_axioms=sorted(APPROVED),declarations=rows,errors=errs,
         summary=dict(theorems_axiom_clean=sum(r["verdict"]=="KERNEL_ACCEPTED_AXIOM_CLEAN" for r in rows),statement_only=sum(r["verdict"]=="STATEMENT_ONLY" for r in rows),errors=len(errs)),
         disclaimer="KERNEL_ACCEPTED_AXIOM_CLEAN means the kernel accepted the declaration using only approved axioms. It does not establish that the statement matches its name or docstring.")

@@ -92,3 +92,22 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: lean-draft-log, path: draft-build.log, retention-days: 30 }
+      - name: Axiom audit of RamanujanJordan drafts (non-gating, per module)
+        if: always()
+        continue-on-error: true
+        run: |
+          mkdir -p receipts/draft-audit
+          {
+            echo; echo "## Draft axiom audit (per module; only modules that compiled can be reported; kernel-accepted is not statement-corresponds)"
+          } >> "$GITHUB_STEP_SUMMARY"
+          for m in RamanujanJordan.CharacterOrthogonality RamanujanJordan.PrimePowerFibres RamanujanJordan.RamanujanSum RamanujanJordan.PrimitiveGaussSum; do
+            d=receipts/draft-audit/$m; mkdir -p $d
+            python3 verification/lean_axiom_report.py gen lean $d $m || true
+            (cd lean/ci && lake env lean ../../$d/AxiomReport.lean) > $d/axioms.txt 2>&1 || true
+            if python3 verification/lean_axiom_report.py check lean $d $d/axioms.txt lean/ci/lean-toolchain $m > $d/check.txt 2>&1; then r=CLEAN; else r=NOT_CLEAN; fi
+            echo "- $m: $r: $(head -1 $d/check.txt)" >> "$GITHUB_STEP_SUMMARY"
+            grep ERROR $d/check.txt | sed 's/^/    /' >> "$GITHUB_STEP_SUMMARY" || true
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: draft-audit-receipts, path: receipts/draft-audit, retention-days: 90 }

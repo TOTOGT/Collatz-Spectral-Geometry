@@ -1,4 +1,4 @@
-# Lean plan: Ramanujan sums and the Jordan classification (NOT STARTED; no Lean written, nothing compiled)
+# Lean plan: Ramanujan sums and the Jordan classification (IN PROGRESS: items 1 compiled in CI run #6; items 2-4 first drafts written, untested; items 5-7 not started)
 
 Order and statements (finite sums over ZMod, Complex.exp; hypotheses explicit):
 1. CharacterOrthogonality: for a Dirichlet/multiplicative character theta of (ZMod n)^x, sum over units of theta = card if theta=1, else 0. (Check Mathlib's MulChar sum lemmas before writing.)
@@ -9,4 +9,4 @@ Order and statements (finite sums over ZMod, Complex.exp; hypotheses explicit):
 6. ResonantChain: a weighted lowering chain with link l->l-1 nonzero iff l<=m has Jordan type one block of size (m-l0+1) plus size-1 blocks. Pure linear algebra.
 7. JordanClassification: assembles the Riesz-projector argument; depends on the corrected proof of steps 12-17, which is under correction.
 Odd primes: develop the selection rule (items 1-5 with p in place of 3) separately; the Jordan classification for odd primes stays an open mathematical problem and gets no Lean target until it is solved on paper.
-Status: item 1 has an UNTESTED DRAFT (lean/RamanujanJordan/CharacterOrthogonality.lean, wrappers over Mathlib, first CI run pending); items 2-7 NOT STARTED. Receipts will come only from lean-verify runs in this repository.
+Status: item 1 (CharacterOrthogonality) COMPILED in lean-verify run #6 (commit 8a0e03d), no axiom audit recorded in a receipt yet. Items 2-4 (PrimePowerFibres: cube-root sum and block splitting only; RamanujanSum: definition, case q|c proved, prime-power values stated as a Prop; PrimitiveGaussSum: two wrappers over Mathlib) are UNTESTED DRAFTS awaiting their first CI run. Items 5-7 NOT STARTED. A non-gating per-module axiom audit step now exists in the drafts job. Receipts will come only from lean-verify runs in this repository.
