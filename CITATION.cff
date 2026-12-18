@@ -7,7 +7,7 @@ authors:
     given-names: "Pablo"
     orcid: "https://orcid.org/0009-0000-6496-2186"
     affiliation: "dm3-lab, G6 LLC"
-repository-code: "https://github.com/TOTOGT/Collatz"
+repository-code: "https://github.com/TOTOGT/Collatz-Spectral-Geometry"
 date-released: "2026-12-19"
 keywords:
   - Collatz conjecture
