@@ -14,3 +14,9 @@ Verified = the primary page was opened and the title, authors and abstract read 
 | "Lau" (named in the research directive as a relevant author) | NOT VERIFIED: no Collatz work by an author of that name was found in any source opened. The only occurrence in the preservation corpus is in the reference list of an unrelated paper (Charton, Hong, Lau, Ono, ...). | no attribution is made; to be checked against a primary source before any is |
 
 Lean and Mathlib are the work of their authors and are used under their licences. The Ramanujan sum and Chinese remainder arguments are classical. Tao's work and the Lagarias survey are the reference points for what is known; this repository claims no result beyond them except where RESULTS.md says so, with its status.
+
+## Separate engineering reference (PDE programme, not part of the Collatz mathematics)
+
+| Work | Status of the check | Use |
+|---|---|---|
+| Philip Mocz, Noether (github.com/pmocz/noether) | NOT OPENED by the preparing environment. A relayed description says it contains a neural flux limiter with formally established positivity, monotonicity and a causal flux bound, and a quantified miss of the intended diffusion limit. That description is unverified here. | possible engineering reference for the heat-equation programme; no Collatz result depends on it; no neural-network work is planned in this repository |
