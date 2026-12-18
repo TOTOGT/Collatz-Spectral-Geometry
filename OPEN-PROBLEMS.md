@@ -21,3 +21,7 @@ Ordered roughly by how much they would change the programme.
 
 ## Phase V addendum 2026-12-19
 - Parity-word matrices, cycle closure, prime-resonance obstruction (restatement of D not dividing C), rotation invariance, and automatic admissibility lemma: hand proofs, see mathematics/arithmetic/PRIME-RESONANCE-AND-THE-ARITHMETIC-GEOMETRY-OF-PERIODIC-ORBITS-2026-12-19.md. Lean drafts lean/PhaseV UNTESTED. Uniform obstruction for every primitive word is OPEN (equivalent to no nontrivial positive cycles).
+
+
+## Correction 2026-12-18
+The earlier statement that the nontrivial Jordan block sits at the eigenvalues +-1 only was incomplete. Exact rational Jordan decomposition over all cyclotomic factors shows a staircase of block sizes max(1, min(v_3(c)+1, a) - i) at levels i (CONJECTURE, a<=4, 23 cases; see the Jordan chapter section 7). The proved part is unchanged.

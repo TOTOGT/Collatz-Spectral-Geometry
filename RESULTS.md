@@ -27,7 +27,7 @@ Status vocabulary (kept separate, never merged): **PROVED-HAND** (derived and re
 |---|---|---|
 | Collatz-460 exclusion | for 0<=L<=460, 0<=D<=1209 the sufficient-weight hypothesis cannot hold (reciprocal sum exceeds 1e-8) | COMPUTED; not Lean verified; about one sufficient test, not convergence |
 | Exclusion boundary and ten continuation certificates | exact-arithmetic certificates, generalised boundary | COMPUTED; certificates in `certificates/` |
-| Permutation obstruction | unit-slope affine maps and their compositions are bijections, so coprime moduli cannot independently remove parity words | PROVED-HAND; Lean draft `PermutationObstruction.lean` NOT in any CI run |
+| Permutation obstruction | unit-slope affine maps and their compositions are bijections, so coprime moduli cannot independently remove parity words | PROVED-HAND; Lean draft `PermutationObstruction.lean` COMPILED in this repository's run 50383519557 (no axiom audit) |
 | Ternary image-size / three-adic contraction | image cosets and cardinalities of the odd branch modulo 3^k | PROVED-HAND with exact checks |
 | Inverse-tree enumeration, transfer matrices | landing distributions to depth 72 | COMPUTED; mean-field statements labelled heuristic |
 | Terminal-residue mechanism | the terminal ternary residue is a unit; suffix identity | PROVED-HAND (elementary) |
@@ -44,7 +44,9 @@ Status vocabulary (kept separate, never merged): **PROVED-HAND** (derived and re
 
 ## C. Lean accounting (run 50346003132, commit 19d9232, Lean/Mathlib v4.32.0)
 
-The run built six modules and reported 59 axiom-clean theorem declarations. By module: BiasTheorem 10, BiasTheorem16 4, NodalObstruction 7 (**21 Collatz-related**); ThinMatDecoder 19, ThinMat (shared) 15, ThinMatCode 4 (**38 unrelated**, not counted here). The records are `slu/slu-records-lean-kernel-receipt-5-collatz-modules-2026-12-18.jsonl`. Statement-to-name correspondence has not been reviewed for any of the 21. PermutationObstruction.lean was not part of that run. No module of the new list in `lean/README.md` has been compiled.
+The run built six modules and reported 59 axiom-clean theorem declarations. By module: BiasTheorem 10, BiasTheorem16 4, NodalObstruction 7 (**21 Collatz-related**); ThinMatDecoder 19, ThinMat (shared) 15, ThinMatCode 4 (**38 unrelated**, not counted here). The records are `slu/slu-records-lean-kernel-receipt-5-collatz-modules-2026-12-18.jsonl`. Statement-to-name correspondence has not been reviewed for any of the 21. PermutationObstruction.lean was not part of that run.
+
+**This repository's own run (50383519557, commit 3e54e7d):** the same three gated modules rebuilt and 21 theorems are axiom-clean (0 statement-only, 0 errors); `Collatz.CollatzMap` and `PermutationObstruction` built in the ungated drafts job, status COMPILED_NO_AXIOM_AUDIT. See `verification/CI-RECEIPT-this-repository-run-1-50383519557-2026-12-18.md`. The newer drafts (JordanWitness, PhaseV/*) have not run yet.
 
 
 ## Addendum 2026-12-19
@@ -54,3 +56,7 @@ The run built six modules and reported 59 axiom-clean theorem declarations. By m
 
 ## Phase V addendum 2026-12-19
 - Parity-word matrices, cycle closure, prime-resonance obstruction (restatement of D not dividing C), rotation invariance, and automatic admissibility lemma: hand proofs, see mathematics/arithmetic/PRIME-RESONANCE-AND-THE-ARITHMETIC-GEOMETRY-OF-PERIODIC-ORBITS-2026-12-19.md. Lean drafts lean/PhaseV UNTESTED. Uniform obstruction for every primitive word is OPEN (equivalent to no nontrivial positive cycles).
+
+
+## Correction 2026-12-18
+The earlier statement that the nontrivial Jordan block sits at the eigenvalues +-1 only was incomplete. Exact rational Jordan decomposition over all cyclotomic factors shows a staircase of block sizes max(1, min(v_3(c)+1, a) - i) at levels i (CONJECTURE, a<=4, 23 cases; see the Jordan chapter section 7). The proved part is unchanged.

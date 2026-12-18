@@ -1,0 +1,16 @@
+a=2 c=1: multiplicities {x-2:1, Phi_1:2, Phi_2:2, Phi_3:1, Phi_6:1}; nontrivial blocks none
+a=2 c=2: multiplicities {x-2:1, Phi_1:2, Phi_2:2, Phi_3:1, Phi_6:1}; nontrivial blocks none
+a=2 c=3: multiplicities {x-2:1, Phi_1:2, Phi_2:2, Phi_3:1, Phi_6:1}; nontrivial blocks {'Phi_1': (2, [2]), 'Phi_2': (2, [2])}
+a=2 c=6: multiplicities {x-2:1, Phi_1:2, Phi_2:2, Phi_3:1, Phi_6:1}; nontrivial blocks {'Phi_1': (2, [2]), 'Phi_2': (2, [2])}
+a=2 c=9: multiplicities {x-2:1, Phi_1:2, Phi_2:2, Phi_3:1, Phi_6:1}; nontrivial blocks {'Phi_1': (2, [2]), 'Phi_2': (2, [2])}
+a=2 c=27: multiplicities {x-2:1, Phi_1:2, Phi_2:2, Phi_3:1, Phi_6:1}; nontrivial blocks {'Phi_1': (2, [2]), 'Phi_2': (2, [2])}
+a=3 c=1: multiplicities {x-2:1, Phi_1:3, Phi_2:3, Phi_3:2, Phi_6:2, Phi_9:1, Phi_18:1}; nontrivial blocks none
+a=3 c=2: multiplicities {x-2:1, Phi_1:3, Phi_2:3, Phi_3:2, Phi_6:2, Phi_9:1, Phi_18:1}; nontrivial blocks none
+a=3 c=3: multiplicities {x-2:1, Phi_1:3, Phi_2:3, Phi_3:2, Phi_6:2, Phi_9:1, Phi_18:1}; nontrivial blocks {'Phi_1': (3, [2, 1]), 'Phi_2': (3, [2, 1])}
+a=3 c=6: multiplicities {x-2:1, Phi_1:3, Phi_2:3, Phi_3:2, Phi_6:2, Phi_9:1, Phi_18:1}; nontrivial blocks {'Phi_1': (3, [2, 1]), 'Phi_2': (3, [2, 1])}
+a=3 c=9: multiplicities {x-2:1, Phi_1:3, Phi_2:3, Phi_3:2, Phi_6:2, Phi_9:1, Phi_18:1}; nontrivial blocks {'Phi_1': (3, [3]), 'Phi_2': (3, [3]), 'Phi_3': (2, [2]), 'Phi_6': (2, [2])}
+a=3 c=27: multiplicities {x-2:1, Phi_1:3, Phi_2:3, Phi_3:2, Phi_6:2, Phi_9:1, Phi_18:1}; nontrivial blocks {'Phi_1': (3, [3]), 'Phi_2': (3, [3]), 'Phi_3': (2, [2]), 'Phi_6': (2, [2])}
+a=4 c=1: multiplicities {x-2:1, Phi_1:4, Phi_2:4, Phi_3:3, Phi_6:3, Phi_9:2, Phi_18:2, Phi_27:1, Phi_54:1}; nontrivial blocks none
+a=4 c=3: multiplicities {x-2:1, Phi_1:4, Phi_2:4, Phi_3:3, Phi_6:3, Phi_9:2, Phi_18:2, Phi_27:1, Phi_54:1}; nontrivial blocks {'Phi_1': (4, [2, 1, 1]), 'Phi_2': (4, [2, 1, 1])}
+a=4 c=9: multiplicities {x-2:1, Phi_1:4, Phi_2:4, Phi_3:3, Phi_6:3, Phi_9:2, Phi_18:2, Phi_27:1, Phi_54:1}; nontrivial blocks {'Phi_1': (4, [3, 1]), 'Phi_2': (4, [3, 1]), 'Phi_3': (3, [2, 1]), 'Phi_6': (3, [2, 1])}
+a=4 c=27: multiplicities {x-2:1, Phi_1:4, Phi_2:4, Phi_3:3, Phi_6:3, Phi_9:2, Phi_18:2, Phi_27:1, Phi_54:1}; nontrivial blocks {'Phi_1': (4, [4]), 'Phi_2': (4, [4]), 'Phi_3': (3, [3]), 'Phi_6': (3, [3]), 'Phi_9': (2, [2]), 'Phi_18': (2, [2])}

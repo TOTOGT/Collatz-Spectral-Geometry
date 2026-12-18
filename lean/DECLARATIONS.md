@@ -28,3 +28,7 @@ Scope, precisely: the Lean kernel accepted each declaration below and its axiom 
 | NodalObstruction.hyp_81 | NodalObstruction | propext, Classical.choice, Quot.sound | NOT DONE | NOT DONE |
 
 Counts: BiasTheorem 10, BiasTheorem16 4, NodalObstruction 7, total 21.
+
+
+## Update 2026-12-18: receipt of this repository
+Run 50383519557 (commit 3e54e7d) of this repository confirms the same 21 declarations axiom-clean (20 on propext, Classical.choice, Quot.sound; BiasTheorem16.cert10 on propext only). The inherited receipt is retained. Correspondence and independent review remain NOT DONE.

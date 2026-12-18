@@ -14,3 +14,6 @@
 
 ## 2026-12-19c
 - Phase V: prime resonance chapter, experiments/phase_v_prime_resonance.py, lean/PhaseV drafts (untested), 8 SLU records. Lakefile drafts library extended.
+
+## 2026-12-18d
+- This repository's own Lean run 50383519557 recorded (21 axiom-clean; CollatzMap and PermutationObstruction compiled, no axiom audit). check_slu: COMPILED_NO_AXIOM_AUDIT status, computational_evidence field, regression tests. Complete cyclotomic Jordan decomposition and corrected block pattern.

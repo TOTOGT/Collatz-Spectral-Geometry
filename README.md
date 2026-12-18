@@ -103,7 +103,7 @@ See [OPEN-PROBLEMS.md](OPEN-PROBLEMS.md). The main ones: bridge the exact densit
 
 ## 11. Lean formalization and reproducibility
 
-Pinned toolchain: Lean v4.32.0 with Mathlib v4.32.0 ([lean/ci](lean/ci)). Receipts of the preservation repository's run are in [verification/](verification/). A CI workflow for this repository is in `.github/workflows/lean-verify.yml`; it has **not yet run here**, so this repository has no receipt of its own. The planned module list and status is in [lean/README.md](lean/README.md); all planned new modules are NOT STARTED except a small untested draft, `lean/Collatz/CollatzMap.lean`.
+Pinned toolchain: Lean v4.32.0 with Mathlib v4.32.0 ([lean/ci](lean/ci)). Receipts of the preservation repository's run are in [verification/](verification/). A CI workflow for this repository is in `.github/workflows/lean-verify.yml`; its first run (50383519557, commit 3e54e7d) succeeded: 21 theorems axiom-clean, plus two draft modules that compile without an axiom audit; see `verification/CI-RECEIPT-this-repository-run-1-50383519557-2026-12-18.md`. The planned module list and status is in [lean/README.md](lean/README.md); all other planned modules are NOT STARTED or untested drafts (`lean/PhaseV/`, `lean/Collatz/JordanWitness.lean`).
 
 Python checks (exact integer arithmetic, no external services): scripts and logs are in [experiments/](experiments/), with parameters stated in each header. Validate the records with `python3 phat/check_slu.py`. Large generated arrays are not stored; `experiments/` contains the generators and `verification/MANIFEST.sha256` records hashes.
 

@@ -37,3 +37,21 @@ Caveat: for 3 | c the odd branch from a unit lands on a multiple of 3 and the pi
 ## 6. Why the two theorems are complementary
 
 Cubic cancellation: when the three lifts add as 1+w+w^2 = 0, Q^L f - f is constant, so every generalized eigenspace collapses. When 3 | c the three terms add to 3, the cancellation fails, and Theorem J exhibits the surviving Jordan vector. The condition 3 does not divide c is therefore sharp for diagonalizability at a >= 2 (the "if" by Theorem C, the "only if" by Theorem J).
+
+
+## 7. Correction (2026-12-18) and the complete cyclotomic Jordan decomposition
+
+Correction. Section 4 above says there is one nontrivial block, at the eigenvalues +-1 only. That was read from a computation that only looked at lambda = +-1. The full computation below shows nontrivial blocks at other roots of unity as soon as v_3(c) >= 2. Section 4 is kept as written (historical record) and is superseded by this section.
+
+Method (`experiments/jordan_cyclotomic_decomposition.py`, log beside it). Q is an integer matrix. Its characteristic polynomial factors over Q as (x-2) times the cyclotomic polynomials Phi_d, d | 2*3^(a-1) (every divisor is 3^i or 2*3^i). For each irreducible factor g, n_k = dim ker g(Q)^k is computed exactly (Bareiss rank over the integers); the number of g-blocks of size >= k is (n_k - n_{k-1}) / deg g. This is the rational Jordan decomposition: a Phi_d-block of size s corresponds to s equal-size Jordan blocks over Q-bar at each primitive d-th root of unity.
+
+Exact results, a <= 4 (all verified decompositions sum to dimension 3^a):
+- 3 does not divide c: no nontrivial block anywhere (diagonalizable, as cubic cancellation says).
+- c = 3 (v=1): a nontrivial block of size 2 at Phi_1 and Phi_2 only (a=2,3,4; remaining blocks size 1).
+- c = 9 (v=2): size 2 at a=2; size 3 at Phi_1,Phi_2 and size 2 at Phi_3,Phi_6 for a=3; a=4: [3,1] at Phi_1,Phi_2 and [2,1] at Phi_3,Phi_6.
+- c = 27 (v=3): a=4: [4] at Phi_1,Phi_2; [3] at Phi_3,Phi_6; [2] at Phi_9,Phi_18.
+- The eigenvalue 2 (factor x-2) is always a simple block.
+
+Conjecture (CONJECTURE_OPEN; exact data only): let v = v_3(c), with v = a if 3^a divides c. For each level i = 0..a-1 the factors Phi_{3^i} and Phi_{2*3^i} each have exactly one Jordan block of size s_i = max(1, min(v+1, a) - i) and all their other blocks have size 1. Equivalently the minimal polynomial of Q is (x-2) * product over i of Phi_{3^i}^{s_i} Phi_{2*3^i}^{s_i}. Checked against 23 (a, c) cases, a in {2,3,4}, including c = 0, 81, negative c (`experiments/jordan_cyclotomic_formula_check.py`, 0 mismatches). It is NOT proved. What is proved (section 2, 3): for 3 | c and a >= 2 the block at Phi_1 has size at least 2.
+
+Meaning. Cubic cancellation says the three lifted terms cancel (1 + w + w^2 = 0), so all blocks have size 1. When 3^v divides c the cancellation fails for v levels of the 3-adic filtration at once, and the conjectured block size at level i falls by one per level, a staircase in (v, i, a).
