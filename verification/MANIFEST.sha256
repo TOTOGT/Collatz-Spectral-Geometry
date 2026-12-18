@@ -126,7 +126,7 @@ fa1c1006f7c8350ed0d5b610e996bafeda451bf4a8412500c05bb8013a8eb079  ./lean/BiasThe
 647c59f6db0df4ddbf1ef59839fd85b8b1b3cfe5eda59da57c5a8cf2ce179fed  ./lean/Collatz/JordanWitness.lean
 9e59a64317399bd63d427c64c2706b2748c135b9033cdff87753ea7145138734  ./lean/DECLARATIONS.md
 36afcba8b1075197ed2484de0b2342fda5779d938936d7fad31e7b6c5bcca5aa  ./lean/NodalObstruction.lean
-15c897ca7573d2678895dc1efc266a6afe38ddbd60855d961b1eb3247bc02609  ./lean/PLAN-ramanujan-jordan.md
+a1631d79f38aad44f1fe434034a3f8db68a5865201cf8bb9a390ecbb2195dc5f  ./lean/PLAN-ramanujan-jordan.md
 638de573261e704cfdb6dae59a03845e0ffae53ab98a3f2db182f95a8c6134dd  ./lean/PermutationObstruction.lean
 1f50b7a036892bf85cf755f1ba67d9419497a4c97dd03d51ca0d4743c8fbaf9b  ./lean/PhaseV/ArithmeticZeroSets.lean
 b8a66d79e134940e4979d99f6219adbf12afa4db6c6f4cce65dd0db46fb44722  ./lean/PhaseV/CycleClosure.lean
@@ -135,7 +135,8 @@ b8a66d79e134940e4979d99f6219adbf12afa4db6c6f4cce65dd0db46fb44722  ./lean/PhaseV/
 e9dd4684df5c9f2136b3e63cecb41317c349d0d4617ecddbf7685c7d4744b574  ./lean/PhaseV/PrimeResonance.lean
 f57653df849215df7c911caf60939665f3e9c0eba9ba75d7ca97824153b3dc30  ./lean/PhaseV/RotationInvariance.lean
 b2bd827b50c8f43728c8c417f44c59a063a4a6e5f223ed042efcbf2c3fed4af6  ./lean/README.md
-32017c835f31a8bdc3eaf6b38e11114d14d25379e62ef1546eb0dc7dbdf33b84  ./lean/ci/lakefile.toml
+4c33350eda8feb96696963a23073ae69f1b79924f169c35bb6b249686c960b13  ./lean/RamanujanJordan/CharacterOrthogonality.lean
+f00c21d91028adbaf69e3bd939a2a075bc73be15677c29313bfd560c657161a9  ./lean/ci/lakefile.toml
 2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e  ./lean/ci/lean-toolchain
 6dee2f88f7b54c16a5eb24daea6e29d2dc9fca800a0804e3cc2df63d48baee42  ./mathematics/arithmetic/COLLATZ-460-AUDIT-2026-12-14.md
 cf27226aa099ca2cf3be331594c3bc6a65a531cfa473cba3a24dd3d68703a93f  ./mathematics/arithmetic/COLLATZ-CONTINUATIONS-AUDIT-2026-12-14.md

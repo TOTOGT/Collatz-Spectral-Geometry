@@ -9,4 +9,4 @@ Order and statements (finite sums over ZMod, Complex.exp; hypotheses explicit):
 6. ResonantChain: a weighted lowering chain with link l->l-1 nonzero iff l<=m has Jordan type one block of size (m-l0+1) plus size-1 blocks. Pure linear algebra.
 7. JordanClassification: assembles the Riesz-projector argument; depends on the corrected proof of steps 12-17, which is under correction.
 Odd primes: develop the selection rule (items 1-5 with p in place of 3) separately; the Jordan classification for odd primes stays an open mathematical problem and gets no Lean target until it is solved on paper.
-Status of every item: NOT STARTED. Receipts will come only from lean-verify runs in this repository.
+Status: item 1 has an UNTESTED DRAFT (lean/RamanujanJordan/CharacterOrthogonality.lean, wrappers over Mathlib, first CI run pending); items 2-7 NOT STARTED. Receipts will come only from lean-verify runs in this repository.
