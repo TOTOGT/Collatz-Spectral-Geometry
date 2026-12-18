@@ -50,3 +50,7 @@ The run built six modules and reported 59 axiom-clean theorem declarations. By m
 ## Addendum 2026-12-19
 - Units class: for 3 not dividing c the units form ONE closed communicating class by a short hand proof (2 is a primitive root mod 3^a), replacing 'checked a<=6, proof open'. See mathematics/spectral/COLLATZ-JORDAN-OBSTRUCTION-AND-UNITS-CLASS-2026-12-19.md. Hand proof only; Lean target.
 - Jordan obstruction: for every c with 3 | c and a>=2, Q is not diagonalizable (hand proof, exact finite checks; Lean draft UNTESTED). Block-size pattern min(v_3(c)+1,a) is a CONJECTURE from exact a<=4 data.
+
+
+## Phase V addendum 2026-12-19
+- Parity-word matrices, cycle closure, prime-resonance obstruction (restatement of D not dividing C), rotation invariance, and automatic admissibility lemma: hand proofs, see mathematics/arithmetic/PRIME-RESONANCE-AND-THE-ARITHMETIC-GEOMETRY-OF-PERIODIC-ORBITS-2026-12-19.md. Lean drafts lean/PhaseV UNTESTED. Uniform obstruction for every primitive word is OPEN (equivalent to no nontrivial positive cycles).

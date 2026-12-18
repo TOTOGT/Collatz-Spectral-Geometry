@@ -11,3 +11,6 @@
 
 ## 2026-12-19b
 - Jordan obstruction (3|c), units-class proof, SLU records, Lean witness draft (untested), NOTICE, Pages workflow (manual, not enabled), DECLARATIONS.md, privacy fix in public receipt, INVENTORY Zenodo addendum.
+
+## 2026-12-19c
+- Phase V: prime resonance chapter, experiments/phase_v_prime_resonance.py, lean/PhaseV drafts (untested), 8 SLU records. Lakefile drafts library extended.

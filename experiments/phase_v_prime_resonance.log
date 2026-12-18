@@ -1,0 +1,31 @@
+recurrence, closed form, matrix product agree (b=1,-1,3,5; n<=12)
+b=1: words tested 524286, D|C words 83, failures of 'D|C => genuine cycle with this word': 0
+b=-1: words tested 524286, D|C words 83, failures of 'D|C => genuine cycle with this word': 0
+b=3: words tested 524286, D|C words 83, failures of 'D|C => genuine cycle with this word': 0
+b=1: 13 periodic points found among |x|<=60; each has D*x=C
+b=-1: 13 periodic points found among |x|<=60; each has D*x=C
+b=3: 8 periodic points found among |x|<=60; each has D*x=C
+b=1: primitive cycles (n<=22): [('0', [0]), ('1', [-1]), ('01', [1, 2]), ('011', [-10, -7, -5]), ('00011110111', [-136, -91, -82, -68, -61, -55, -41, -37, -34, -25, -17])]
+b=-1: primitive cycles (n<=22): [('0', [0]), ('1', [1]), ('01', [-2, -1]), ('011', [5, 7, 10]), ('00011110111', [17, 25, 34, 37, 41, 55, 61, 68, 82, 91, 136])]
+b=3: primitive cycles (n<=22): [('0', [0]), ('1', [-3]), ('01', [3, 6]), ('011', [-30, -21, -15]), ('00011110111', [-408, -273, -246, -204, -183, -165, -123, -111, -102, -75, -51])]
+rotation relation / invariance failures: 0
+11100: D= 5 C= 19 mod5 matrix [[2, 4], [0, 2]]
+gcd(2^n-3^k,6)=1 for 1<=n,k<=39
+fixed-weight windows analysed: 95 ; total words with D|C: 14
+{'n': 6, 'k': 3, 'D': 37, 'N': 20, 'full_zero': 2, 'expected_if_uniform': 0.5405405405405406, 'factors': [37]}
+{'n': 8, 'k': 4, 'D': 175, 'N': 70, 'full_zero': 2, 'expected_if_uniform': 0.4, 'factors': [7, 25]}
+{'n': 10, 'k': 5, 'D': 781, 'N': 252, 'full_zero': 2, 'expected_if_uniform': 0.322663252240717, 'factors': [11, 71]}
+{'n': 12, 'k': 6, 'D': 3367, 'N': 924, 'full_zero': 2, 'expected_if_uniform': 0.27442827442827444, 'factors': [7, 13, 37]}
+{'n': 12, 'k': 7, 'D': 1909, 'N': 792, 'full_zero': 0, 'expected_if_uniform': 0.4148768988999476, 'factors': [23, 83]}
+{'n': 14, 'k': 7, 'D': 14197, 'N': 3432, 'full_zero': 2, 'expected_if_uniform': 0.24174121293230963, 'factors': [14197]}
+{'n': 15, 'k': 9, 'D': 13085, 'N': 5005, 'full_zero': 0, 'expected_if_uniform': 0.38249904470768054, 'factors': [5, 2617]}
+{'n': 16, 'k': 8, 'D': 58975, 'N': 12870, 'full_zero': 2, 'expected_if_uniform': 0.2182280627384485, 'factors': [7, 25, 337]}
+{'n': 18, 'k': 9, 'D': 242461, 'N': 48620, 'full_zero': 2, 'expected_if_uniform': 0.20052709507920863, 'factors': [37, 6553]}
+{'n': 18, 'k': 11, 'D': 84997, 'N': 31824, 'full_zero': 0, 'expected_if_uniform': 0.37441321458404414, 'factors': [11, 7727]}
+sum observed 14 sum uniform expectation 22.391
+single-prime-power zero sets with size>=20: 73
+components / size (mean) = 0.429
+observed density vs 1/q (mean ratio) = 1.343
+(n,k)=(14,8) q=11: zero set size 259, components observed 42, random-subset null mean components 4.0
+(n,k)=(16,9) q=45853: zero set size 0, components observed 0, random-subset null mean components 0.0
+(n,k)=(18,11) q=11: zero set size 2916, components observed 10, random-subset null mean components 3.1
