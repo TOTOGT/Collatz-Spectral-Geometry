@@ -1,14 +1,15 @@
 import Mathlib
 /-! UNTESTED DRAFT (module 4b), Steps 1-2 of GPT's proof that |G(1)|^2 = N for primitive chi and primitive e (hand proof audited by Claude: correct; chi primitive is used only in the shift identity, e primitive only in orthogonality).
-Proved here (if it compiles): sum over t of G(t) conj G(t) = N * sum over x of chi(x) conj chi(x), where G(t) = sum_x chi(x) e(t x), under the hypothesis `hc : conj (e z) = e (-z)` for all z.
+Proved here (if it compiles): sum over t of G(t) conj G(t) = N * sum over x of chi(x) conj chi(x), where G(t) = sum_x chi(x) e(t x), with conj (e z) = e (-z) derived from `AddChar.map_neg_eq_conj` (exists in Mathlib v4.32.0, Analysis/RCLike/Basic.lean, read 2026-12-18).
 That hypothesis holds for every complex additive character of a finite group (values are roots of unity); it is taken as a hypothesis here because the Mathlib route (`AddChar.starComp_apply`, needs `0 < ringChar`) was not checked.
 NOT written: Step 3 (use gauss_shift_primitive: G(t) = chi^{-1}(t) G(1)), the count sum_t |chi^{-1}(t)|^2 = phi(N) (needs |chi(u)| = 1 on units, zero off units), Step 4 (cancel phi(N) > 0). `PrimitiveGaussSumNorm` therefore remains a Prop only. -/
 open scoped ComplexConjugate
 namespace RamanujanJordan
 theorem sum_gauss_mul_conj {N : ℕ} [NeZero N] (e : AddChar (ZMod N) ℂ) (he : e.IsPrimitive)
-    (hc : ∀ z : ZMod N, conj (e z) = e (-z)) (χ : MulChar (ZMod N) ℂ) :
+    (χ : MulChar (ZMod N) ℂ) :
     ∑ t : ZMod N, (∑ x, χ x * e (t * x)) * conj (∑ x, χ x * e (t * x))
       = (N : ℂ) * ∑ x, χ x * conj (χ x) := by
+  have hc : ∀ z : ZMod N, conj (e z) = e (-z) := fun z => (AddChar.map_neg_eq_conj e z).symm
   have step : ∀ t : ZMod N, (∑ x, χ x * e (t * x)) * conj (∑ x, χ x * e (t * x))
       = ∑ x, ∑ y, χ x * conj (χ y) * e (t * (x - y)) := by
     intro t
