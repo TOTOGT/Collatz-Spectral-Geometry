@@ -8,3 +8,6 @@
 
 ## 2026-12-19, repository name
 - TOTOGT/Collatz already exists as an unrelated public fork (ratwolfzero/Collatz) and was left untouched. This repository is published as TOTOGT/Collatz-Spectral-Geometry. CITATION.cff updated accordingly.
+
+## 2026-12-19b
+- Jordan obstruction (3|c), units-class proof, SLU records, Lean witness draft (untested), NOTICE, Pages workflow (manual, not enabled), DECLARATIONS.md, privacy fix in public receipt, INVENTORY Zenodo addendum.

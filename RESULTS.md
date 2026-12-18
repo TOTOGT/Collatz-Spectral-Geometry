@@ -45,3 +45,8 @@ Status vocabulary (kept separate, never merged): **PROVED-HAND** (derived and re
 ## C. Lean accounting (run 50346003132, commit 19d9232, Lean/Mathlib v4.32.0)
 
 The run built six modules and reported 59 axiom-clean theorem declarations. By module: BiasTheorem 10, BiasTheorem16 4, NodalObstruction 7 (**21 Collatz-related**); ThinMatDecoder 19, ThinMat (shared) 15, ThinMatCode 4 (**38 unrelated**, not counted here). The records are `slu/slu-records-lean-kernel-receipt-5-collatz-modules-2026-12-18.jsonl`. Statement-to-name correspondence has not been reviewed for any of the 21. PermutationObstruction.lean was not part of that run. No module of the new list in `lean/README.md` has been compiled.
+
+
+## Addendum 2026-12-19
+- Units class: for 3 not dividing c the units form ONE closed communicating class by a short hand proof (2 is a primitive root mod 3^a), replacing 'checked a<=6, proof open'. See mathematics/spectral/COLLATZ-JORDAN-OBSTRUCTION-AND-UNITS-CLASS-2026-12-19.md. Hand proof only; Lean target.
+- Jordan obstruction: for every c with 3 | c and a>=2, Q is not diagonalizable (hand proof, exact finite checks; Lean draft UNTESTED). Block-size pattern min(v_3(c)+1,a) is a CONJECTURE from exact a<=4 data.

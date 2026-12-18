@@ -2,7 +2,7 @@
 
 Provenance: text captured from the GitHub Actions job log through the built-in browser on 2026-12-18. This is a capture of the log text, NOT the downloaded artifact. The artifact lean-verification-receipts (10188 bytes, artifact id 17248677415, sha256 e84fbc09a36404b4955880b9c6c8653e78208c3aca566a4c4d61a11c2a8cdd0b) was not downloaded; its contents (build.log, axioms.txt, all-compiler-output.txt, receipt.json, AxiomReport.lean, decls.json) remain on GitHub for 90 days and should be fetched by the founder if a byte-exact copy is wanted.
 
-- Repository: TOTOGT/dm3-lab-institutional-memory
+- Repository: a private repository (name withheld in this public copy); the run id, commit hash, toolchain and Mathlib revision below are retained so the build can be reproduced
 - Run: 50346003132 (job 155310645466), workflow lean-verify, duration 5m40s, conclusion success
 - Commit: 19d9232c091d54844bb73a11470f46725f9a8e97
 - Runner: ubuntu-24.04 image 20261129.29.1; GITHUB_TOKEN contents: read, metadata: read

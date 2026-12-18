@@ -30,3 +30,9 @@ collatz.html, chH-collatz.html, collatz-engineering.html/.pdf (AXLE, geometry), 
 ## Not done
 
 Zenodo edition listing and DOI resolution; reading the three papers beyond their title pages; assessing the geometry Lean files. These are needed before any "latest authoritative edition" is declared.
+
+## Addendum 2026-12-19: Zenodo editions (read by a fetch agent, not independently re-checked)
+- 10.5281/zenodo.19378742: 'The Collatz Conjecture as a Corollary of Crystal Geometry', published 2026-04-02, v1 (md5 of PDF 8471a202d9f8d64a18de9660f672009a).
+- 10.5281/zenodo.20482870: 'Version 2', 2026-06-01 (files include Collatz_Paper_Grossi2026_v2.pdf md5 bbedb3d980306f1743123f697a40286a). This is the newest edition found for that title; the full version list did not render, so 'latest' is NOT established.
+- 10.5281/zenodo.19117400: 'Principia Orthogona, Volume One', 2026-03-17, v1; a newer version exists but was not read.
+- 10.5281/zenodo.22947908: not examined.

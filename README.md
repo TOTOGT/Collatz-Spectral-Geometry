@@ -110,3 +110,7 @@ Python checks (exact integer arithmetic, no external services): scripts and logs
 ## 12. Attribution, bibliography, citation
 
 Prior work is credited in [references/BIBLIOGRAPHY.md](references/BIBLIOGRAPHY.md). The earlier arithmetic notes were produced against a snapshot of work by Banthia (repository anotb/collatz-density-local) which was only partly read; no result here is attributed to that author, and the relationship is recorded where it was examined. Attribution claims about any other author are made only where a primary source was checked; unverified names are marked as such. How to cite: see [CITATION.cff](CITATION.cff). No licence has been chosen yet; until the research lead chooses one, all rights are reserved.
+
+
+## Acknowledgements and notice
+Developed with ChatGPT and Claude as AI research collaborators; see NOTICE.md. All rights reserved; no licence is granted.

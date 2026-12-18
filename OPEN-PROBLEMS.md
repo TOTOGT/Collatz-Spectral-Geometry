@@ -12,3 +12,8 @@ Ordered roughly by how much they would change the programme.
 8. **Positive-bridge limit theorem.** Paper-grade write-up and independent review.
 9. **Formalization.** Every PROVED-HAND item above; statement-correspondence review of the 21 existing kernel-accepted declarations.
 10. **Provenance.** The earlier crystal-geometry papers (see INVENTORY) are not supported as results here; whether any part survives scrutiny is open.
+
+
+## Addendum 2026-12-19
+- Units class: for 3 not dividing c the units form ONE closed communicating class by a short hand proof (2 is a primitive root mod 3^a), replacing 'checked a<=6, proof open'. See mathematics/spectral/COLLATZ-JORDAN-OBSTRUCTION-AND-UNITS-CLASS-2026-12-19.md. Hand proof only; Lean target.
+- Jordan obstruction: for every c with 3 | c and a>=2, Q is not diagonalizable (hand proof, exact finite checks; Lean draft UNTESTED). Block-size pattern min(v_3(c)+1,a) is a CONJECTURE from exact a<=4 data.
