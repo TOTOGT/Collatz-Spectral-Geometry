@@ -99,6 +99,8 @@ b4eabe64b7d72cd0e07a9fbba7526423cc67a04908c0941cbf2f25b6fc70c5f6  ./experiments/
 681c8f1cda284ae5381f2a97e61fea9f388a90e1d43ef129500088cc4ba7d102  ./experiments/ramanujan_character_coupling_check.py
 56c2588105265e44a13e7dd9e54f0dcef9405920aafbe14e1b9771fc117202c3  ./experiments/reciprocal_mass_zd.log
 9547ac8db959ee8fcc1553fb50947926428e63807a85b0b315d360ed74049c82  ./experiments/reciprocal_mass_zd.py
+14c4a32effc5a2d8b588342506d584fca6298b19bdf7db61e15cd1e5365f0ad9  ./experiments/riesz_projector_reduction_check.log
+88c244bb0b527c5541448a34dbe4b3d04f96696d15a671269773ca7f7cd4c408  ./experiments/riesz_projector_reduction_check.py
 a95c9f975c68693071a198b3b6ba1702bf6af9d44b2746ec377f47329538dcd4  ./experiments/terminal_mechanism.log
 d83ca3c0325774c84acd21cb0ed1cf1720750f4f7203baed10da719ea460e157  ./experiments/terminal_mechanism.py
 e242926ab4dc8df761026d69777cada60e3d99e5303d95f9130bac6cf09f68c7  ./experiments/terminal_mechanism_lib.py
@@ -152,7 +154,7 @@ c9e77d38c9be621891d7cdad86f1741ba278224ecbda8043369b654cb8530bd7  ./mathematics/
 5840fb1a465e156d459fc449f0e6ad8568890a4975f7d923885bd44c5bbb2811  ./mathematics/spectral/COLLATZ-CUBIC-CANCELLATION-THEOREM-AUDIT-2026-12-19.md
 0eecbf1c35534557a0aa378b932808201743244dca98fa2ea3e0c7922ec81629  ./mathematics/spectral/COLLATZ-JORDAN-OBSTRUCTION-AND-UNITS-CLASS-2026-12-19.md
 b6d17ca093be424b6cba93f57c2243b945c8717cc8c56df80628b3bf51cfdefd  ./mathematics/spectral/COLLATZ-PRIME-SPECTRAL-GEOMETRY-PHASES-I-IV-2026-12-19.md
-251b5c9386a069b19079a5cc3a40d3c68244b703f98fbf8e70dcb1b39ffd4ae9  ./mathematics/spectral/RAMANUJAN-SUMS-AND-THE-JORDAN-GEOMETRY-OF-ARITHMETIC-TRANSFER-OPERATORS-2026-12-18.md
+e8ddadb9fc7b3043560d6b9cf3fa73d683a2bd0a3700e190eb6fff3b0e332cc1  ./mathematics/spectral/RAMANUJAN-SUMS-AND-THE-JORDAN-GEOMETRY-OF-ARITHMETIC-TRANSFER-OPERATORS-2026-12-18.md
 c547fa7457d324c71eec43466dde36db71a99ab91fcc5c3d3afe216eb5777d9f  ./mathematics/ternary/BRACKET-16-BIAS-IMPROVEMENT-AUDIT-2026-12-18.md
 51059d36ad2addce3da12dfad9f169b6c726e1023455a320836a352b45f9229b  ./mathematics/ternary/COLLATZ-TERMINAL-RESIDUE-MECHANISM-AND-NODAL-GEOMETRY-2026-12-18.md
 8413a137da7694b17258392c4820bd12e4c61ef4e2b1e2fd0238d546a3ebd471  ./mathematics/ternary/JOINT-REAL-3ADIC-RECIPROCAL-WEIGHT-2026-12-18.md
@@ -176,6 +178,7 @@ b6217f57c80b2e5b21c33acaefcca37321e1470aef48f62636f2c2f583b97523  ./references/I
 bf5ce9228a6e1f3df88c63e71827c9f3e9a850adceca28f010e1d99951e2d358  ./slu/slu-records-collatz-prime-spectral-2026-12-19.jsonl
 ecde08e67412ead3d8379096269d3a9b865928920f6afc51a76d357d3186a996  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-18.jsonl
 9936546a7416700a91f0debe0e09f3a7b613599fbfcaa2b83f8988941943b00f  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-19b.jsonl
+d2fcc9f193d2bbc642be98306a61408778228f0acf413262ca522d90afbf3775  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-19c.jsonl
 5339c931f11483f954890dbbd763d480faa468e4e82d5bca6b839f9110b98c98  ./slu/slu-records-harmonic-2026-12-18.jsonl
 b86750e646a8173bd3ee31e96274c3e3c17551f5784b283c87fe1407d9aba229  ./slu/slu-records-harmonic-prob-2026-12-18.jsonl
 5921d8245a6117a239ef16465b15dd600ff6c12b4dcd2d481002c9e75e014c1b  ./slu/slu-records-joint-gap-2026-12-18.jsonl
@@ -194,5 +197,6 @@ f67c70928415f23a70007fd7603684cac9270eb44ed7c8d89abafaa9ce1b68fa  ./slu/slu-reco
 425bd6484116517d3fb7be472786eace0b444eb6b8703e4b50e8cbffc113d23b  ./verification/CI-RECEIPT-lean-verify-5-ADDENDUM-artifact-pointer-2026-12-18.md
 131a2c4ad59c2d25629b4172ce59ee117fa5bd9860da3e564c271e1c2c7b2218  ./verification/CI-RECEIPT-this-repository-run-1-50383519557-2026-12-18.md
 054ebbcc8dbbbe7b69dcf4c04714554e7c38fd91781306f823d0b4df5c320ca4  ./verification/CI-RECEIPT-this-repository-run-2-50384804711-2026-12-18.md
+d437129ac73c7c51cf61ed9e12230c9dc13fae89593779d4df20fc17ea239266  ./verification/CI-RECEIPT-this-repository-run-5-50406321327-2026-12-18.md
 d0ec3c797ecfafa847eb083cd849a59a2b3435918e97c76af3b42559c884f5d1  ./verification/lean_axiom_report.py
 a2c06ecf4d82eb1ac05c98b9fe3db3d13a85179848803802c3ceb805a9a0b145  ./verification/test_lean_axiom_report.py

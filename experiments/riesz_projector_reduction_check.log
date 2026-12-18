@@ -1,0 +1,14 @@
+a=3 c=1: checks 106, mismatches 0
+a=3 c=3: checks 52, mismatches 0
+a=3 c=9: checks 32, mismatches 0
+a=3 c=27: checks 26, mismatches 0
+a=3 c=0: checks 26, mismatches 0
+a=3 c=-3: checks 52, mismatches 0
+a=4 c=1: checks 808, mismatches 0
+a=4 c=3: checks 322, mismatches 0
+a=4 c=9: checks 158, mismatches 0
+a=4 c=27: checks 98, mismatches 0
+a=4 c=0: checks 80, mismatches 0
+a=4 c=5: checks 808, mismatches 0
+a=4 c=18: checks 158, mismatches 0
+total mismatches 0
