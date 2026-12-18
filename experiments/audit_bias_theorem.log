@@ -1,0 +1,10 @@
+rescale c=15.634034  h(s)-s on s=1..2900: min 2.67816 max 11.71677 (claim in [0,15])
+(A) min over t>=-15 of h(t+27)-h(t) = 17.409903158153035 (claim >=12)
+(B) sum_e P_s(e)=1 verified s=1..400 (|err|<1e-9); min (O_s-16/59)/(12q/((1+q)^2 h(s))) = 1.5549898604717036 (must be >=1)
+    O_s examples: {1: np.float64(0.5612), 2: np.float64(0.56121), 7: np.float64(0.61421), 16: np.float64(0.61904), 17: np.float64(0.43463), 27: np.float64(0.43881), 43: np.float64(0.38096), 100: np.float64(0.32122), 400: np.float64(0.2843)}  16/59=0.27119
+    min_s (O_s-16/59)*(s+15) over s<=400: 4.6401959906779  vs 8256/3481=2.37173
+(C) B(s0), s0=1..43: min 0.047742 (s0=43) max 0.069350 ; claimed numeric range 0.048-0.069; proof bound >0.0196
+    per-class ratio B/proof_bound min 2.15 ; all B >= bound: True
+(D) q/(1+q)= 16/59  12q/(1+q)^2= 8256/3481  sum r^m= 27/11  sum m r^m*43 = 18576/121
+    Sr/(15*Sr+S1) check: (688/11)= 688/11  bound at s0=43: 0.01967500367216473  at s0=1: 0.03019566535797504
+(E) large s: s*(O_s-16/59) at s=300,400: [(300, np.float64(5.219)), (400, np.float64(5.2473))]

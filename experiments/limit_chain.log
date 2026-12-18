@@ -1,0 +1,57 @@
+h(1..12) relative to h(7): [0.8134 0.8207 0.8299 0.8427 0.8661 0.9917 1.     1.0101 1.0237 1.0452
+ 1.1049 1.1136]
+h(s)/s for s=500,1000,2000: [np.float64(0.06462), np.float64(0.06358), np.float64(0.06102)] (linear growth check; slope should stabilise)
+s=7 (L=1277,k=802): exact P(E=e) e=0..5: [0.      0.40483 0.284   0.16316 0.08106 0.03769]
+          h-transform prediction:               [0.      0.404   0.2836  0.1632  0.08133 0.03798]
+          sum of prediction over e=0..60 (should be ~1): 0.999929
+s=20 (L=1302,k=818): exact P(E=e) e=0..5: [0.29891 0.29891 0.20291 0.10691 0.05132 0.02335]
+          h-transform prediction:               [0.29845 0.29843 0.20276 0.10708 0.05158 0.02358]
+          sum of prediction over e=0..60 (should be ~1): 0.999958
+s=36 (L=1303,k=819): exact P(E=e) e=0..5: [0.40548 0.28428 0.16307 0.0808  0.03744 0.01663]
+          h-transform prediction:               [0.40466 0.28389 0.16311 0.08106 0.03773 0.01686]
+          sum of prediction over e=0..60 (should be ~1): 0.999945
+
+predicted L->inf bias per class s0 (h-transform), next to the extrapolation of the exact tables (a+c/L fit, L in 300..1320):
+ 1  predicted limit 0.06505   exact@L~1300 0.06653   1/L-extrapolated 0.06524   (pred-extrap -0.00019)
+ 2  predicted limit 0.06506   exact@L~1300 0.06651   1/L-extrapolated 0.06525   (pred-extrap -0.00019)
+ 3  predicted limit 0.06507   exact@L~1300 0.06653   1/L-extrapolated 0.06526   (pred-extrap -0.00019)
+ 4  predicted limit 0.06509   exact@L~1300 0.06657   1/L-extrapolated 0.06529   (pred-extrap -0.00020)
+ 5  predicted limit 0.06514   exact@L~1300 0.06664   1/L-extrapolated 0.06535   (pred-extrap -0.00021)
+ 6  predicted limit 0.06839   exact@L~1300 0.06999   1/L-extrapolated 0.06859   (pred-extrap -0.00020)
+ 7  predicted limit 0.06841   exact@L~1300 0.06998   1/L-extrapolated 0.06860   (pred-extrap -0.00019)
+ 8  predicted limit 0.06844   exact@L~1300 0.07002   1/L-extrapolated 0.06863   (pred-extrap -0.00019)
+ 9  predicted limit 0.06848   exact@L~1300 0.07008   1/L-extrapolated 0.06868   (pred-extrap -0.00020)
+10  predicted limit 0.06857   exact@L~1300 0.07019   1/L-extrapolated 0.06878   (pred-extrap -0.00021)
+11  predicted limit 0.06897   exact@L~1300 0.07061   1/L-extrapolated 0.06916   (pred-extrap -0.00019)
+12  predicted limit 0.06899   exact@L~1300 0.07064   1/L-extrapolated 0.06918   (pred-extrap -0.00019)
+13  predicted limit 0.06902   exact@L~1300 0.07063   1/L-extrapolated 0.06920   (pred-extrap -0.00018)
+14  predicted limit 0.06905   exact@L~1300 0.07068   1/L-extrapolated 0.06925   (pred-extrap -0.00020)
+15  predicted limit 0.06912   exact@L~1300 0.07077   1/L-extrapolated 0.06932   (pred-extrap -0.00020)
+16  predicted limit 0.06934   exact@L~1300 0.07101   1/L-extrapolated 0.06954   (pred-extrap -0.00020)
+17  predicted limit 0.05670   exact@L~1300 0.05789   1/L-extrapolated 0.05686   (pred-extrap -0.00016)
+18  predicted limit 0.05668   exact@L~1300 0.05785   1/L-extrapolated 0.05685   (pred-extrap -0.00017)
+19  predicted limit 0.05666   exact@L~1300 0.05784   1/L-extrapolated 0.05683   (pred-extrap -0.00017)
+20  predicted limit 0.05662   exact@L~1300 0.05781   1/L-extrapolated 0.05679   (pred-extrap -0.00017)
+21  predicted limit 0.05653   exact@L~1300 0.05773   1/L-extrapolated 0.05671   (pred-extrap -0.00018)
+22  predicted limit 0.05660   exact@L~1300 0.05781   1/L-extrapolated 0.05677   (pred-extrap -0.00017)
+23  predicted limit 0.05659   exact@L~1300 0.05781   1/L-extrapolated 0.05676   (pred-extrap -0.00017)
+24  predicted limit 0.05659   exact@L~1300 0.05777   1/L-extrapolated 0.05674   (pred-extrap -0.00015)
+25  predicted limit 0.05656   exact@L~1300 0.05775   1/L-extrapolated 0.05672   (pred-extrap -0.00016)
+26  predicted limit 0.05650   exact@L~1300 0.05771   1/L-extrapolated 0.05667   (pred-extrap -0.00017)
+27  predicted limit 0.05631   exact@L~1300 0.05751   1/L-extrapolated 0.05647   (pred-extrap -0.00016)
+28  predicted limit 0.05630   exact@L~1300 0.05751   1/L-extrapolated 0.05645   (pred-extrap -0.00015)
+29  predicted limit 0.05628   exact@L~1300 0.05747   1/L-extrapolated 0.05643   (pred-extrap -0.00015)
+30  predicted limit 0.05625   exact@L~1300 0.05746   1/L-extrapolated 0.05641   (pred-extrap -0.00016)
+31  predicted limit 0.05621   exact@L~1300 0.05742   1/L-extrapolated 0.05637   (pred-extrap -0.00016)
+32  predicted limit 0.05610   exact@L~1300 0.05732   1/L-extrapolated 0.05627   (pred-extrap -0.00017)
+33  predicted limit 0.04961   exact@L~1300 0.05058   1/L-extrapolated 0.04974   (pred-extrap -0.00013)
+34  predicted limit 0.04957   exact@L~1300 0.05053   1/L-extrapolated 0.04971   (pred-extrap -0.00014)
+35  predicted limit 0.04951   exact@L~1300 0.05049   1/L-extrapolated 0.04967   (pred-extrap -0.00016)
+36  predicted limit 0.04943   exact@L~1300 0.05042   1/L-extrapolated 0.04959   (pred-extrap -0.00016)
+37  predicted limit 0.04925   exact@L~1300 0.05023   1/L-extrapolated 0.04941   (pred-extrap -0.00016)
+38  predicted limit 0.04844   exact@L~1300 0.04940   1/L-extrapolated 0.04859   (pred-extrap -0.00015)
+39  predicted limit 0.04841   exact@L~1300 0.04938   1/L-extrapolated 0.04856   (pred-extrap -0.00015)
+40  predicted limit 0.04837   exact@L~1300 0.04932   1/L-extrapolated 0.04852   (pred-extrap -0.00015)
+41  predicted limit 0.04829   exact@L~1300 0.04926   1/L-extrapolated 0.04845   (pred-extrap -0.00016)
+42  predicted limit 0.04816   exact@L~1300 0.04912   1/L-extrapolated 0.04831   (pred-extrap -0.00015)
+43  predicted limit 0.04772   exact@L~1300 0.04867   1/L-extrapolated 0.04788   (pred-extrap -0.00016)

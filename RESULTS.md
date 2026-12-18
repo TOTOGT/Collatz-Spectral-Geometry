@@ -1,0 +1,47 @@
+# Results register
+
+Status vocabulary (kept separate, never merged): **PROVED-HAND** (derived and re-derived by hand; no human referee), **KERNEL** (accepted by the Lean kernel in a named run; says nothing about whether the statement matches its name), **COMPUTED** (exact or floating-point computation, not a proof), **CONJECTURE**, **NEGATIVE**. "Reviewed" means independent human mathematical review; no result below has had it. Where an older note says "Lean untested, kernel count 0", that was true when written; the KERNEL entries below supersede it for the named declarations only. The earlier notes are preserved unedited under `mathematics/`.
+
+## A. Directed averaging operator on Z/3^a (latest, commit 336838f and later of the preservation repository)
+
+| Id | Statement | Status |
+|---|---|---|
+| COLDIR:fourier-action | P chi_k = 1/2 chi_{2^-1 k} + 1/2 e(2^-1 k / 3^a) chi_{3 * 2^-1 k} | PROVED-HAND |
+| COLDIR:filtration | functions of x mod 3^j are P-invariant; P is block triangular by frequency level | PROVED-HAND |
+| COLDIR:diagonal-blocks-spectrum | spectrum {1} union_j {1/2 zeta : zeta^(2*3^(j-1)) = 1}; nonconstant eigenvalues have modulus 1/2; eigenvalue 1/2 has multiplicity a | PROVED-HAND; COMPUTED a<=5 |
+| COLDIR:path-count-bound | |P^n f - mu(f)|_inf = O(n^(a-1) 2^-n) | PROVED-HAND |
+| COLDIR:cubic-cancellation-theorem | 3 not dividing c implies Q^L f - f constant, (Q-2)(Q^L-I)=0, L = 2*3^(a-1) | PROVED-HAND (induction on a, three lifts, 1+w+w^2=0); COMPUTED c in {1,-1,2,4,5,7}, a<=6 |
+| COLDIR:diagonalizable-minimal-polynomial | such Q is diagonalizable, minimal polynomial exactly (x-2)(x^L-1) | PROVED-HAND (consequence) |
+| COLDIR:exact-rescaled-periodicity | P^(n+L) - Pi = 2^-L (P^n - Pi) | PROVED-HAND; COMPUTED a=2 |
+| COLDIR:exact-density-theorem | exact average of f(T^k n mod 3^a) over a complete 2-adic system in a residue class equals P^k f | PROVED-HAND (CRT); COMPUTED |
+| COLDIR:spectrum-independent-of-c | spectrum does not depend on the additive constant | PROVED-HAND; COMPUTED |
+| COLDIR:units-closed-multiples-transient | units closed; multiples of 3 transient; stationary measure unique | PROVED-HAND; support = units COMPUTED a<=6 |
+| COLDIR:stationary-fourier-recursion | explicit recursion for the Fourier coefficients of the stationary measure | PROVED-HAND; COMPUTED a<=6 |
+| COLDIR:additive-constant-jordan | when 3 divides c, Jordan blocks appear for a>=2 | COMPUTED over F_p, a=2,3 |
+| COLDIR:odd-prime-cancellation-sketch | analogue for odd primes without base-2 Wieferich levels | CONJECTURE (sketch) |
+| COLDIR:descent-obstruction | the 3x-1 control: same spectrum and diagonalizability, nontrivial cycles | NEGATIVE (obstruction to spectral-only arguments) |
+
+## B. Earlier Collatz tracks (preservation repository, December 2026)
+
+| Track | Result | Status |
+|---|---|---|
+| Collatz-460 exclusion | for 0<=L<=460, 0<=D<=1209 the sufficient-weight hypothesis cannot hold (reciprocal sum exceeds 1e-8) | COMPUTED; not Lean verified; about one sufficient test, not convergence |
+| Exclusion boundary and ten continuation certificates | exact-arithmetic certificates, generalised boundary | COMPUTED; certificates in `certificates/` |
+| Permutation obstruction | unit-slope affine maps and their compositions are bijections, so coprime moduli cannot independently remove parity words | PROVED-HAND; Lean draft `PermutationObstruction.lean` NOT in any CI run |
+| Ternary image-size / three-adic contraction | image cosets and cardinalities of the odd branch modulo 3^k | PROVED-HAND with exact checks |
+| Inverse-tree enumeration, transfer matrices | landing distributions to depth 72 | COMPUTED; mean-field statements labelled heuristic |
+| Terminal-residue mechanism | the terminal ternary residue is a unit; suffix identity | PROVED-HAND (elementary) |
+| Trailing-even distribution theorem | two elementary combinatorial statements | PROVED-HAND; COMPUTED |
+| Joint terminal-gap theorem | hand proofs, recurrence for the alternating count | PROVED-HAND; limit analysis CONJECTURE |
+| Harmonic functions and overshoot | h(s) = s - E_s[X_tau], s <= h <= s + 15; closed form and limit | PROVED-HAND (model of slope-test words); numerics COMPUTED |
+| Positive-bridge limit theorem | limit law of terminal gaps | PROVED-HAND audit survives; paper-grade write-up and review outstanding |
+| Persistent residue-bias theorem, 1.96% | uniform bound 0.0196 | PROVED-HAND conditional on the limit law; finite algebraic steps KERNEL (BiasTheorem, run 50346003132) |
+| Bracket-16 strengthening, 2.62% | dependent strengthening | PROVED-HAND conditional; finite steps KERNEL (BiasTheorem16) |
+| Reciprocal mass and change of measure | concentration, transfer operator, mean-field | COMPUTED; heuristic parts labelled |
+| Mod-5 nodal geometry | negative findings are the main result | COMPUTED; elementary proofs |
+| Single-eigenfunction obstruction | the survival-bias field is not an eigenfunction of the symmetrised Laplacian | PROVED-HAND; exact on eight cases; algebraic core KERNEL (NodalObstruction) |
+| Heat diffusion of the survival-bias field | two sign domains persist; transient fragmentation; zero-set correction | COMPUTED (floating point); stabilisation bound PROVED-HAND |
+
+## C. Lean accounting (run 50346003132, commit 19d9232, Lean/Mathlib v4.32.0)
+
+The run built six modules and reported 59 axiom-clean theorem declarations. By module: BiasTheorem 10, BiasTheorem16 4, NodalObstruction 7 (**21 Collatz-related**); ThinMatDecoder 19, ThinMat (shared) 15, ThinMatCode 4 (**38 unrelated**, not counted here). The records are `slu/slu-records-lean-kernel-receipt-5-collatz-modules-2026-12-18.jsonl`. Statement-to-name correspondence has not been reviewed for any of the 21. PermutationObstruction.lean was not part of that run. No module of the new list in `lean/README.md` has been compiled.

@@ -1,0 +1,38 @@
+== (1) Q^L f - f constant?
+ c=  1  a=1..6: [True, True, True, True, True, True]
+ c= -1  a=1..6: [True, True, True, True, True, True]
+ c=  2  a=1..6: [True, True, True, True, True, True]
+ c=  4  a=1..6: [True, True, True, True, True, True]
+ c=  5  a=1..6: [True, True, True, True, True, True]
+ c=  7  a=1..6: [True, True, True, True, True, True]
+ c=  3  a=1..6: [True, False, False, False, False, False]
+ c=  6  a=1..6: [True, False, False, False, False, False]
+ c=  9  a=1..6: [True, False, False, False, False, False]
+ c= -3  a=1..6: [True, False, False, False, False, False]
+== (2) Jordan structure over F_p: per eigenvalue (order d of zeta) -> (algebraic multiplicity, #blocks of size >=1,>=2,..)
+ c=1 a=2: eigenvalues with a Jordan block of size>=2: none ; eig 1 geometric mult 1
+ c=1 a=3: eigenvalues with a Jordan block of size>=2: none ; eig 1 geometric mult 1
+ c=2 a=2: eigenvalues with a Jordan block of size>=2: none ; eig 1 geometric mult 1
+ c=2 a=3: eigenvalues with a Jordan block of size>=2: none ; eig 1 geometric mult 1
+ c=3 a=2: eigenvalues with a Jordan block of size>=2: {1: (2, [1, 1]), 2: (2, [1, 1])} ; eig 1 geometric mult 1
+ c=3 a=3: eigenvalues with a Jordan block of size>=2: {1: (3, [2, 1]), 2: (3, [2, 1])} ; eig 1 geometric mult 1
+ c=6 a=2: eigenvalues with a Jordan block of size>=2: {1: (2, [1, 1]), 2: (2, [1, 1])} ; eig 1 geometric mult 1
+ c=6 a=3: eigenvalues with a Jordan block of size>=2: {1: (3, [2, 1]), 2: (3, [2, 1])} ; eig 1 geometric mult 1
+ c=9 a=2: eigenvalues with a Jordan block of size>=2: {1: (2, [1, 1]), 2: (2, [1, 1])} ; eig 1 geometric mult 1
+ c=9 a=3: eigenvalues with a Jordan block of size>=2: {1: (3, [1, 1, 1]), 2: (3, [1, 1, 1]), 3: (2, [1, 1]), 6: (2, [1, 1])} ; eig 1 geometric mult 1
+== (4) periodicity P^{n+L}-Pi = 2^-L (P^n - Pi), a=2, c=1,3 (float)
+ c=1 n=0 max|lhs-rhs|=9.02e-17
+ c=1 n=1 max|lhs-rhs|=9.02e-17
+ c=1 n=2 max|lhs-rhs|=9.02e-17
+ c=1 n=3 max|lhs-rhs|=9.02e-17
+ c=3 n=0 max|lhs-rhs|=4.69e-02
+ c=3 n=1 max|lhs-rhs|=2.34e-02
+ c=3 n=2 max|lhs-rhs|=1.17e-02
+ c=3 n=3 max|lhs-rhs|=5.86e-03
+== (5) stationary measure: support vs units, Fourier recursion
+ a=1 |units|=2 |supp mu|=2 (1e-13) units all mutually reachable: True ; multiples of 3 carry mu mass 0.0e+00 ; max |mu-hat(k) - recursion| = 5.1e-16
+ a=2 |units|=6 |supp mu|=6 (1e-13) units all mutually reachable: True ; multiples of 3 carry mu mass 0.0e+00 ; max |mu-hat(k) - recursion| = 1.5e-15
+ a=3 |units|=18 |supp mu|=18 (1e-13) units all mutually reachable: True ; multiples of 3 carry mu mass -2.6e-17 ; max |mu-hat(k) - recursion| = 5.4e-15
+ a=4 |units|=54 |supp mu|=54 (1e-13) units all mutually reachable: True ; multiples of 3 carry mu mass -2.2e-17 ; max |mu-hat(k) - recursion| = 1.1e-14
+ a=5 |units|=162 |supp mu|=162 (1e-13) units all mutually reachable: True ; multiples of 3 carry mu mass -2.9e-18 ; max |mu-hat(k) - recursion| = 2.8e-14
+ a=6 |units|=486 |supp mu|=486 (1e-13) units all mutually reachable: True ; multiples of 3 carry mu mass -1.3e-17 ; max |mu-hat(k) - recursion| = 6.9e-14

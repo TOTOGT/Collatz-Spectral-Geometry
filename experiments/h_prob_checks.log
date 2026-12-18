@@ -1,0 +1,5 @@
+normalised closed form: H(s)-s ranges over [2.67816, 11.71677] for s=1..3000 (claim: within [0,15]); limit H(s)-s -> 6.78891 (= -E[X_tau] at infinity)
+s= 1: MC E[-X_tau]=11.732 (+-0.008, censored fraction 0.0009)  vs closed form H(s)-s = 11.717
+s= 7: MC E[-X_tau]=8.627 (+-0.005, censored fraction 0.0011)  vs closed form H(s)-s = 8.634
+s=20: MC E[-X_tau]=7.719 (+-0.008, censored fraction 0.0019)  vs closed form H(s)-s = 7.719
+s=60: MC E[-X_tau]=6.752 (+-0.007, censored fraction 0.0048)  vs closed form H(s)-s = 6.753

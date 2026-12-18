@@ -1,0 +1,12 @@
+roots: inside unit disk 15, on unit circle (|z|=1) 2, outside 26
+roots with |z|=1 (should be z=1 double only): [(1+0j), (1+0j)]
+largest |z| inside the disk (decay rate of the correction): 0.982300
+unknowns 17, equations 16 -> expected nullity 1
+max |h| on s=-15..0 (should be ~0): 2.49e-60
+max recurrence residual s=1..399: 4.03e-57 ; max |Im h|: 4.35e+02
+max |Im(h(s)/h(7))| over s<=3000 (normalised solution should be real): 1.98e-59
+positivity: min h(s)/h(7) over s=1..3000: 0.81340
+h(1..12)/h(7): [0.8134  0.8207  0.82986 0.8427  0.86611 0.99168 1.      1.01015 1.02366
+ 1.0452  1.1049  1.11359]
+linear part a/h(7)=0.06396302-2.7e-63 i, b/h(7)=0.434239 ; ratio b/a=6.78891
+max relative difference exact-vs-iterative h for s<=300: 1.16e-03 ; s=1000: 1.28e-02 ; s=2000: 4.92e-02

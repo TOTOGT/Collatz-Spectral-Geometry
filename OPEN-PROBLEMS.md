@@ -1,0 +1,14 @@
+# Open problems
+
+Ordered roughly by how much they would change the programme.
+
+1. **Individual orbits.** The exact density theorem is an average over a complete 2-adic residue system. Find an inequality coupling real growth (3^s/2^k), ternary contraction and inverse-tree landing that stays valid for exceptional trajectories. Any candidate must say why it separates 3x + 1 from 3x - 1.
+2. **Odd primes.** Write out the cubic cancellation for p lifts. Handle exceptional levels where 2^(ord_p 2) is 1 modulo p^2 (the base-2 Wieferich primes 1093 and 3511); there the order does not grow and the three-lift mechanism is unavailable.
+3. **Additive constants divisible by 3.** Characteristic-zero proof and exact Jordan structure, with exact characteristic polynomials; the evidence so far is rank computation modulo a prime, a = 2, 3.
+4. **Units form one communicating class** for every a (checked a <= 6). Uniqueness of the recurrent class already follows from simplicity of the eigenvalue 1.
+5. **Conditioned operator.** Spectrum and stationary law of the operator conditioned on surviving the slope test; what exactly survives conditioning.
+6. **Growth of the decay constant** C_a in |P^n f - mu(f)| <= C_a 2^-n with the resolution a (observed roughly 4x to 10x per level).
+7. **Nodal geometry.** Rigorous time intervals for sign changes; origin of transient fragmentation; null models for sign inheritance; graph nodal domains versus zero sets of genuine eigenfunctions; a prime-generalised survivor model before any cross-prime comparison.
+8. **Positive-bridge limit theorem.** Paper-grade write-up and independent review.
+9. **Formalization.** Every PROVED-HAND item above; statement-correspondence review of the 21 existing kernel-accepted declarations.
+10. **Provenance.** The earlier crystal-geometry papers (see INVENTORY) are not supported as results here; whether any part survives scrutiny is open.

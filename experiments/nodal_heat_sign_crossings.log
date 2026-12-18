@@ -1,0 +1,10 @@
+L=200 a=1 m=3: vertices with at least one sign change in t in [1e-3,1e2]: 1; total sign changes: 1; vertices opposite to eventual (Fiedler) sign at t=20: 0; (t,+comps,-comps): [(3, 1, 1), (8, 1, 1), (20, 1, 1)]
+L=200 a=2 m=9: vertices with at least one sign change in t in [1e-3,1e2]: 4; total sign changes: 4; vertices opposite to eventual (Fiedler) sign at t=20: 0; (t,+comps,-comps): [(3, 1, 1), (8, 1, 1), (20, 1, 1)]
+L=200 a=3 m=27: vertices with at least one sign change in t in [1e-3,1e2]: 20; total sign changes: 27; vertices opposite to eventual (Fiedler) sign at t=20: 4; (t,+comps,-comps): [(3, 1, 1), (8, 2, 1), (20, 1, 1)]
+L=200 a=4 m=81: vertices with at least one sign change in t in [1e-3,1e2]: 58; total sign changes: 66; vertices opposite to eventual (Fiedler) sign at t=20: 5; (t,+comps,-comps): [(3, 1, 1), (8, 2, 1), (20, 1, 1)]
+L=460 a=1 m=3: vertices with at least one sign change in t in [1e-3,1e2]: 1; total sign changes: 1; vertices opposite to eventual (Fiedler) sign at t=20: 0; (t,+comps,-comps): [(3, 1, 1), (8, 1, 1), (20, 1, 1)]
+L=460 a=2 m=9: vertices with at least one sign change in t in [1e-3,1e2]: 4; total sign changes: 4; vertices opposite to eventual (Fiedler) sign at t=20: 0; (t,+comps,-comps): [(3, 1, 1), (8, 1, 1), (20, 1, 1)]
+L=460 a=3 m=27: vertices with at least one sign change in t in [1e-3,1e2]: 20; total sign changes: 25; vertices opposite to eventual (Fiedler) sign at t=20: 4; (t,+comps,-comps): [(3, 1, 1), (8, 2, 1), (20, 1, 1)]
+L=460 a=4 m=81: vertices with at least one sign change in t in [1e-3,1e2]: 58; total sign changes: 66; vertices opposite to eventual (Fiedler) sign at t=20: 5; (t,+comps,-comps): [(3, 1, 1), (8, 2, 1), (20, 1, 1)]
+
+CROSSING CHECK FINISHED

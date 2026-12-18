@@ -1,0 +1,75 @@
+# Lean kernel verification for the Collatz repository. Read-only. Pinned to Lean v4.32.0 and Mathlib v4.32.0 (lean/ci/).
+# Job "verified" gates the three modules that run 50346003132 of the preservation repository compiled. Job "drafts" builds modules never yet compiled and
+# is allowed to fail: a red draft run is information, not a reason to loosen the gate. Nothing here is a claim until a run exists in THIS repository.
+name: lean-verify
+on:
+  push:
+    paths: ['lean/**', 'verification/lean_axiom_report.py', '.github/workflows/lean-verify.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: lean-verify-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verified:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      LEAN_FILES: BiasTheorem BiasTheorem16 NodalObstruction
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - name: Install elan (no default toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          sha256sum elan-init.sh
+          sh elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Resolve dependencies
+        working-directory: lean/ci
+        run: |
+          lake update
+          cat lake-manifest.json
+      - name: Fetch Mathlib build cache
+        working-directory: lean/ci
+        run: lake exe cache get || echo "cache unavailable, building from source"
+      - name: Build verified modules
+        working-directory: lean/ci
+        run: |
+          set -o pipefail
+          mkdir -p ../../receipts/lean
+          lake build CollatzVerified 2>&1 | tee ../../receipts/lean/build.log
+      - name: Generate axiom report script
+        run: python3 verification/lean_axiom_report.py gen lean receipts/lean $LEAN_FILES
+      - name: Run axiom report
+        working-directory: lean/ci
+        run: |
+          set -o pipefail
+          lake env lean ../../receipts/lean/AxiomReport.lean 2>&1 | tee ../../receipts/lean/axioms.txt
+      - name: Gate and write receipt
+        run: |
+          cat receipts/lean/build.log receipts/lean/axioms.txt > receipts/lean/all-compiler-output.txt
+          python3 verification/lean_axiom_report.py check lean receipts/lean receipts/lean/all-compiler-output.txt lean/ci/lean-toolchain $LEAN_FILES
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: lean-verification-receipts, path: receipts/, retention-days: 90 }
+  drafts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          sh elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - working-directory: lean/ci
+        run: |
+          lake update
+          lake exe cache get || echo "cache unavailable"
+          lake build CollatzDrafts 2>&1 | tee ../../draft-build.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: lean-draft-log, path: draft-build.log, retention-days: 30 }

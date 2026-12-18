@@ -1,0 +1,10 @@
+T1 brute-force (all words, L<=18, all feasible k): 72 (L,k) cases, mismatches 0
+T2 dominance exact (L<=140, all feasible k, all e): 67685 checks, violations 0
+L=460 k=291 survivors count A=1.5070e+128 (feasible: 43k=12513 > 27L=12420)
+  E=0 survivors 53.1752%  all 63.2609%
+  E=1 survivors 26.0139%  all 23.2921%
+  E=2 survivors 11.8763%  all 8.5438%
+  E=3 survivors 5.1987%  all 3.1221%
+  E=4 survivors 2.2064%  all 1.1366%
+  E=5 survivors 0.9140%  all 0.4122%
+  mean E: survivors 0.828508   all 0.578767   ratio 1.4315

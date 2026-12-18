@@ -1,0 +1,31 @@
+prime
+  0 [0, 0, 0, 0, 0] theory [0.0, 0.0667, 0.1333, 0.5333, 0.2667] chi2=0.0
+  1 [0, 5191, 10515, 2625, 1286] theory [0.0, 0.2667, 0.5333, 0.1333, 0.0667] chi2=1.0
+  2 [0, 10456, 1304, 5266, 2595] theory [0.0, 0.5333, 0.0667, 0.2667, 0.1333] chi2=0.4
+  3 [19664, 0, 0, 0, 0] theory [1.0, 0.0, 0.0, 0.0, 0.0] chi2=0.0
+  4 [0, 2617, 5181, 1305, 10490] theory [0.0, 0.1333, 0.2667, 0.0667, 0.5333] chi2=0.5
+composite
+  0 [0, 6668, 13333, 53332, 26666] theory [0.0, 0.0667, 0.1333, 0.5333, 0.2667] chi2=0.0
+  1 [0, 21477, 42818, 10708, 5379] theory [0.0, 0.2667, 0.5333, 0.1333, 0.0667] chi2=0.2
+  2 [0, 42877, 5364, 21401, 10737] theory [0.0, 0.5333, 0.0667, 0.2667, 0.1333] chi2=0.1
+  3 [80335, 0, 0, 0, 0] theory [1.0, 0.0, 0.0, 0.0, 0.0] chi2=0.0
+  4 [0, 10716, 21487, 5362, 42842] theory [0.0, 0.1333, 0.2667, 0.0667, 0.5333] chi2=0.1
+PASS 1 prime row sums/gateway: all node-3 primes land in node 0, node 0 absent for primes>5 
+PASS 2a (n mod 5) and v2(3n+1) are exactly independent on a full period 2^12*5 (CRT) 
+PASS 2b gateway density 5^-1: odd n in a period with 5^1|S(n) class 3, 1/5
+PASS 2b gateway density 5^-2: odd n in a period with 5^2|S(n) class 8, 1/25
+PASS 2b gateway density 5^-3: odd n in a period with 5^3|S(n) class 83, 1/125
+PASS 2b gateway density 5^-4: odd n in a period with 5^4|S(n) class 208, 1/625
+PASS 2b gateway density 5^-5: odd n in a period with 5^5|S(n) class 2083, 1/3125
+PASS 2b gateway density 5^-6: odd n in a period with 5^6|S(n) class 5208, 1/15625
+PASS 3a predecessors of multiples of 5 (odd n, S(n)=m, 5|m) always have n=3 mod 5 
+   from node 0, next node distribution (odd multiples of 5): {1: 669, 3: 5332, 4: 2666, 2: 1333}
+   visit fractions per node along S-trajectories: {0: 0.2053, 1: 0.1981, 2: 0.2035, 3: 0.2025, 4: 0.1906}
+   mean log2 growth per S-step by node: {0: -0.5276, 1: -0.3385, 2: -0.397, 3: -0.4458, 4: -0.3177} (log2 3 - 2 = -0.415 )
+   return-time to node 3 (gap: freq): {1: 0.0, 2: 0.5299, 3: 0.078, 4: 0.0504, 5: 0.0664, 6: 0.0435, 7: 0.04, 8: 0.0234}
+   correlation(steps/log2 n, node-3 visit fraction) over odd n<1e6: 0.0950; mean node-3 fraction 0.2015
+PASS 6a mod-5 trajectory is determined by (word, start residue) and every start residue is realised (CRT), 200 words x 5 
+PASS 6b for each survivor word the 5 start residues never merge mod 5 (affine bijections) 
+PASS 6c over the five start residues a word makes exactly L gateway (node-3) visits in total, so the average per start is exactly 1/5 per step 
+   mean node-3 visits (first 18 shortcut steps) by odd count k: {12: 3.6, 13: 3.6, 14: 3.6, 15: 3.6, 16: 3.6, 17: 3.6}
+DONE

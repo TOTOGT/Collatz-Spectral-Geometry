@@ -1,0 +1,20 @@
+PASS 1a T0,T1 are permutations of Z/q exactly for the odd q with gcd(q,3)=1 (q<400) 132 coprime moduli, 67 multiples of 3
+PASS 1b every parity word of length<=8 induces a permutation mod q for q in {5,7,11,13,35,49,121,143} 
+PASS 1c T(z) mod q = T_{parity(z)}(z mod q) for odd q (so the model is faithful) 
+PASS 2 image of Z/3^a under the word map has exactly 3^max(a-k,0) residues (all words j<=8, a<=5, via real integers) 2550 (word,a) cases
+   (terminal-residue formula checked inside item 3)
+PASS 3 C_w (forward affine offset) equals 2^j * boff(reverse word) of Banthia's Word.lean for all words j<=10 
+PASS 3b T^j(z)*2^j = C_w (mod 3^k) for every z in the word class: this is exactly BValid n v <=> n = boff v (mod 3^d) in Word.lean 
+PASS 4 for a fixed word, T^j(z)=target has at most one integer solution z=(2^j*target-C_w)/3^k (affine injectivity) 
+   L=472,h=8,D=1297: threshold lowered by 0 -> weight 1.0570e-08 (x1.000)
+   L=472,h=8,D=1297: threshold lowered by 1 -> weight 1.0654e-08 (x1.008)
+   L=472,h=8,D=1297: threshold lowered by 2 -> weight 1.0738e-08 (x1.016)
+   L=472,h=8,D=1297: threshold lowered by 3 -> weight 1.0822e-08 (x1.024)
+   L=472,h=8,D=1297: threshold lowered by 5 -> weight 1.0990e-08 (x1.040)
+   L=472,h=8,D=1297: threshold lowered by 10 -> weight 1.1417e-08 (x1.080)
+   D=1297: delta=0 weight 1.0570e-08, delta=3 weight 1.0822e-08, threshold 1.0542e-08
+   D=1305: delta=0 weight 1.0306e-08, delta=3 weight 1.0561e-08, threshold 1.0542e-08
+   D=1320: delta=0 weight 9.8192e-09, delta=3 weight 1.0072e-08, threshold 1.0542e-08
+   D=1350: delta=0 weight 8.8371e-09, delta=3 weight 9.0884e-09, threshold 1.0542e-08
+   inverse-tree nodes with u odd-predecessors, depth<=1300: u=0: 1301  u=1: 845650  u=2: 365322100  u=3: 1.18e+11
+ALL DONE

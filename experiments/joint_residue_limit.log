@@ -1,0 +1,5 @@
+a=2 L=460 s0=7 : exact (joint theorem) k-matched TV = 0.12230   L->inf h-transform prediction for class = 0.11533
+a=2 L=1300 s0=31 : exact (joint theorem) k-matched TV = 0.10942   L->inf h-transform prediction for class = 0.10697
+a=3 L=460 s0=7 : exact (joint theorem) k-matched TV = 0.15508   L->inf h-transform prediction for class = 0.14741
+a=3 L=1300 s0=31 : exact (joint theorem) k-matched TV = 0.13743   L->inf h-transform prediction for class = 0.13487
+(earlier independent DP at L=460: a=2 0.1223, a=3 0.1551)

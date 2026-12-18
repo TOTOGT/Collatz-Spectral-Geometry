@@ -1,0 +1,4 @@
+a=1 (mod 3): s0=7 limit 0.068428753   s0=31 limit 0.056216492
+a=2 (mod 9): s0=7 limit 0.115346505   s0=31 limit 0.106988406
+a=3 (mod 27): s0=7 limit 0.147425400   s0=31 limit 0.134888090
+ladder duality (words with positive prefix sums <-> reversed words for which n is a strict ascending ladder epoch): 58 (n,k) cases, mismatches 0

@@ -1,0 +1,80 @@
+=== A. (Q-2)(Q^L-I)=0 equivalently Q^L f - f constant, random f mod primes; Q f = f(x/2)+f((3x+1)/2) on Z/3^a
+a=1 m=3 L=2  Q^L f - f constant (2 random f, mod 2^61-1): True
+a=2 m=9 L=6  Q^L f - f constant (2 random f, mod 2^61-1): True
+a=3 m=27 L=18  Q^L f - f constant (2 random f, mod 2^61-1): True
+a=4 m=81 L=54  Q^L f - f constant (2 random f, mod 2^61-1): True
+a=5 m=243 L=162  Q^L f - f constant (2 random f, mod 2^61-1): True
+a=6 m=729 L=486  Q^L f - f constant (2 random f, mod 2^61-1): True
+a=7 m=2187 L=1458  Q^L f - f constant (2 random f, mod 2^61-1): True
+a=8 m=6561 L=4374  Q^L f - f constant (2 random f, mod 2^61-1): True
+a=9 m=19683 L=13122  Q^L f - f constant (2 random f, mod 2^61-1): True
+=== B. path-count bound: P^n chi_k = const + err, |err|<=sum_{s<j} C(n,s) 2^-n, j=a-v3(k)
+ n=6 j=1 osc<=1.353e-02 bound 1.562e-02 j=2 osc<=1.539e-02 bound 1.094e-01 j=3 osc<=1.002e-01 bound 3.438e-01 j=4 osc<=2.220e-01 bound 6.562e-01
+ n=12 j=1 osc<=2.114e-04 bound 2.441e-04 j=2 osc<=2.404e-04 bound 3.174e-03 j=3 osc<=1.509e-03 bound 1.929e-02 j=4 osc<=4.934e-03 bound 7.300e-02
+ n=20 j=1 osc<=8.259e-07 bound 9.537e-07 j=2 osc<=2.272e-06 bound 2.003e-05 j=3 osc<=3.533e-06 bound 2.012e-04 j=4 osc<=2.545e-05 bound 1.288e-03
+=== C. spectrum of P_c on Z/3^a independent of the additive constant c (a=3); stationary measures differ
+ c=-1 max eigenvalue-multiset difference vs c=1: 1.64e-15
+ c=5 max eigenvalue-multiset difference vs c=1: 1.74e-01
+ c=7 max eigenvalue-multiset difference vs c=1: 2.22e-15
+ shortcut cycles reached from 1..199: 3x+1: [(1, 2)]  3x-1: [(1,), (5, 7, 10), (17, 25, 34, 37, 41, 55, 61, 68, 82, 91, 136)]
+=== D. survivor-bias field u (as nodal_obstruction_audit.field): ternary level decomposition, sign inheritance, directed evolution
+L=200 a=1: level energy share {0: np.float64(0.0), 1: np.float64(1.0)} ; sign purity mod 3^j (j=1..a-1) []
+    directed P^n u: n=1 amp*2^n=0.141 comps(+,-)=(0,2); n=2 amp*2^n=0.141 comps(+,-)=(0,1); n=3 amp*2^n=0.34 comps(+,-)=(0,1); n=5 amp*2^n=1.21 comps(+,-)=(0,1); n=10 amp*2^n=37.3 comps(+,-)=(0,1); n=20 amp*2^n=3.83e+04 comps(+,-)=(0,1); n=40 amp*2^n=4.01e+10 comps(+,-)=(0,1); n=60 amp*2^n=4.21e+16 comps(+,-)=(0,1)
+L=200 a=2: level energy share {0: np.float64(0.0), 1: np.float64(0.1467), 2: np.float64(0.8533)} ; sign purity mod 3^j (j=1..a-1) [np.float64(0.667)]
+    directed P^n u: n=1 amp*2^n=0.218 comps(+,-)=(4,1); n=2 amp*2^n=0.402 comps(+,-)=(0,1); n=3 amp*2^n=0.695 comps(+,-)=(0,1); n=5 amp*2^n=2.44 comps(+,-)=(0,1); n=10 amp*2^n=77.6 comps(+,-)=(0,1); n=20 amp*2^n=7.93e+04 comps(+,-)=(0,1); n=40 amp*2^n=8.32e+10 comps(+,-)=(0,1); n=60 amp*2^n=8.72e+16 comps(+,-)=(0,1)
+L=200 a=3: level energy share {0: np.float64(0.0), 1: np.float64(0.0496), 2: np.float64(0.2882), 3: np.float64(0.6622)} ; sign purity mod 3^j (j=1..a-1) [np.float64(0.556), np.float64(0.667)]
+    directed P^n u: n=1 amp*2^n=0.246 comps(+,-)=(1,1); n=2 amp*2^n=0.441 comps(+,-)=(8,1); n=3 amp*2^n=0.885 comps(+,-)=(0,1); n=5 amp*2^n=3.53 comps(+,-)=(0,1); n=10 amp*2^n=102 comps(+,-)=(0,1); n=20 amp*2^n=1.04e+05 comps(+,-)=(0,1); n=40 amp*2^n=1.09e+11 comps(+,-)=(0,1); n=60 amp*2^n=1.15e+17 comps(+,-)=(0,1)
+L=200 a=4: level energy share {0: np.float64(0.0), 1: np.float64(0.0222), 2: np.float64(0.1294), 3: np.float64(0.2972), 4: np.float64(0.5512)} ; sign purity mod 3^j (j=1..a-1) [np.float64(0.815), np.float64(0.815), np.float64(0.852)]
+    directed P^n u: n=1 amp*2^n=0.229 comps(+,-)=(1,1); n=2 amp*2^n=0.396 comps(+,-)=(7,1); n=3 amp*2^n=0.782 comps(+,-)=(15,1); n=5 amp*2^n=3.48 comps(+,-)=(0,1); n=10 amp*2^n=106 comps(+,-)=(0,1); n=20 amp*2^n=1.09e+05 comps(+,-)=(0,1); n=40 amp*2^n=1.14e+11 comps(+,-)=(0,1); n=60 amp*2^n=1.2e+17 comps(+,-)=(0,1)
+L=460 a=1: level energy share {0: np.float64(0.0), 1: np.float64(1.0)} ; sign purity mod 3^j (j=1..a-1) []
+    directed P^n u: n=1 amp*2^n=0.162 comps(+,-)=(0,2); n=2 amp*2^n=0.162 comps(+,-)=(0,1); n=3 amp*2^n=0.391 comps(+,-)=(0,1); n=5 amp*2^n=1.39 comps(+,-)=(0,1); n=10 amp*2^n=42.9 comps(+,-)=(0,1); n=20 amp*2^n=4.4e+04 comps(+,-)=(0,1); n=40 amp*2^n=4.61e+10 comps(+,-)=(0,1); n=60 amp*2^n=4.84e+16 comps(+,-)=(0,1)
+L=460 a=2: level energy share {0: np.float64(0.0), 1: np.float64(0.2032), 2: np.float64(0.7968)} ; sign purity mod 3^j (j=1..a-1) [np.float64(0.667)]
+    directed P^n u: n=1 amp*2^n=0.206 comps(+,-)=(4,1); n=2 amp*2^n=0.389 comps(+,-)=(0,1); n=3 amp*2^n=0.711 comps(+,-)=(0,1); n=5 amp*2^n=2.57 comps(+,-)=(0,1); n=10 amp*2^n=81.8 comps(+,-)=(0,1); n=20 amp*2^n=8.37e+04 comps(+,-)=(0,1); n=40 amp*2^n=8.77e+10 comps(+,-)=(0,1); n=60 amp*2^n=9.2e+16 comps(+,-)=(0,1)
+L=460 a=3: level energy share {0: np.float64(0.0), 1: np.float64(0.0788), 2: np.float64(0.3088), 3: np.float64(0.6124)} ; sign purity mod 3^j (j=1..a-1) [np.float64(0.556), np.float64(0.667)]
+    directed P^n u: n=1 amp*2^n=0.218 comps(+,-)=(2,1); n=2 amp*2^n=0.406 comps(+,-)=(7,1); n=3 amp*2^n=0.837 comps(+,-)=(0,1); n=5 amp*2^n=3.37 comps(+,-)=(0,1); n=10 amp*2^n=97.6 comps(+,-)=(0,1); n=20 amp*2^n=1e+05 comps(+,-)=(0,1); n=40 amp*2^n=1.05e+11 comps(+,-)=(0,1); n=60 amp*2^n=1.1e+17 comps(+,-)=(0,1)
+L=460 a=4: level energy share {0: np.float64(0.0), 1: np.float64(0.0347), 2: np.float64(0.1362), 3: np.float64(0.2701), 4: np.float64(0.559)} ; sign purity mod 3^j (j=1..a-1) [np.float64(0.815), np.float64(0.815), np.float64(0.852)]
+    directed P^n u: n=1 amp*2^n=0.207 comps(+,-)=(1,1); n=2 amp*2^n=0.368 comps(+,-)=(7,1); n=3 amp*2^n=0.732 comps(+,-)=(13,1); n=5 amp*2^n=3.29 comps(+,-)=(0,1); n=10 amp*2^n=101 comps(+,-)=(0,1); n=20 amp*2^n=1.04e+05 comps(+,-)=(0,1); n=40 amp*2^n=1.09e+11 comps(+,-)=(0,1); n=60 amp*2^n=1.14e+17 comps(+,-)=(0,1)
+=== E. odd primes: filtration spectrum, cycle structure, minimal-polynomial test, amplification
+p=3 a=1 m=3 cycles(level,len,count)=[(1, 2, 1)] spectrum-match err=6.1e-17; Q^M f-f constant (M=ord=2): True
+      cond(eigbasis)=2.14  2^n||P^n-1mu||_inf(n=40)=2  mu min=0.00e+00
+p=3 a=2 m=9 cycles(level,len,count)=[(1, 2, 1), (2, 6, 1)] spectrum-match err=6.7e-16; Q^M f-f constant (M=ord=6): True
+      cond(eigbasis)=5.12  2^n||P^n-1mu||_inf(n=40)=4.22  mu min=0.00e+00
+p=3 a=3 m=27 cycles(level,len,count)=[(1, 2, 1), (2, 6, 1), (3, 18, 1)] spectrum-match err=2.2e-15; Q^M f-f constant (M=ord=18): True
+      cond(eigbasis)=23.2  2^n||P^n-1mu||_inf(n=40)=13.1  mu min=-1.39e-17
+p=3 a=4 m=81 cycles(level,len,count)=[(1, 2, 1), (2, 6, 1), (3, 18, 1), (4, 54, 1)] spectrum-match err=3.2e-15; Q^M f-f constant (M=ord=54): True
+      cond(eigbasis)=170  2^n||P^n-1mu||_inf(n=40)=63.6  mu min=-8.92e-18
+p=3 a=5 m=243 cycles(level,len,count)=[(1, 2, 1), (2, 6, 1), (3, 18, 1), (4, 54, 1), (5, 162, 1)] spectrum-match err=7.5e-15; Q^M f-f constant (M=ord=162): True
+      cond(eigbasis)=1.06e+03  2^n||P^n-1mu||_inf(n=40)=578  mu min=-1.83e-18
+p=5 a=1 m=5 cycles(level,len,count)=[(1, 4, 1)] spectrum-match err=3.4e-16; Q^M f-f constant (M=ord=4): True
+      cond(eigbasis)=2.4  2^n||P^n-1mu||_inf(n=40)=2  mu min=-0.00e+00
+p=5 a=2 m=25 cycles(level,len,count)=[(1, 4, 1), (2, 20, 1)] spectrum-match err=5.1e-15; Q^M f-f constant (M=ord=20): True
+      cond(eigbasis)=22.9  2^n||P^n-1mu||_inf(n=40)=2  mu min=-8.49e-19
+p=5 a=3 m=125 cycles(level,len,count)=[(1, 4, 1), (2, 20, 1), (3, 100, 1)] spectrum-match err=4.9e-15; Q^M f-f constant (M=ord=100): True
+      cond(eigbasis)=292  2^n||P^n-1mu||_inf(n=40)=96.7  mu min=-4.40e-18
+p=5 a=4 m=625 cycles(level,len,count)=[(1, 4, 1), (2, 20, 1), (3, 100, 1), (4, 500, 1)] spectrum-match err=8.2e-14; Q^M f-f constant (M=ord=500): True
+      cond(eigbasis)=6.98e+03  2^n||P^n-1mu||_inf(n=40)=1.03e+03  mu min=-2.66e-18
+p=7 a=1 m=7 cycles(level,len,count)=[(1, 3, 2)] spectrum-match err=4.0e-16; Q^M f-f constant (M=ord=3): True
+      cond(eigbasis)=3.36  2^n||P^n-1mu||_inf(n=40)=2  mu min=-6.27e-17
+p=7 a=2 m=49 cycles(level,len,count)=[(1, 3, 2), (2, 21, 2)] spectrum-match err=1.6e-15; Q^M f-f constant (M=ord=21): True
+      cond(eigbasis)=839  2^n||P^n-1mu||_inf(n=40)=4.44  mu min=-1.38e-16
+p=7 a=3 m=343 cycles(level,len,count)=[(1, 3, 2), (2, 21, 2), (3, 147, 2)] spectrum-match err=1.2e-14; Q^M f-f constant (M=ord=147): True
+      cond(eigbasis)=758  2^n||P^n-1mu||_inf(n=40)=174  mu min=-3.20e-17
+p=11 a=1 m=11 cycles(level,len,count)=[(1, 10, 1)] spectrum-match err=8.4e-16; Q^M f-f constant (M=ord=10): True
+      cond(eigbasis)=4.09  2^n||P^n-1mu||_inf(n=40)=2  mu min=0.00e+00
+p=11 a=2 m=121 cycles(level,len,count)=[(1, 10, 1), (2, 110, 1)] spectrum-match err=4.4e-15; Q^M f-f constant (M=ord=110): True
+      cond(eigbasis)=80.3  2^n||P^n-1mu||_inf(n=40)=57.8  mu min=-0.00e+00
+p=13 a=1 m=13 cycles(level,len,count)=[(1, 12, 1)] spectrum-match err=1.1e-15; Q^M f-f constant (M=ord=12): True
+      cond(eigbasis)=4.67  2^n||P^n-1mu||_inf(n=40)=2  mu min=-0.00e+00
+p=13 a=2 m=169 cycles(level,len,count)=[(1, 12, 1), (2, 156, 1)] spectrum-match err=6.2e-15; Q^M f-f constant (M=ord=156): True
+      cond(eigbasis)=124  2^n||P^n-1mu||_inf(n=40)=66.5  mu min=-0.00e+00
+p=17 a=1 m=17 cycles(level,len,count)=[(1, 8, 2)] spectrum-match err=1.1e-15; Q^M f-f constant (M=ord=8): True
+      cond(eigbasis)=5.62  2^n||P^n-1mu||_inf(n=40)=2  mu min=-4.76e-18
+p=17 a=2 m=289 cycles(level,len,count)=[(1, 8, 2), (2, 136, 2)] spectrum-match err=9.0e-15; Q^M f-f constant (M=ord=136): True
+      cond(eigbasis)=424  2^n||P^n-1mu||_inf(n=40)=71.3  mu min=-7.10e-18
+p=31 a=1 m=31 cycles(level,len,count)=[(1, 5, 6)] spectrum-match err=1.4e-15; Q^M f-f constant (M=ord=5): True
+      cond(eigbasis)=8.27  2^n||P^n-1mu||_inf(n=40)=2  mu min=-8.21e-17
+p=31 a=2 m=961 cycles(level,len,count)=[(1, 5, 6), (2, 155, 6)] spectrum-match err=1.2e-13; Q^M f-f constant (M=ord=155): True
+=== F. exact density theorem: average of f(T^k(n) mod 3^a) over n=x mod 3^a, n mod 2^k complete, equals (P^k f)(x)
+a=2 k=10 max_x |orbit average - (P^k f)(x)| = 3.33e-16
+a=3 k=12 max_x |orbit average - (P^k f)(x)| = 8.83e-15
+DONE

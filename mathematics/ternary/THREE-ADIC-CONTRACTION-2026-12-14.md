@@ -1,0 +1,24 @@
+# Permutation obstruction for q coprime to 6, and 3-adic contraction (2026-12-14)
+
+Status: elementary theorems with exact computational checks (three_adic_permutation_checks.py, log alongside). Lean draft PermutationObstruction.lean is UNTESTED (no toolchain); kernel-verified count stays 0. No novelty claim. The ten continuation certificates remain the computational baseline (unchanged).
+
+## Theorem A (permutation obstruction)
+Let q be odd with 3 not dividing q. In Z/q the shortcut branches T0(x)=2^{-1}x and T1(x)=2^{-1}(3x+1) are affine maps with unit slopes (2^{-1} and 2^{-1}*3), hence permutations. Every parity word w therefore induces a permutation T_w of Z/q. Exactly for the odd q divisible by 3, T1 is not a permutation. Checked: q<400 odd (132 coprime, 67 multiples of 3: exactly the predicted split); all words of length <= 8 for q in {5,7,11,13,35,49,121,143}; T(z) mod q = T_{parity z}(z mod q) on z<5000 (model faithful).
+Corollary (CRT): fix a word class r mod 2^j. For odd q coprime to 3, z mod q is free (CRT) and the map (start residue mod q) -> (residue at time j) is a bijection, so any condition on the residue mod q at any time keeps exactly the fraction |S|/q of lifts, for every word. No residue label modulo such q can eliminate or reweight parity words. This generalises the verified mod-5 result to 7, 11, 13, their products and powers, and explains why those experiments need not be repeated.
+Scope: even moduli are the parity structure itself; q divisible by 3 is the exceptional case below.
+
+## Theorem B (exact image size modulo 3^a)
+For a word w of length j with k odd letters, T^j(z) = (3^k z + C_w)/2^j with C_w an integer depending only on w. Mod 3^a the map is z -> 2^{-j}(3^k z + C_w), so its image is the coset c_w + 3^k (Z/3^a) and has exactly 3^{max(a-k,0)} elements; every fibre has size 3^{min(a,k)}. For k >= a all starting residues mod 3^a land on one terminal residue c_w = 2^{-j} C_w. Verified with real integers for all words j<=8, a<=5 (2,550 cases), including the affine identity A z + B = 2^j T^j(z).
+Metric form: v_3(T^j x - T^j y) = v_3(x-y) + k exactly (2^j is a 3-adic unit), so each odd step contracts the 3-adic distance by exactly 1/3 while the Archimedean distance is multiplied by 3^k/2^j. The two are linked by the product formula (a trivial identity), not by any descent statement: no numerical-descent implication follows.
+
+## Comparison with Banthia (read from the supplied snapshot only: Level/FixedTime/Word.lean, Level/Descent/README.md)
+Word.lean already defines the backward word algebra with bwt v = 3^d/2^|v|, boff v, the affine identity n = bwt v * bsrc v n + boff v, and `BValid n v` (the source is an integer), documented there as equivalent to n = boff v (mod 3^d). I checked that my forward offset satisfies C_w = 2^j * boff(reverse w) for all words of length <= 10 and that T^j(z) 2^j = C_w (mod 3^k) on every lift. So the terminal ternary residue condition is exactly Banthia's existing validity criterion in forward form. I claim no independent contribution on it. I have not read the rest of his repository.
+
+## Do terminal ternary residues strengthen the continuation certificates?
+- Exact principle: for a fixed word, T^j(z) = target has at most one integer solution z = (2^j target - C_w)/3^k, so arrival at 1 selects at most one lift per inverse-tree node. Banthia's validity criterion is the same fact.
+- The certificates already exclude arrival whenever 2^b 6^k >= 2^D by magnitude. For words with a small deficit the only extra non-arrival input would be the count of inverse-tree nodes above the minimum value. With u odd-predecessors (no two adjacent) up to depth 1300 there are 1,301 / 845,650 / 365,322,100 / 1.2e11 nodes for u=0,1,2,3. Each excluded node removes at most one lift, so per-word lifts must exceed these counts (shell parameter h of 37+ for u=3).
+- Upper limit of the gain: lowering the odd-count threshold by 3 (the most that u<=2 or 3 could buy, ignoring its cost) raises the weight at (L=472,h=8,D=1297) only from 1.0570e-8 to 1.0822e-8 (+2.4%), and at D=1305 from 1.0306e-8 to 1.0561e-8, barely crossing the threshold 1.0542e-8; at D=1320 it stays below (1.0072e-8). So this mechanism could extend the boundary by only a few units of D at best. Negative/marginal; not pursued.
+- The congruence V = c_w (mod 3^k) would remove almost all inverse-tree nodes if tree nodes were equidistributed mod 3^k, but no equidistribution theorem for inverse-tree nodes modulo 3^k is known to me, and none is proved here. Open.
+
+## Research question status
+Whether 3-adic contraction can be coupled to ordinary descent strongly enough to control exceptional trajectories: unproved. What exists: an exact 3-adic contraction law, an exact terminal-residue constraint, and the observation that these constraints are already encoded in the affine/ validity structure of Banthia's words. What is missing: a link from residue information to magnitude.

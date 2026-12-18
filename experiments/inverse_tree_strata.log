@@ -1,0 +1,20 @@
+Stratum u = #odd-predecessors on the path; nodes pooled over depths 25..54; TV from uniform vs multinomial-null mean (std)
+u   n        k=1 (TV, null)         k=2                 k=3
+0 30 0.333 vs 0.107(0.049)  0.333 vs 0.219(0.046)  0.356 vs 0.352(0.056)
+1 540 0.000 vs 0.021(0.012)  0.024 vs 0.048(0.014)  0.057 vs 0.090(0.014)
+2 3170 0.003 vs 0.010(0.005)  0.003 vs 0.021(0.006)  0.013 vs 0.036(0.005)
+3 11959 0.000 vs 0.006(0.003)  0.002 vs 0.010(0.003)  0.011 vs 0.019(0.003)
+4 32917 0.000 vs 0.003(0.002)  0.003 vs 0.006(0.002)  0.009 vs 0.011(0.002)
+5 69583 0.000 vs 0.002(0.001)  0.001 vs 0.004(0.001)  0.003 vs 0.008(0.001)
+6 116450 0.000 vs 0.002(0.001)  0.001 vs 0.003(0.001)  0.003 vs 0.006(0.001)
+7 157326 0.000 vs 0.001(0.001)  0.001 vs 0.003(0.001)  0.003 vs 0.005(0.001)
+8 173281 0.000 vs 0.001(0.001)  0.000 vs 0.003(0.001)  0.002 vs 0.005(0.001)
+u=0 nodes are 2^d: classes mod 3 hit: [1, 2] (never 0 mod 3)
+u=1: fraction divisible by 3: 0.3333
+u=2: fraction divisible by 3: 0.3366
+fraction of ALL pooled nodes divisible by 3: 0.3332
+
+Terminal residue c_w mod 3^a (words with k>=a), L=24: survivors of the slope test vs all words
+ a=1 survivors n=286581 TV(surv vs uniform)=0.3668 null 0.0011(0.0006); all-words n=16777215 TV=0.3333; TV(surv vs all)=0.0335
+ a=2 survivors n=286581 TV(surv vs uniform)=0.5222 null 0.0022(0.0005); all-words n=16777191 TV=0.4603; TV(surv vs all)=0.0777
+ a=3 survivors n=286581 TV(surv vs uniform)=0.5982 null 0.0038(0.0005); all-words n=16776915 TV=0.4903; TV(surv vs all)=0.1269

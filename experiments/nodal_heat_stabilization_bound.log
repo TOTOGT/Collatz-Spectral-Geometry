@@ -1,0 +1,10 @@
+L=200 a=1: mu_1=0.6771 mu_2=3.3229 gap ratio; vertices with psi=0: 0; rigorous-style stabilisation bound T*=1.05 (finite part); observed last sign change at t=1.05 (grid to 500)
+L=200 a=2: mu_1=0.3663 mu_2=1.3102 gap ratio; vertices with psi=0: 0; rigorous-style stabilisation bound T*=4.75 (finite part); observed last sign change at t=3.81 (grid to 500)
+L=200 a=3: mu_1=0.1869 mu_2=0.3118 gap ratio; vertices with psi=0: 0; rigorous-style stabilisation bound T*=70.08 (finite part); observed last sign change at t=48.21 (grid to 500)
+L=200 a=4: mu_1=0.1315 mu_2=0.1870 gap ratio; vertices with psi=0: 0; rigorous-style stabilisation bound T*=192.18 (finite part); observed last sign change at t=30.01 (grid to 500)
+L=460 a=1: mu_1=0.6771 mu_2=3.3229 gap ratio; vertices with psi=0: 0; rigorous-style stabilisation bound T*=1.05 (finite part); observed last sign change at t=1.05 (grid to 500)
+L=460 a=2: mu_1=0.3663 mu_2=1.3102 gap ratio; vertices with psi=0: 0; rigorous-style stabilisation bound T*=4.54 (finite part); observed last sign change at t=3.55 (grid to 500)
+L=460 a=3: mu_1=0.1869 mu_2=0.3118 gap ratio; vertices with psi=0: 0; rigorous-style stabilisation bound T*=70.56 (finite part); observed last sign change at t=49.41 (grid to 500)
+L=460 a=4: mu_1=0.1315 mu_2=0.1870 gap ratio; vertices with psi=0: 0; rigorous-style stabilisation bound T*=192.26 (finite part); observed last sign change at t=30.35 (grid to 500)
+
+BOUND CHECK FINISHED

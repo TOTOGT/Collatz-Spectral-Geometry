@@ -1,0 +1,13 @@
+identity c_w = sum 3^i 2^{-d_i} mod 3^a: checked 59945 (word,a) cases, mismatches 0
+L= 24 a=1 Dmax=24  kmatched TV (via terminal pattern) = 0.0722   |P_S(d0 odd)-P_A(d0 odd)| k-matched = 0.0722
+L= 24 a=2 Dmax=60  kmatched TV (via terminal pattern) = 0.1427   |P_S(d0 odd)-P_A(d0 odd)| k-matched = 0.0722
+L= 24 a=3 Dmax=45  kmatched TV (via terminal pattern) = 0.1727   |P_S(d0 odd)-P_A(d0 odd)| k-matched = 0.0722
+L= 48 a=1 Dmax=48  kmatched TV (via terminal pattern) = 0.0651   |P_S(d0 odd)-P_A(d0 odd)| k-matched = 0.0651
+L= 48 a=2 Dmax=60  kmatched TV (via terminal pattern) = 0.1266   |P_S(d0 odd)-P_A(d0 odd)| k-matched = 0.0651
+L= 48 a=3 Dmax=45  kmatched TV (via terminal pattern) = 0.1617   |P_S(d0 odd)-P_A(d0 odd)| k-matched = 0.0651
+L= 96 a=1 Dmax=60  kmatched TV (via terminal pattern) = 0.0687   |P_S(d0 odd)-P_A(d0 odd)| k-matched = 0.0687
+L= 96 a=2 Dmax=60  kmatched TV (via terminal pattern) = 0.1325   |P_S(d0 odd)-P_A(d0 odd)| k-matched = 0.0687
+L= 96 a=3 Dmax=45  kmatched TV (via terminal pattern) = 0.1606   |P_S(d0 odd)-P_A(d0 odd)| k-matched = 0.0687
+L=200 a=1 Dmax=60  kmatched TV (via terminal pattern) = 0.0632   |P_S(d0 odd)-P_A(d0 odd)| k-matched = 0.0632
+L=200 a=2 Dmax=60  kmatched TV (via terminal pattern) = 0.1205   |P_S(d0 odd)-P_A(d0 odd)| k-matched = 0.0632
+L=200 a=3 Dmax=45  kmatched TV (via terminal pattern) = 0.1618   |P_S(d0 odd)-P_A(d0 odd)| k-matched = 0.0632

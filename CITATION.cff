@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below. The Collatz conjecture is open; this repository does not claim a proof."
+title: "Collatz: Arithmetic, Nodal and Spectral Geometry"
+type: software
+authors:
+  - family-names: "Grossi"
+    given-names: "Pablo"
+    orcid: "https://orcid.org/0009-0000-6496-2186"
+    affiliation: "dm3-lab, G6 LLC"
+repository-code: "https://github.com/TOTOGT/Collatz"
+date-released: "2026-12-19"
+keywords:
+  - Collatz conjecture
+  - transfer operator
+  - 3-adic
+  - Lean 4
+  - formal verification
+abstract: "Mathematical structures, computational evidence and Lean-checked intermediate results around the 3x+1 map, with every result labelled by evidence status. AI-assisted derivation, computation, formalization and reciprocal checking are documented in the repository."

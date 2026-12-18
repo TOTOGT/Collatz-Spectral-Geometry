@@ -1,0 +1,2 @@
+joint theorem vs brute force (L<=18, k feasible, a=1,2,3): 29608 (L,k,a,gaps) cases, mismatches 0
+feasible (L,k<=3) pairs where the all-odd-start word v=empty occurs: 4

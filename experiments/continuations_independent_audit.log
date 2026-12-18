@@ -1,0 +1,28 @@
+PASS 1 certificate (L=1,h=4,D=1639) numerator/denominator identical to CSV 1.187232e-08
+PASS 1b > sharp threshold 1.0542e-08 
+PASS 1 certificate (L=200,h=4,D=1615) numerator/denominator identical to CSV 1.160733e-08
+PASS 1b > sharp threshold 1.0542e-08 
+PASS 1 certificate (L=300,h=4,D=1605) numerator/denominator identical to CSV 1.145104e-08
+PASS 1b > sharp threshold 1.0542e-08 
+PASS 1 certificate (L=400,h=6,D=1575) numerator/denominator identical to CSV 1.074958e-08
+PASS 1b > sharp threshold 1.0542e-08 
+PASS 1 certificate (L=426,h=6,D=1546) numerator/denominator identical to CSV 1.058625e-08
+PASS 1b > sharp threshold 1.0542e-08 
+PASS 1 certificate (L=460,h=8,D=1411) numerator/denominator identical to CSV 1.055599e-08
+PASS 1b > sharp threshold 1.0542e-08 
+PASS 1 certificate (L=468,h=8,D=1347) numerator/denominator identical to CSV 1.054969e-08
+PASS 1b > sharp threshold 1.0542e-08 
+PASS 1 certificate (L=470,h=8,D=1312) numerator/denominator identical to CSV 1.056705e-08
+PASS 1b > sharp threshold 1.0542e-08 
+PASS 1 certificate (L=472,h=8,D=1297) numerator/denominator identical to CSV 1.056965e-08
+PASS 1b > sharp threshold 1.0542e-08 
+PASS 1 certificate (L=474,h=8,D=1271) numerator/denominator identical to CSV 1.054744e-08
+PASS 1b > sharp threshold 1.0542e-08 
+PASS 2 small analogues: claimed lower bound <= brute-force true sum (with real unresolved definition) 30 parameter sets, min true/bound=1.661
+PASS 2b every integer the argument counts is Above and not reaching 1 within D (small analogues) 10234 integers
+PASS 3 real-size integers from counted words (boundary-k included): Above holds, no visit to 1 by D 22 integers
+PASS 4 threshold k is exactly the least k with 2^b 6^k >= 2^D 309
+PASS 5 each complete triple has exactly one multiple of 3; each member < (m+3t+3)2^j 
+PASS 6 strictness: first update odd => last value > 2^(b-j)3^k (sampled) 
+PASS 6b j shortcut steps = j+k ordinary steps, last value > x3^k/2^j (20000) 
+ALL CONTINUATION AUDIT CHECKS PASSED

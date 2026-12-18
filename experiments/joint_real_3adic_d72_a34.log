@@ -1,0 +1,6 @@
+check d=10: class counts mod 81 match exact; max |lg - log2 y| = 8.88e-16
+check d=20: class counts mod 81 match exact; max |lg - log2 y| = 3.55e-15
+check d=30: class counts mod 81 match exact; max |lg - log2 y| = 7.11e-15
+check d=40: class counts mod 81 match exact; max |lg - log2 y| = 1.42e-14
+=== depth 72  N=13664435  t=1s  reciprocal-mass fraction of nodes with u>=10: 1.000
+ESS of reciprocal weights = 410 of N=13664435

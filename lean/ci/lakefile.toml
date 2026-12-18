@@ -1,0 +1,19 @@
+# Pinned pair carried over from the preservation repository's CI (Lean v4.32.0, Mathlib tag v4.32.0), where run 50346003132 compiled
+# BiasTheorem, BiasTheorem16 and NodalObstruction. PermutationObstruction.lean and Collatz/CollatzMap.lean have NOT been compiled by any run.
+name = "CollatzCI"
+defaultTargets = ["CollatzVerified"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.32.0"
+
+[[lean_lib]]
+name = "CollatzVerified"
+srcDir = ".."
+roots = ["BiasTheorem", "BiasTheorem16", "NodalObstruction"]
+
+[[lean_lib]]
+name = "CollatzDrafts"
+srcDir = ".."
+roots = ["PermutationObstruction", "Collatz.CollatzMap"]
