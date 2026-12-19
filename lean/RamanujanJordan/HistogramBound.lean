@@ -19,8 +19,8 @@ theorem sum_ge_threshold {ι : Type*} (T S : Finset ι) (hS : S ⊆ T) (f : ι �
   have h3 : ∑ s ∈ S, max (θ - f s) 0 ≤ ∑ t ∈ T, max (θ - f t) 0 :=
     Finset.sum_le_sum_of_subset_of_nonneg hS (fun t _ _ => le_max_right _ _)
   have h4 : ∑ s ∈ S, (θ - max (θ - f s) 0) = θ * (S.card : ℝ) - ∑ s ∈ S, max (θ - f s) 0 := by
-    rw [Finset.sum_sub_distrib]
-    simp
+    rw [Finset.sum_sub_distrib, Finset.sum_const, nsmul_eq_mul]
+    ring
   linarith
 
 theorem sum_ge_threshold_pos {ι : Type*} (T S : Finset ι) (hS : S ⊆ T) (f : ι → ℝ) (θ : ℝ)
