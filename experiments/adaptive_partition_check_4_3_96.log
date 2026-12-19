@@ -1,0 +1,10 @@
+(q,r,L)= (4, 3, 96) threshold T= 1327104
+best aggregate/T 1.050923 pass=False ; best fixed resolved/T 1.003310 pass=False ; adaptive/T 0.997721 pass=True
+adaptive integer enclosure [1324076, 1324080]; per-level optimal A (containing block 1) for t=4..7: [(1,), (1, 3), (1, 3), (1,)]
+assignments 884736 ; target classes 81 ; valid (3^r | numer): 49152 ; min per target 551 max per target 653 uncovered targets 0
+guaranteed by adaptive inequality: N >= (T - ad_hi)/3^Q = 1.4
+T=(3/2)L^r = 1327104
+fixed A=(1,) B=(2, 3): D_A=[324, 1944, 26244, 139968] D_B=[7128, 561816, 4466340, 6509970] resolved enclosure [1331494,1331497] pass=False ; aggregate 4EAEB<9L^2r pass=False
+fixed A=(1, 2) B=(3,): D_A=[3726, 104166, 2753676, 15854292] D_B=[648, 8748, 46656, 139968] resolved enclosure [1879835,1879839] pass=False ; aggregate 4EAEB<9L^2r pass=False
+fixed A=(1, 3) B=(2,): D_A=[3888, 101574, 2451384, 11854998] D_B=[648, 8748, 46656, 139968] resolved enclosure [1657729,1657733] pass=False ; aggregate 4EAEB<9L^2r pass=False
+direct enumeration: assignments 884736 valid 49152 targets 81 min 551 max 653 uncovered 0
