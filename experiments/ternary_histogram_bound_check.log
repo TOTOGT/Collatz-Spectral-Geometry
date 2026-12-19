@@ -9,3 +9,5 @@ depth k=5 (mod 243): certified minimum over the 81 targets = 470
 depth k=6 (mod 729): certified minimum over the 81 targets = 551
 class sizes: t = 1 mod 3 entries 243 , t = 2 mod 3 entries 243
 k=1 pieces: [199, 204]
+dual threshold certificate, class t=1 mod 3: max over integer theta = 199 ; sum of 48 smallest = 199 ; equal: True
+dual threshold certificate, class t=2 mod 3: max over integer theta = 204 ; sum of 48 smallest = 204 ; equal: True

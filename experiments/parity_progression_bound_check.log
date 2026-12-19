@@ -1,0 +1,12 @@
+direct check: F_0+F_1 equals N(y) for all 81 targets
+parity 0: min F = 270 at targets [29]
+parity 1: min F = 279 at targets [7, 42, 74]
+combined lower bound: 549 ; exact min N(y): 551 at [29] ; ratio 0.99637
+v_3(4^k-1)=1+v_3(k) verified for k=1..2000
+order of 4 mod 3^1 = 1 (3^(j-1)=1)
+order of 4 mod 3^2 = 3 (3^(j-1)=3)
+order of 4 mod 3^3 = 9 (3^(j-1)=9)
+order of 4 mod 3^4 = 27 (3^(j-1)=27)
+order of 4 mod 3^5 = 81 (3^(j-1)=81)
+order of 4 mod 3^6 = 243 (3^(j-1)=243)
+order of 4 mod 3^7 = 729 (3^(j-1)=729)
