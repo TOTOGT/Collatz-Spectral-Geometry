@@ -44,33 +44,33 @@ theorem δ3_six (c : ℕ) : (δm 3)^[6] (c % 3) = c % 3 := by
   rw [δm_iter 3 6 (c % 3) (Nat.mod_lt _ (by norm_num))]
   omega
 
-noncomputable def w9 : ℕ → ℝ
-  | 1 => 8
-  | 2 => 16
-  | 4 => 11
-  | 5 => 4
-  | 7 => 2
-  | 8 => 22
-  | _ => 0
+noncomputable def w9 (c : ℕ) : ℝ :=
+  if c = 1 then 8 else if c = 2 then 16 else if c = 4 then 11 else if c = 5 then 4
+  else if c = 7 then 2 else if c = 8 then 22 else 0
 
-noncomputable def H9 : ℕ → ℝ
-  | 2 => 11
-  | 8 => 22
-  | _ => 0
+/-- Level-`n` bound `g` on the lower-level mass by residue mod 3 of the predecessor, turned into a bound on the
+predecessor mass by the class `c` (mod 9) of `x`: `3 z + 1 ≡ 2 x (mod 9)` forces `z mod 3 = 1, 0, 2` for `c = 2, 5, 8`. -/
+noncomputable def Rg (g : ℕ → ℝ) (c : ℕ) : ℝ :=
+  if c = 2 then g 1 else if c = 5 then g 0 else if c = 8 then g 2 else 0
 
-noncomputable def R1 : ℕ → ℝ
-  | 2 => 1 / 3
-  | 8 => 2 / 3
-  | _ => 0
+noncomputable def Gf (e : ℕ) : ℝ := if e = 1 then 11 else if e = 2 then 22 else 0
 
-noncomputable def R0 : ℕ → ℝ
-  | 2 => 1
-  | _ => 0
+noncomputable def R0 (c : ℕ) : ℝ := if c = 2 then 1 else 0
 
-noncomputable def u1 : ℕ → ℝ
-  | 1 => 1 / 3
-  | 2 => 2 / 3
-  | _ => 0
+noncomputable def u1 (c : ℕ) : ℝ := if c = 1 then 1 / 3 else if c = 2 then 2 / 3 else 0
+
+theorem Rg_smul (t : ℝ) (g : ℕ → ℝ) (c : ℕ) : Rg (fun e => t * g e) c = t * Rg g c := by
+  unfold Rg
+  split_ifs <;> simp
+
+theorem Rg_nonneg (g : ℕ → ℝ) (h0 : 0 ≤ g 0) (h1 : 0 ≤ g 1) (h2 : 0 ≤ g 2) (c : ℕ) :
+    0 ≤ Rg g c := by
+  unfold Rg
+  split_ifs <;> first | assumption | exact le_refl _
+
+theorem w9_le_22 (c : ℕ) : w9 c ≤ 22 := by
+  unfold w9
+  split_ifs <;> norm_num
 
 theorem cert_mod3 (c : ℕ) (hc : c < 3) :
     (∑ k ∈ Finset.range 6, (1 / 2 : ℝ) ^ (k + 1) * R0 ((δm 3)^[k] c)) / (1 - (1 / 2 : ℝ) ^ 6)
@@ -79,24 +79,22 @@ theorem cert_mod3 (c : ℕ) (hc : c < 3) :
     norm_num [Finset.sum_range_succ, Function.iterate_succ, δm, R0, u1]
 
 theorem cert_mod9_base (c : ℕ) (hc : c < 9) :
-    (∑ k ∈ Finset.range 6, (1 / 2 : ℝ) ^ (k + 1) * R1 ((δm 9)^[k] c)) / (1 - (1 / 2 : ℝ) ^ 6)
+    (∑ k ∈ Finset.range 6, (1 / 2 : ℝ) ^ (k + 1) * Rg u1 ((δm 9)^[k] c)) / (1 - (1 / 2 : ℝ) ^ 6)
       ≤ w9 c / 63 := by
   interval_cases c <;>
-    norm_num [Finset.sum_range_succ, Function.iterate_succ, δm, R1, w9]
+    norm_num [Finset.sum_range_succ, Function.iterate_succ, δm, Rg, u1, w9]
 
 theorem cert_mod9_step (c : ℕ) (hc : c < 9) :
-    (∑ k ∈ Finset.range 6, (1 / 2 : ℝ) ^ (k + 1) * H9 ((δm 9)^[k] c)) / (1 - (1 / 2 : ℝ) ^ 6)
+    (∑ k ∈ Finset.range 6, (1 / 2 : ℝ) ^ (k + 1) * Rg Gf ((δm 9)^[k] c)) / (1 - (1 / 2 : ℝ) ^ 6)
       ≤ (11 / 21) * w9 c := by
   interval_cases c <;>
-    norm_num [Finset.sum_range_succ, Function.iterate_succ, δm, H9, w9]
+    norm_num [Finset.sum_range_succ, Function.iterate_succ, δm, Rg, Gf, w9]
 
-/-- Which class of the predecessor `z` (mod 3) a class `c` (mod 9) of `x` can come from: `3 z + 1 ≡ 2 x (mod 9)`. -/
 theorem pred_class (c v : ℕ) (h : (2 * c) % 9 = (3 * v + 1) % 9) :
     (c % 9 = 2 ∧ v % 3 = 1) ∨ (c % 9 = 5 ∧ v % 3 = 0) ∨ (c % 9 = 8 ∧ v % 3 = 2) := by
   omega
 
-theorem w9_le_G (v : ℕ) (hv : v < 9) :
-    w9 v ≤ (if v % 3 = 1 then 11 else if v % 3 = 2 then 22 else 0) := by
-  interval_cases v <;> norm_num [w9]
+theorem w9_le_G (v : ℕ) (hv : v < 9) : w9 v ≤ Gf (v % 3) := by
+  interval_cases v <;> norm_num [w9, Gf]
 
 end RamanujanJordan.MassStep

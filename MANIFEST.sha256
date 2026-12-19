@@ -1,4 +1,4 @@
-07cbe84b72a52bfc4b8e7e520629171b8188dd7320149db05a4b6e4d23537b8c  ./.github/workflows/lean-verify.yml
+b0bb39dd00e0d2d7133860beeef6a2cae6dc856fc8e403e5ac28181d7344019b  ./.github/workflows/lean-verify.yml
 51125130e7d44ca4c52da143cc7b5e5096d14d47fea849041f4a624b8378acde  ./.github/workflows/pages.yml
 ec46a21af521d26bb9549ef9173b2bed093b87fafba5c947c3b29d4f70eec925  ./.gitignore
 4e918105d91ce57a50722d7b0fa206a3010619eb243aab4f8bed8f1db7b54134  ./CHANGELOG.md
@@ -220,8 +220,9 @@ cb54afaf60d62c52f8b942be7be3ae4b816b403a4b88999360495303f5d3321b  ./lean/Ramanuj
 5bbfb24ab804ff2c9cb4c7f230ac0fd7fe7578abef5e2bd1e2211c41a628e877  ./lean/RamanujanJordan/HalvingTower.lean
 b84b1f789c4a766523f34e52507c3e3fa6bb16415d6e30759ac3c871c7ded9cd  ./lean/RamanujanJordan/HistogramBound.lean
 3f7183d38872f3ea4c175e698ba9ce74b8a3d678e98c543eb0e16684033c42da  ./lean/RamanujanJordan/MassRecursion.lean
-6f435262b58141965660ceea9c1eb04cefd2c7bc9818b16b1eea34d136c78d35  ./lean/RamanujanJordan/MassStep.lean
+964423523270bde92bb7b494b79994d53b5841e456cfa1830d22bb074641b2c3  ./lean/RamanujanJordan/MassStep.lean
 ca0435686ad880300d9779cc4fa19d25412cadda33278932f914d5e7e54e8555  ./lean/RamanujanJordan/NoReturn.lean
+44c02863aa1e29ebbb280dfd856085f5be9c60c01c47a01aaddac60361b8a28a  ./lean/RamanujanJordan/PredecessorMass.lean
 1c4211b402baa4b5cb605517cee8552564f0a89db164e2192259022df5be84a4  ./lean/RamanujanJordan/PrimePowerFibres.lean
 76f6e1c24989900e001e0b3b50692315f6536cc126c4f7efa5f462f96d0a4b05  ./lean/RamanujanJordan/PrimitiveGaussSum.lean
 cedfd4000c16cd60770d7aead6e1acd9c6aa1a16e33da3229d706c6a1f226423  ./lean/RamanujanJordan/Pushforward.lean
@@ -230,11 +231,12 @@ bfce91763af0b2632444cf3a95625478b77c795fa72f1716c821ac2d613a460a  ./lean/Ramanuj
 9d106b500227a07670da42736e22254b95a134297afcc1c73a1be6d11d4a3fed  ./lean/RamanujanJordan/ResonantChain.lean
 8e90bbcc2d12750580756e70dfc823285d832fff8c452f8a778979a2dcdd3a5e  ./lean/RamanujanJordan/StationaryEnergy.lean
 4f364ea652be3ea8228205a437d51c5b8988d5bce2b24f23186a2e30cfca748a  ./lean/RamanujanJordan/StationaryExistence.lean
+6c41c659e98db02a8b09429207cb8bb05d60ede1d3e6e3e0247aa59b497955bf  ./lean/RamanujanJordan/StationaryMassBound.lean
 e6c9936b422b9478072c2e7e85c7fad3c126dd6157e2c84af116132d57dc94d4  ./lean/RamanujanJordan/StationaryTower.lean
 5e7fd1cef5ace62d549bb940d6e65c41adb693b1e992394ea72736d58cc07354  ./lean/RamanujanJordan/StationaryUnique.lean
 62b52d772e89cb685f8ae32a2c95f95a7cec2cf15f86fe12d9a20045b72d67b7  ./lean/RamanujanJordan/TernaryFibres.lean
 be88ed3c67e702c6dcb905afb303d051ef43165e744b8bf7d8df99d7983f1dba  ./lean/RamanujanJordan/UnrollRecursion.lean
-5025c2d46d87a8ba1471d23aefb8fe3facf161ae0824ff71f9c1deecf9c010e8  ./lean/ci/lakefile.toml
+aa7e17a8e9d4df41d7e45fee6badd18bce84dd164787bdc10c5a2add18b64df4  ./lean/ci/lakefile.toml
 2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e  ./lean/ci/lean-toolchain
 6dee2f88f7b54c16a5eb24daea6e29d2dc9fca800a0804e3cc2df63d48baee42  ./mathematics/arithmetic/COLLATZ-460-AUDIT-2026-12-14.md
 cf27226aa099ca2cf3be331594c3bc6a65a531cfa473cba3a24dd3d68703a93f  ./mathematics/arithmetic/COLLATZ-CONTINUATIONS-AUDIT-2026-12-14.md
@@ -279,6 +281,7 @@ b6217f57c80b2e5b21c33acaefcca37321e1470aef48f62636f2c2f583b97523  ./references/I
 409e78387e6bea9b7d7f0352819b538806329e3295cdabd87fe7f500bddfd297  ./slu/slu-records-collatz-cubic-cancellation-2026-12-19.jsonl
 2fb5311adc7c5f8f020d95e759240d30a39574db52447e344bb7ddb446ee6738  ./slu/slu-records-collatz-jordan-units-2026-12-19.jsonl
 26c62900df20be1ec69275d9469651eef8b2c555f4e789e588d725cabff8d239  ./slu/slu-records-collatz-literature-2026-12-18.jsonl
+9ea19d58557a33d16e8480862a7382faa316c19e2328e6eccb0cdcf5730cf8de  ./slu/slu-records-collatz-mass-bound-2026-12-19.jsonl
 b9f1731c89c8dc2d3f13bc85e04b0cb141ab8c17b55cb7e55a3d1b68bc6ea24c  ./slu/slu-records-collatz-mass-step-2026-12-19.jsonl
 1342228b3867d1cbe00aed5d5ce0f9f071eb67cf4c8d2a885c4ea1ecd157b01f  ./slu/slu-records-collatz-no-return-2026-12-18.jsonl
 51da62e4743591411203791729427552cf95be24a391b8469ab58de89a20ed51  ./slu/slu-records-collatz-phase-v-prime-resonance-2026-12-19.jsonl
