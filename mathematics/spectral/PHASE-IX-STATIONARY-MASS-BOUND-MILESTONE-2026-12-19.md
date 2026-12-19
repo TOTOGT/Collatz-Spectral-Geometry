@@ -47,3 +47,14 @@ needs submultiplicativity M_{a+b} <= M_a M_b, which is hand-derived and numerica
 Whether lambda = 1/2 is open. Tighter certificates (up to j = 11, ratio about 0.5002108) exist as Python integer
 certificates with recorded hashes; they are not formalized in Lean and a kernel check of j = 11 is not feasible without
 native_decide, which this project excludes.
+
+## Addendum, 2026-12-19, after CI run #44 (commit afd9ff3, run id 50510511464)
+
+RateSandwich compiled in the public CI with 12 axiom-clean theorems (audit line read from the run page). The table row
+"(1/2)^a <= M_a, with M_{a+1} >= M_a/2, and the packaged window" therefore moves from "NOT yet compiled" to a compile
+receipt of the same kind as the others (not independently reviewed, statement correspondence not checked by a second
+reader). The compiled window is (1/2)^(n+2) <= M_(n+2) <= (22/63)(11/21)^n for all n (rate_window). The original
+paragraph above is kept as written as the record of the state before the run.
+
+Hand-derived consequence, not formalized: from the window alone, 1/2 <= liminf M_a^(1/a) <= limsup M_a^(1/a) <= 11/21.
+This needs no submultiplicativity. Existence of the limit lambda does need it, and that is not formalized.
