@@ -28,7 +28,11 @@ def bMap {R : Type*} [CommRing R] (h : R) (x : R) : R := h * (3 * x + 1)
 
 theorem halve_hom {R S : Type*} [CommRing R] [CommRing S] (f : R →+* S) (h : R) (k : S)
     (hh : 2 * h = 1) (hk : 2 * k = 1) : f h = k := by
-  have e : (2 : S) * f h = 1 := by simpa using congrArg f hh
+  have hf2 : f (2 : R) = (2 : S) := by
+    rw [show (2 : R) = 1 + 1 by ring, map_add, map_one]
+    ring
+  have e : (2 : S) * f h = 1 := by
+    rw [← hf2, ← map_mul, hh, map_one]
   calc f h = f h * (2 * k) := by rw [hk, mul_one]
     _ = (2 * f h) * k := by ring
     _ = k := by rw [e, one_mul]
@@ -39,8 +43,10 @@ theorem hom_halve {R S : Type*} [CommRing R] [CommRing S] (f : R →+* S) (h : R
 
 theorem hom_bMap {R S : Type*} [CommRing R] [CommRing S] (f : R →+* S) (h : R) (k : S)
     (hfk : f h = k) (x : R) : f (bMap h x) = bMap k (f x) := by
+  have hf3 : f (3 : R) = (3 : S) := by
+    rw [show (3 : R) = 1 + 1 + 1 by ring, map_add, map_add, map_one]
+    ring
   unfold bMap
-  rw [map_mul, hfk, map_add, map_mul, map_one]
-  simp
+  rw [map_mul, hfk, map_add, map_mul, map_one, hf3]
 
 end RamanujanJordan.HalvingTower
