@@ -149,7 +149,7 @@ d4700c8b235e38844b3ff55541474c43b248fd47482dc88382b6f9552a0bd951  ./lean/Ramanuj
 1d90e6c85b65882ccb8eaf48a50f2d4b69a059ea3f80b04139670707e24ed99a  ./lean/RamanujanJordan/FullSum.lean
 cb54afaf60d62c52f8b942be7be3ae4b816b403a4b88999360495303f5d3321b  ./lean/RamanujanJordan/GaussInversion.lean
 5186a1bee820786373a3f162bd74e966f2eef669c52a8c42621a6b93b14a3276  ./lean/RamanujanJordan/GaussNorm.lean
-a9bccff42218105328b10236a90473e119ddf0a512bdc8144fb72c50b61f6885  ./lean/RamanujanJordan/NoReturn.lean
+ca0435686ad880300d9779cc4fa19d25412cadda33278932f914d5e7e54e8555  ./lean/RamanujanJordan/NoReturn.lean
 1c4211b402baa4b5cb605517cee8552564f0a89db164e2192259022df5be84a4  ./lean/RamanujanJordan/PrimePowerFibres.lean
 76f6e1c24989900e001e0b3b50692315f6536cc126c4f7efa5f462f96d0a4b05  ./lean/RamanujanJordan/PrimitiveGaussSum.lean
 5e9101cacc5553fba10bff30f54f4cc1a2ba6706aa6e7718dd294a39293db00d  ./lean/RamanujanJordan/RamanujanSum.lean
@@ -174,7 +174,7 @@ c9e77d38c9be621891d7cdad86f1741ba278224ecbda8043369b654cb8530bd7  ./mathematics/
 5840fb1a465e156d459fc449f0e6ad8568890a4975f7d923885bd44c5bbb2811  ./mathematics/spectral/COLLATZ-CUBIC-CANCELLATION-THEOREM-AUDIT-2026-12-19.md
 0eecbf1c35534557a0aa378b932808201743244dca98fa2ea3e0c7922ec81629  ./mathematics/spectral/COLLATZ-JORDAN-OBSTRUCTION-AND-UNITS-CLASS-2026-12-19.md
 b6d17ca093be424b6cba93f57c2243b945c8717cc8c56df80628b3bf51cfdefd  ./mathematics/spectral/COLLATZ-PRIME-SPECTRAL-GEOMETRY-PHASES-I-IV-2026-12-19.md
-908cb3339c622e3074e973c78bb102c3ab6cef83d42c0addf47240633eddb7da  ./mathematics/spectral/RAMANUJAN-SUMS-AND-THE-JORDAN-GEOMETRY-OF-ARITHMETIC-TRANSFER-OPERATORS-2026-12-18.md
+dacacc1915c4de20e0fd5bc60a96ff848d3ce29d7e16483d1e5b7849d916a026  ./mathematics/spectral/RAMANUJAN-SUMS-AND-THE-JORDAN-GEOMETRY-OF-ARITHMETIC-TRANSFER-OPERATORS-2026-12-18.md
 c547fa7457d324c71eec43466dde36db71a99ab91fcc5c3d3afe216eb5777d9f  ./mathematics/ternary/BRACKET-16-BIAS-IMPROVEMENT-AUDIT-2026-12-18.md
 51059d36ad2addce3da12dfad9f169b6c726e1023455a320836a352b45f9229b  ./mathematics/ternary/COLLATZ-TERMINAL-RESIDUE-MECHANISM-AND-NODAL-GEOMETRY-2026-12-18.md
 8413a137da7694b17258392c4820bd12e4c61ef4e2b1e2fd0238d546a3ebd471  ./mathematics/ternary/JOINT-REAL-3ADIC-RECIPROCAL-WEIGHT-2026-12-18.md
@@ -216,6 +216,7 @@ bf1fd2c3c8d1558314cb8ba2b17921e67713ba7b4ef00e6b3823ad4b59abe965  ./slu/slu-reco
 b1244f4a45fcc14e11672f00218a03bcb37cdd6e1e12162a870f35f494763f8b  ./slu/slu-records-lean-ci-run21-2026-12-18.jsonl
 60622f0cabb5f07efcf8ee3c0e82bfc5ed22d05c548007e2bd07868d34ecdae5  ./slu/slu-records-lean-ci-run22-2026-12-18.jsonl
 30a986f7a37e7446735d0eb2f803beecdc9073af5a0f167f1b757bfa531d20b0  ./slu/slu-records-lean-ci-run23-2026-12-18.jsonl
+b5a9d6d25a23c673209c08e532742c10d08a57b3e8097c435483cf248fc74c76  ./slu/slu-records-lean-ci-run24-2026-12-18.jsonl
 573aec3c02389d2392981fed06b5b71d1e8e8654f6cb0e2d82ff092f222b19de  ./slu/slu-records-lean-ci-run8-ramanujan-drafts-2026-12-18.jsonl
 0df2d6985ccf5eef09aaec0e70551fe733488919a99f30cac1a84d1bf2c9a813  ./slu/slu-records-lean-kernel-receipt-5-collatz-modules-2026-12-18.jsonl
 9d5e5f029c035a47f76d54513534321b39f1c607b0b4f14dcaddf40c3339bb33  ./slu/slu-records-nodal-heat-corrections-2026-12-19.jsonl
@@ -237,6 +238,7 @@ a8087f972ebacfd4693b34a1c6d2e011dff132ce8b648b691bb738b074a5205d  ./verification
 ee335189d20111dc9aa8f81a63088f2d4afbaf4ecb7cb6eedce72ccb3e048f16  ./verification/CI-RECEIPT-this-repository-run-21-50420918539-2026-12-18.md
 fc3e486927e4c80f015f241f781b9a74128fb44dbdddcce16b99df2e66fbe78c  ./verification/CI-RECEIPT-this-repository-run-22-50421876975-2026-12-18.md
 da9c5321d6a92ed1a5098dd554792b7d37a8a2c79a1d1570f011b3e0008e91b1  ./verification/CI-RECEIPT-this-repository-run-23-50422537763-2026-12-18.md
+d5aee4881eb00374af5a9aaca5b46635d8273ac23fc946107559101e0e32dc65  ./verification/CI-RECEIPT-this-repository-run-24-50423346187-2026-12-18.md
 d437129ac73c7c51cf61ed9e12230c9dc13fae89593779d4df20fc17ea239266  ./verification/CI-RECEIPT-this-repository-run-5-50406321327-2026-12-18.md
 a205345909bc278eabfdc5d93b47cbf68481d8c52298ad798463c784bb89988f  ./verification/CI-RECEIPT-this-repository-run-6-50406949991-2026-12-18.md
 783cd195aefd0fd228e4a75c2b91a66581796b8ad966d91fd0d311bef582d3f8  ./verification/CI-RECEIPT-this-repository-run-8-50413895975-2026-12-18.md

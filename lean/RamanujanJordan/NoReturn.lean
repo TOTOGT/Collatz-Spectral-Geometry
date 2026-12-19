@@ -3,7 +3,7 @@ import Mathlib
 `PerU m g`: g is periodic mod 3^m on integers coprime to 3.
 `no_cancel`: if g_i (i in S) have pairwise distinct EXACT period exponents e_i >= 1 (PerU e_i holds, PerU (e_i - 1) fails) and their pointwise product is 1 on integers coprime to 3, then S is empty.
 Hand proof: take i0 maximizing e. For i /= i0 the exponents are < e_{i0}, so each g_i is periodic mod 3^(e_{i0}-1); hence so is the product P of the others; on units g_{i0} = P^{-1}, so g_{i0} is periodic mod 3^(e_{i0}-1), contradicting exactness.
-What this does NOT yet do: connect e_i to Mathlib's DirichletCharacter.conductor (needs: conductor = 3^e implies PerU e and not PerU (e-1); the second half is the hard direction via factorsThrough_iff_ker_unitsMap_le), nor build the node-graph path. Those are the next obligations. -/
+What this does NOT yet do: connect e_i to Mathlib's DirichletCharacter.conductor (needs: conductor = 3^e implies PerU e and not PerU (e-1); the second half is the hard direction via factorsThrough_iff_ker_unitsMap), nor build the node-graph path. Those are the next obligations. -/
 namespace RamanujanJordan
 def PerU (m : ℕ) (g : ℕ → ℂ) : Prop :=
   ∀ r s : ℕ, ¬ 3 ∣ r → ¬ 3 ∣ s → r ≡ s [MOD 3 ^ m] → g s = g r
@@ -17,9 +17,11 @@ theorem perU_prod {ι : Type*} (g : ι → ℕ → ℂ) (m : ℕ) :
   | empty => intro _ r s _ _ _; simp
   | insert a T ha ih =>
     intro hT r s hr hs hrs
-    simp only [Finset.prod_insert ha]
-    rw [hT a (Finset.mem_insert_self a T) r s hr hs hrs,
-      ih (fun i hi => hT i (Finset.mem_insert_of_mem hi)) r s hr hs hrs]
+    have h1 : g a s = g a r := hT a (Finset.mem_insert_self a T) r s hr hs hrs
+    have h2 : ∏ i ∈ T, g i s = ∏ i ∈ T, g i r :=
+      ih (fun i hi => hT i (Finset.mem_insert_of_mem hi)) r s hr hs hrs
+    show ∏ i ∈ insert a T, g i s = ∏ i ∈ insert a T, g i r
+    rw [Finset.prod_insert ha, Finset.prod_insert ha, h1, h2]
 theorem no_cancel {ι : Type*} [DecidableEq ι] (S : Finset ι) (g : ι → ℕ → ℂ) (e : ι → ℕ)
     (hper : ∀ i ∈ S, PerU (e i) (g i))
     (hexact : ∀ i ∈ S, 1 ≤ e i ∧ ¬ PerU (e i - 1) (g i))
@@ -44,5 +46,6 @@ theorem no_cancel {ι : Type*} [DecidableEq ι] (S : Finset ι) (g : ι → ℕ 
   rw [← Finset.mul_prod_erase S (fun i => g i s) hi0] at hs'
   have h1 : g i0 r = (∏ i ∈ S.erase i0, g i r)⁻¹ := eq_inv_of_mul_eq_one_left hr'
   have h2 : g i0 s = (∏ i ∈ S.erase i0, g i s)⁻¹ := eq_inv_of_mul_eq_one_left hs'
-  rw [h1, h2, hP r s hr hs hrs]
+  have h3 : ∏ i ∈ S.erase i0, g i s = ∏ i ∈ S.erase i0, g i r := hP r s hr hs hrs
+  rw [h1, h2, h3]
 end RamanujanJordan
