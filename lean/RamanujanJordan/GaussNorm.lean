@@ -30,6 +30,6 @@ theorem sum_gauss_mul_conj {N : ℕ} [NeZero N] (e : AddChar (ZMod N) ℂ) (he :
         congr 1
         simpa [ZMod.card] using AddChar.sum_mulShift (x - y) he
     _ = (N : ℂ) * ∑ x, χ x * conj (χ x) := by
-        simp [sub_eq_zero, mul_ite, Finset.mul_sum]
+        simp [sub_eq_zero, mul_ite, Finset.mul_sum, mul_left_comm]
         all_goals (refine Finset.sum_congr rfl fun x _ => ?_; exact mul_comm _ _)
 end RamanujanJordan
