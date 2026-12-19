@@ -141,3 +141,14 @@ Operator P f(x) = (f(x/2) + f((3x+1)/2))/2 on Z/3^a, c=1, with stationary pi (su
 - The remedy visible in the data is a time scale of a steps: ||P^a|| on mean-zero is about 0.83 for a = 4..7, ||P^(2a)|| about 0.11 to 0.18, ||P^(3a)|| below 0.01. This matches the 3-adic mechanism T^a(y) = -1/4 mod 3^a. Candidate statement to test: sup over a of ||P^a|_0|| < 1. Not proved; tested a <= 7.
 - The extremizer is supported on units, mass mostly away from y* = -1/4 (v3(x - y*) in {0,1} carries about 94 percent of f^2 pi-weight versus 75 percent of pi), Fourier energy mostly at conductor levels 2 to 4 for every a.
 - Scope: modulus 3^a only, floating point, no statement about Collatz orbits, no Lean, no novelty claim. Script and log: experiments/stationary_contraction_check.py and .log. SLU: COLRS:stationary-l2-identity-and-contraction-profile.
+
+## 2026-12-19 (Phase VIII audit): non-uniform one-step contraction, corrected constants
+
+Audit of the relayed argument that sigma_a -> 1. Evidence statuses are kept separate; see `slu/slu-records-collatz-phase-viii-2026-12-19.jsonl`.
+
+- Hand-derived and numerically checked (a<=8): exceptional set of the digit function is exactly three residues E; loss(f) <= (3/4) M_a where M_a = max pi_a.
+- Proved on paper (not in Lean): M_a <= (2/3)^a via pi(x)=pi(2x)/2 + r(x)/2 with r <= M_{a-1}, r never firing at both x and 2x, giving M_a <= (2/3) M_{a-1}. Its abstract max-principle step is drafted in Lean (`mass_bound`), untested.
+- FAILED relayed step: "pi(5 mod 9) >= 1/6" is false; exact value 4/63 (stationary law on Z/9 is (0,8,16,0,11,4,0,2,22)/63). The relayed constant (9/2)(2/3)^(a-1) is therefore not established by that argument.
+- Corrected: Var_pi(f) >= 236/3969 for all a>=2 (f=1 on z=3 mod 9, f=0 on states 1 mod 3), hence 1 - sigma_a^2 <= 12.61 (2/3)^a. So sigma_a -> 1: the one-step contraction on mean-zero L2(pi_a) is not uniform in a. This is a statement about the operator, not about Collatz orbits.
+- Open: M_a <= C 2^-a (numerically M_a 2^a -> about 1.46); a 2^-a rate for 1 - sigma_a^2 (observed about 0.04 2^-a); sup_a ||P^a|| < 1 (observed about 0.83 for a=4..7). The digit function is not the extremizer (|corr| <= 0.4) and its bound is loose by about 100x at a=7.
+- Lean: `lean/RamanujanJordan/StationaryEnergy.lean` is a blind draft, never compiled. It formalizes abstract pieces only.
