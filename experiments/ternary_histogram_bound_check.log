@@ -1,0 +1,11 @@
+pair evaluations: 9216 ; sum H = 4608
+exact N(y) from H: min 551 max 653
+direct enumeration equals the H-based exact counts for all 81 targets: True
+depth k=1 (mod 3): certified minimum over the 81 targets = 403
+depth k=2 (mod 9): certified minimum over the 81 targets = 403
+depth k=3 (mod 27): certified minimum over the 81 targets = 404
+depth k=4 (mod 81): certified minimum over the 81 targets = 412
+depth k=5 (mod 243): certified minimum over the 81 targets = 470
+depth k=6 (mod 729): certified minimum over the 81 targets = 551
+class sizes: t = 1 mod 3 entries 243 , t = 2 mod 3 entries 243
+k=1 pieces: [199, 204]

@@ -137,6 +137,8 @@ cec7fdae9258f91877d024b8a1585c881ef9d45eb6839f6baee99a5cf8974416  ./experiments/
 a68fe12cf23c0a839ad3082f3b8bc538249d6f7315276c98e2143d1209bef526  ./experiments/terminal_residue_scaleL_lib.py
 cae99e30236f40f8ef6b89efdc9562cdb9ea311c55849c1ce5d66fef3fe1fdd7  ./experiments/terminal_scan_slack.log
 f1a6ec83bf7705ec297db4feef85d7fa526634aaa356b85ee67c874c5bcc9108  ./experiments/terminal_scan_slack.py
+baa6db27848b6b79d036e30dc7c1dd27e50a27c55eada320a23e1f584a36ec2a  ./experiments/ternary_histogram_bound_check.log
+477dfd6a3177e05e3d0add1923dc9012d792d747b502e05e1712cce2fb04c641  ./experiments/ternary_histogram_bound_check.py
 c6f88d00da3501a0b8f724741056b82bc114bf5120b59fe14dc6919ecf4492c0  ./experiments/three_adic_permutation_checks.log
 725c273f48b949d61225ecd297e1c89cb2aab9813c47577b28864197ae5292f6  ./experiments/three_adic_permutation_checks.py
 726f9dc4b8281cff55a59e9ccc72f1f1c487ce69eccf341ce2ca9ec314ffc392  ./experiments/trailing_even_theorem_check.log
@@ -197,7 +199,7 @@ c9e77d38c9be621891d7cdad86f1741ba278224ecbda8043369b654cb8530bd7  ./mathematics/
 929efbfaa728df0cbae578dd43636e8b79367881301f7a4e74e3663294f5ca8b  ./mathematics/nodal/NODAL-MOD5-REGISTRATION-2026-12-14.md
 7e19fb8f009288ca2c15be048ed9059b830e6b6d409c1e2ed77cb27bee5ea429  ./mathematics/nodal/NODAL-SINGLE-EIGENFUNCTION-OBSTRUCTION-AND-HEAT-2026-12-19.md
 01559a8c480eb8edf3450cc6706f30b72d4467aa27b29c3040f69a9a7a4fc490  ./mathematics/parity/TRAILING-EVEN-THEOREM-2026-12-18.md
-dde009cfbeae62d4625de094cc60bdf3ed9e0e8eb4357c936db3007a4ef8b1e4  ./mathematics/spectral/COLLATZ-2026-LITERATURE-BRIDGE-NOTE-2026-12-18.md
+37dd5f08f27b20b8143b77211bc4f358e83654534eab85209da173e49241e45c  ./mathematics/spectral/COLLATZ-2026-LITERATURE-BRIDGE-NOTE-2026-12-18.md
 5840fb1a465e156d459fc449f0e6ad8568890a4975f7d923885bd44c5bbb2811  ./mathematics/spectral/COLLATZ-CUBIC-CANCELLATION-THEOREM-AUDIT-2026-12-19.md
 0eecbf1c35534557a0aa378b932808201743244dca98fa2ea3e0c7922ec81629  ./mathematics/spectral/COLLATZ-JORDAN-OBSTRUCTION-AND-UNITS-CLASS-2026-12-19.md
 b6d17ca093be424b6cba93f57c2243b945c8717cc8c56df80628b3bf51cfdefd  ./mathematics/spectral/COLLATZ-PRIME-SPECTRAL-GEOMETRY-PHASES-I-IV-2026-12-19.md
@@ -232,6 +234,7 @@ ae5387681b0f2045ff64da44885f04615834574538406358c330448880610a40  ./slu/slu-reco
 6fe9a551cd6a692b7cc11ce6ad0e0df47b66320ad63041f91b71611dd41498b7  ./slu/slu-records-collatz-phase7e-2026-12-18.jsonl
 5c8ec09737c5bd363395f9dbc57c0b27e4531d374af9671ef3111497e064c0b8  ./slu/slu-records-collatz-phase7f-2026-12-18.jsonl
 a33f5cd93de9cfe806e4a0cc2f97411e7e13e979931a1b2fdf6ceae980ad0b2b  ./slu/slu-records-collatz-phase7f-strict-2026-12-18.jsonl
+54d91a08ac712db284a3b170d37535e87b3b59129b626728b1136e7568d29c32  ./slu/slu-records-collatz-phase7g-2026-12-19.jsonl
 bf5ce9228a6e1f3df88c63e71827c9f3e9a850adceca28f010e1d99951e2d358  ./slu/slu-records-collatz-prime-spectral-2026-12-19.jsonl
 ecde08e67412ead3d8379096269d3a9b865928920f6afc51a76d357d3186a996  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-18.jsonl
 63bd2f5aba8fdf31ca10e3160cbe64e2891b928f61421968724b92237fc04ba2  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-18d.jsonl
@@ -255,6 +258,7 @@ b1244f4a45fcc14e11672f00218a03bcb37cdd6e1e12162a870f35f494763f8b  ./slu/slu-reco
 b5a9d6d25a23c673209c08e532742c10d08a57b3e8097c435483cf248fc74c76  ./slu/slu-records-lean-ci-run24-2026-12-18.jsonl
 16e9d13c68cd61e2e4c349f0b9d0e3f45238d94c13b091bf005e35a7cb0acfb9  ./slu/slu-records-lean-ci-run25-2026-12-18.jsonl
 80d3c85fabaabcb248e8d17378cbec550d78d616c22d8262deffdf3a13e44653  ./slu/slu-records-lean-ci-run27-2026-12-18.jsonl
+2721e549a3ea857d08a6ee0324cd364f74bd7adda31219e1eae43e48ea6075b6  ./slu/slu-records-lean-ci-run28-2026-12-19.jsonl
 573aec3c02389d2392981fed06b5b71d1e8e8654f6cb0e2d82ff092f222b19de  ./slu/slu-records-lean-ci-run8-ramanujan-drafts-2026-12-18.jsonl
 0df2d6985ccf5eef09aaec0e70551fe733488919a99f30cac1a84d1bf2c9a813  ./slu/slu-records-lean-kernel-receipt-5-collatz-modules-2026-12-18.jsonl
 9d5e5f029c035a47f76d54513534321b39f1c607b0b4f14dcaddf40c3339bb33  ./slu/slu-records-nodal-heat-corrections-2026-12-19.jsonl
