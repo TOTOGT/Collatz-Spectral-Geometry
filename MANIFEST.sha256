@@ -1,4 +1,4 @@
-ac5aa6de9086dbe6b2e1e15b674ebc35c9d54bc9aeea4499e9af6b8179962ab1  ./.github/workflows/lean-verify.yml
+165ba88812e87b02c2d6c313fa4cacc678b0c8f9bb7745a47504106e6dbb6c1d  ./.github/workflows/lean-verify.yml
 51125130e7d44ca4c52da143cc7b5e5096d14d47fea849041f4a624b8378acde  ./.github/workflows/pages.yml
 ec46a21af521d26bb9549ef9173b2bed093b87fafba5c947c3b29d4f70eec925  ./.gitignore
 4e918105d91ce57a50722d7b0fa206a3010619eb243aab4f8bed8f1db7b54134  ./CHANGELOG.md
@@ -130,7 +130,7 @@ fa1c1006f7c8350ed0d5b610e996bafeda451bf4a8412500c05bb8013a8eb079  ./lean/BiasThe
 647c59f6db0df4ddbf1ef59839fd85b8b1b3cfe5eda59da57c5a8cf2ce179fed  ./lean/Collatz/JordanWitness.lean
 9e59a64317399bd63d427c64c2706b2748c135b9033cdff87753ea7145138734  ./lean/DECLARATIONS.md
 36afcba8b1075197ed2484de0b2342fda5779d938936d7fad31e7b6c5bcca5aa  ./lean/NodalObstruction.lean
-bfa9dece212530d6b3082252cd72efa7bc3511c896599f10ef8efe190e22e141  ./lean/PLAN-ramanujan-jordan.md
+535c7f9fab87f774f89d4e7d0fd131dc7326fe87529cababd23d44987e8f11d4  ./lean/PLAN-ramanujan-jordan.md
 638de573261e704cfdb6dae59a03845e0ffae53ab98a3f2db182f95a8c6134dd  ./lean/PermutationObstruction.lean
 1f50b7a036892bf85cf755f1ba67d9419497a4c97dd03d51ca0d4743c8fbaf9b  ./lean/PhaseV/ArithmeticZeroSets.lean
 b8a66d79e134940e4979d99f6219adbf12afa4db6c6f4cce65dd0db46fb44722  ./lean/PhaseV/CycleClosure.lean
@@ -145,6 +145,7 @@ a9e707a889fa8c4ebf29e8aa9ba1f8bae1adc8fcdca163040092d26aeb15a161  ./lean/Ramanuj
 27acd6935ba6ba16504843fe7578f1ada08712cb42171e77234e69b7ccda8cda  ./lean/RamanujanJordan/ConductorMagnitude.lean
 4a50b13ec43666d059240c7cf6aff072c6d5262495c94f3b86b54b2bf345d6b2  ./lean/RamanujanJordan/ConductorReduction.lean
 d4700c8b235e38844b3ff55541474c43b248fd47482dc88382b6f9552a0bd951  ./lean/RamanujanJordan/ConductorSelection.lean
+2c5c7ce5021f556eab6645e21073194a2328375770cd4e2c91eed11fe2edd137  ./lean/RamanujanJordan/ConductorStatements.lean
 1d90e6c85b65882ccb8eaf48a50f2d4b69a059ea3f80b04139670707e24ed99a  ./lean/RamanujanJordan/FullSum.lean
 cb54afaf60d62c52f8b942be7be3ae4b816b403a4b88999360495303f5d3321b  ./lean/RamanujanJordan/GaussInversion.lean
 5186a1bee820786373a3f162bd74e966f2eef669c52a8c42621a6b93b14a3276  ./lean/RamanujanJordan/GaussNorm.lean
@@ -153,7 +154,7 @@ cb54afaf60d62c52f8b942be7be3ae4b816b403a4b88999360495303f5d3321b  ./lean/Ramanuj
 5e9101cacc5553fba10bff30f54f4cc1a2ba6706aa6e7718dd294a39293db00d  ./lean/RamanujanJordan/RamanujanSum.lean
 bfce91763af0b2632444cf3a95625478b77c795fa72f1716c821ac2d613a460a  ./lean/RamanujanJordan/RamanujanSumPrimePower.lean
 9d106b500227a07670da42736e22254b95a134297afcc1c73a1be6d11d4a3fed  ./lean/RamanujanJordan/ResonantChain.lean
-11328a6590c2c01621d12b3c18aa23286bb99e570d13c2985e6f762b01fb8cf8  ./lean/ci/lakefile.toml
+4f0d17bd016300083598596aa8e7db08c9e8338ce8f9ceb85358b0de0f69b9e7  ./lean/ci/lakefile.toml
 2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e  ./lean/ci/lean-toolchain
 6dee2f88f7b54c16a5eb24daea6e29d2dc9fca800a0804e3cc2df63d48baee42  ./mathematics/arithmetic/COLLATZ-460-AUDIT-2026-12-14.md
 cf27226aa099ca2cf3be331594c3bc6a65a531cfa473cba3a24dd3d68703a93f  ./mathematics/arithmetic/COLLATZ-CONTINUATIONS-AUDIT-2026-12-14.md
@@ -211,6 +212,7 @@ bf1fd2c3c8d1558314cb8ba2b17921e67713ba7b4ef00e6b3823ad4b59abe965  ./slu/slu-reco
 675ac5049d2d681c0bb5fa4eb4fa995377d38d6199556d5c68a698907abdfa64  ./slu/slu-records-lean-ci-run19-2026-12-18.jsonl
 6b9fbd67aab54fd07d8bda17ff6eda39ec3263f1c8f655bdbd7515d5a14b9dbf  ./slu/slu-records-lean-ci-run20-2026-12-18.jsonl
 b1244f4a45fcc14e11672f00218a03bcb37cdd6e1e12162a870f35f494763f8b  ./slu/slu-records-lean-ci-run21-2026-12-18.jsonl
+60622f0cabb5f07efcf8ee3c0e82bfc5ed22d05c548007e2bd07868d34ecdae5  ./slu/slu-records-lean-ci-run22-2026-12-18.jsonl
 573aec3c02389d2392981fed06b5b71d1e8e8654f6cb0e2d82ff092f222b19de  ./slu/slu-records-lean-ci-run8-ramanujan-drafts-2026-12-18.jsonl
 0df2d6985ccf5eef09aaec0e70551fe733488919a99f30cac1a84d1bf2c9a813  ./slu/slu-records-lean-kernel-receipt-5-collatz-modules-2026-12-18.jsonl
 9d5e5f029c035a47f76d54513534321b39f1c607b0b4f14dcaddf40c3339bb33  ./slu/slu-records-nodal-heat-corrections-2026-12-19.jsonl
@@ -230,6 +232,7 @@ a8087f972ebacfd4693b34a1c6d2e011dff132ce8b648b691bb738b074a5205d  ./verification
 054ebbcc8dbbbe7b69dcf4c04714554e7c38fd91781306f823d0b4df5c320ca4  ./verification/CI-RECEIPT-this-repository-run-2-50384804711-2026-12-18.md
 9dd1bb827e953f7a766fc6cddabe15c988b108af45f9f009b61dbb714debcf9d  ./verification/CI-RECEIPT-this-repository-run-20-50420300528-2026-12-18.md
 ee335189d20111dc9aa8f81a63088f2d4afbaf4ecb7cb6eedce72ccb3e048f16  ./verification/CI-RECEIPT-this-repository-run-21-50420918539-2026-12-18.md
+fc3e486927e4c80f015f241f781b9a74128fb44dbdddcce16b99df2e66fbe78c  ./verification/CI-RECEIPT-this-repository-run-22-50421876975-2026-12-18.md
 d437129ac73c7c51cf61ed9e12230c9dc13fae89593779d4df20fc17ea239266  ./verification/CI-RECEIPT-this-repository-run-5-50406321327-2026-12-18.md
 a205345909bc278eabfdc5d93b47cbf68481d8c52298ad798463c784bb89988f  ./verification/CI-RECEIPT-this-repository-run-6-50406949991-2026-12-18.md
 783cd195aefd0fd228e4a75c2b91a66581796b8ad966d91fd0d311bef582d3f8  ./verification/CI-RECEIPT-this-repository-run-8-50413895975-2026-12-18.md
