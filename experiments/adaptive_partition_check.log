@@ -1,0 +1,5 @@
+(q,r,L)= (5, 6, 48) threshold T= 18345885696
+best aggregate/T 1.008473 pass=False ; best fixed resolved/T 0.997218 pass=True ; adaptive/T 0.978094 pass=True
+adaptive integer enclosure [17943993376, 17943993381]; per-level optimal A (containing block 1) for t=7..11: [(1, 2, 3, 6), (1, 6), (1, 2, 4, 5), (1, 2, 3), (1, 2, 5)]
+assignments 12230590464 ; target classes 243 ; valid (3^r | numer): 25165824 ; min per target 102744 max per target 104431 uncovered targets 0
+guaranteed by adaptive inequality: N >= (T - ad_hi)/3^Q = 2268.7

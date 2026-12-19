@@ -60,4 +60,22 @@ theorem norm_sum_le_levels {ι : Type*} (S : Finset ι) (lvl : ι → ℕ) (T : 
   rw [← Finset.sum_fiberwise_of_maps_to hT (fun c => a c * b c)]
   refine le_trans (norm_sum_le _ _) (Finset.sum_le_sum (fun t _ => ?_))
   exact norm_sum_mul_le_sqrt _ a b
+
+/-- Adaptive version: the factorization `z c = a t c * b t c` may use a different split `(a t, b t)` at each level `t`. -/
+theorem norm_sum_le_levels_adaptive {ι : Type*} (S : Finset ι) (lvl : ι → ℕ) (T : Finset ℕ)
+    (hT : ∀ c ∈ S, lvl c ∈ T) (z : ι → ℂ) (a b : ℕ → ι → ℂ)
+    (hz : ∀ c ∈ S, z c = a (lvl c) c * b (lvl c) c) :
+    ‖∑ c ∈ S, z c‖ ≤
+      ∑ t ∈ T, Real.sqrt (∑ c ∈ S.filter (fun c => lvl c = t), ‖a t c‖ ^ 2) *
+               Real.sqrt (∑ c ∈ S.filter (fun c => lvl c = t), ‖b t c‖ ^ 2) := by
+  classical
+  rw [← Finset.sum_fiberwise_of_maps_to hT z]
+  refine le_trans (norm_sum_le _ _) (Finset.sum_le_sum (fun t _ => ?_))
+  have hsum : ∑ c ∈ S.filter (fun c => lvl c = t), z c
+      = ∑ c ∈ S.filter (fun c => lvl c = t), a t c * b t c := by
+    refine Finset.sum_congr rfl (fun c hc => ?_)
+    obtain ⟨hcS, hlt⟩ := Finset.mem_filter.mp hc
+    rw [hz c hcS, hlt]
+  rw [hsum]
+  exact norm_sum_mul_le_sqrt _ (a t) (b t)
 end RamanujanJordan
