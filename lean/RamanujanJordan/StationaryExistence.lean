@@ -32,7 +32,6 @@ theorem halving_zero {Y : Type*} [Fintype Y] (A : Y ≃ Y) (d : Y → ℝ)
   have h4 := hm y0 (Finset.mem_univ _)
   have h5 : |d y0| = 0 := by
     have := abs_nonneg (d y0)
-    simp only at h4
     linarith
   simpa using abs_eq_zero.mp h5
 
@@ -46,7 +45,6 @@ theorem d_pointwise {Y : Type*} [Fintype Y] [DecidableEq Y] (A : Y ≃ Y) (d : Y
     have hiff : ∀ x, (A x = z) ↔ (x = A.symm z) := fun x => A.apply_eq_iff_eq_symm_apply
     simp only [hiff]
     simp
-  simp only at key
   rw [e1, e2] at key
   exact key
 
