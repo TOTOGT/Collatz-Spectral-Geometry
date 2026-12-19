@@ -1,0 +1,12 @@
+q,r,ell,L,Q = 3 8 2 18 11 splits 127
+ best split by aggregate: agg 0.92873 (cond 0.89201) A=(1, 2, 3, 4, 5, 7)
+ best split by resolved:  cond 0.89201 (agg 0.92873) A=(1, 2, 3, 4, 5, 7)
+ min true/main over splits 0.40790; passing agg 54, passing resolved 83, separating splits 29
+  SEP cond 0.97793 agg 1.00728 true 0.40790 A=(1, 3) B=(2, 4, 5, 6, 7, 8) aggregate-exact-integer-test-passes=False
+  SEP cond 0.98562 agg 1.04413 true 0.40790 A=(1, 4, 5) B=(2, 3, 6, 7, 8) aggregate-exact-integer-test-passes=False
+  SEP cond 0.99538 agg 1.04742 true 0.40790 A=(1, 4, 6) B=(2, 3, 5, 7, 8) aggregate-exact-integer-test-passes=False
+  SEP cond 0.98393 agg 1.03629 true 0.40790 A=(1, 4, 8) B=(2, 3, 5, 6, 7) aggregate-exact-integer-test-passes=False
+  SEP cond 0.98274 agg 1.02992 true 0.40790 A=(1, 2, 3, 5) B=(4, 6, 7, 8) aggregate-exact-integer-test-passes=False
+  SEP cond 0.98991 agg 1.03478 true 0.40790 A=(1, 2, 3, 6) B=(4, 5, 7, 8) aggregate-exact-integer-test-passes=False
+SPLIT A=(2,3,4) B=(1,5,6,7,8): D_A [104004972, 196554438, 572775300] D_B [0, 80874455184, 246883278510]
+ aggregate bound/main 1.02352 (exact integer test 4EAEB<9L^2r: False); resolved 0.96059

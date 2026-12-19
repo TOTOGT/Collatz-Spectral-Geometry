@@ -15,7 +15,9 @@ d7c1c6b46cda70e9e386ae2a6d42f61a34c0bbc2a89be38e0b9cf776e6f72eef  ./certificates
 4701acb237742a8df9c0bab6ed17e46debb44fffb65c400b7af62fec048d48bd  ./docs/EXPORT-REVIEW.md
 70bac73822141f98f19b17ac8ca7596bec890a520297852259978bab012fd231  ./docs/UPSTREAM-COMPLETION-LEDGER-2026-12-18.md
 0f402a2b5bbaca1eba62760d597440f5dc1276b82f29b746fff08b60b61aee7d  ./docs/index.html
+a49109a8ca8ded4a83fbbf1d7a2c43029b164284d279a62da01cefaf1a49571d  ./experiments/__pycache__/conductor_resolved_collision_check.cpython-310.pyc
 1027f95d415f4652ccaeb3c1346000d9773b92f4598bdfd6af0b092a71b9b5f2  ./experiments/__pycache__/jordan_cyclotomic_decomposition.cpython-310.pyc
+da1b122aac72217d5f356fd95b1ca887f40a967aaf399b0470110c09b8cf6480  ./experiments/__pycache__/separating_case_search.cpython-310.pyc
 405a496a787b0cf29074172f565bb56a665839acf35d81188b684862e3457f33  ./experiments/algebraic_corrected_chain_check.log
 0b92ae51e3ef874e1d1160f64088417448c17b9e2d5145235891285452426d7b  ./experiments/algebraic_corrected_chain_check.py
 3f25bf99d4fa1918affa4cfdb6cd5bcde501cd898f2ea656aa27e944354c6555  ./experiments/audit_bias_theorem.log
@@ -113,6 +115,8 @@ b4eabe64b7d72cd0e07a9fbba7526423cc67a04908c0941cbf2f25b6fc70c5f6  ./experiments/
 9547ac8db959ee8fcc1553fb50947926428e63807a85b0b315d360ed74049c82  ./experiments/reciprocal_mass_zd.py
 14c4a32effc5a2d8b588342506d584fca6298b19bdf7db61e15cd1e5365f0ad9  ./experiments/riesz_projector_reduction_check.log
 88c244bb0b527c5541448a34dbe4b3d04f96696d15a671269773ca7f7cd4c408  ./experiments/riesz_projector_reduction_check.py
+f4e0c76084a364e8c9f11f9b13f9ff29e389bd3ff9d485ee5380fc100a1a0272  ./experiments/separating_case_search.log
+7f995d833efc9f43d05688effe2de43eafa2411a63ae8f725e804afbf0878300  ./experiments/separating_case_search.py
 a95c9f975c68693071a198b3b6ba1702bf6af9d44b2746ec377f47329538dcd4  ./experiments/terminal_mechanism.log
 d83ca3c0325774c84acd21cb0ed1cf1720750f4f7203baed10da719ea460e157  ./experiments/terminal_mechanism.py
 e242926ab4dc8df761026d69777cada60e3d99e5303d95f9130bac6cf09f68c7  ./experiments/terminal_mechanism_lib.py
@@ -185,7 +189,7 @@ c9e77d38c9be621891d7cdad86f1741ba278224ecbda8043369b654cb8530bd7  ./mathematics/
 929efbfaa728df0cbae578dd43636e8b79367881301f7a4e74e3663294f5ca8b  ./mathematics/nodal/NODAL-MOD5-REGISTRATION-2026-12-14.md
 7e19fb8f009288ca2c15be048ed9059b830e6b6d409c1e2ed77cb27bee5ea429  ./mathematics/nodal/NODAL-SINGLE-EIGENFUNCTION-OBSTRUCTION-AND-HEAT-2026-12-19.md
 01559a8c480eb8edf3450cc6706f30b72d4467aa27b29c3040f69a9a7a4fc490  ./mathematics/parity/TRAILING-EVEN-THEOREM-2026-12-18.md
-2ba5a008e8474245c9d4b1d849ea5fae148a95c6cdeebd1debb6239682e9a21e  ./mathematics/spectral/COLLATZ-2026-LITERATURE-BRIDGE-NOTE-2026-12-18.md
+3654593ef9b84923d2b2f57e120da308686cf32d982aec2502b56e7e528a78dc  ./mathematics/spectral/COLLATZ-2026-LITERATURE-BRIDGE-NOTE-2026-12-18.md
 5840fb1a465e156d459fc449f0e6ad8568890a4975f7d923885bd44c5bbb2811  ./mathematics/spectral/COLLATZ-CUBIC-CANCELLATION-THEOREM-AUDIT-2026-12-19.md
 0eecbf1c35534557a0aa378b932808201743244dca98fa2ea3e0c7922ec81629  ./mathematics/spectral/COLLATZ-JORDAN-OBSTRUCTION-AND-UNITS-CLASS-2026-12-19.md
 b6d17ca093be424b6cba93f57c2243b945c8717cc8c56df80628b3bf51cfdefd  ./mathematics/spectral/COLLATZ-PRIME-SPECTRAL-GEOMETRY-PHASES-I-IV-2026-12-19.md
@@ -216,6 +220,7 @@ c19bf55063c56bb4485f842ce910f777994bbc7a30e7ca819e40c610c629f463  ./slu/slu-reco
 ae5387681b0f2045ff64da44885f04615834574538406358c330448880610a40  ./slu/slu-records-collatz-phase7b-2026-12-18.jsonl
 36bfa8b2ef8d2742c3ebcfcf21b1ecaf4c5e46c56cea2449dbaf70945a072ef2  ./slu/slu-records-collatz-phase7c-2026-12-18.jsonl
 9a6cbfb7d396d3af840eaf42cf5c1f0c3a9a851c4618d295aff751a71289ba2d  ./slu/slu-records-collatz-phase7d-2026-12-18.jsonl
+8ab10520763406bb586b0b57eeed7babeea5a811ed930e2c59549463ad331103  ./slu/slu-records-collatz-phase7d-separating-2026-12-18.jsonl
 bf5ce9228a6e1f3df88c63e71827c9f3e9a850adceca28f010e1d99951e2d358  ./slu/slu-records-collatz-prime-spectral-2026-12-19.jsonl
 ecde08e67412ead3d8379096269d3a9b865928920f6afc51a76d357d3186a996  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-18.jsonl
 63bd2f5aba8fdf31ca10e3160cbe64e2891b928f61421968724b92237fc04ba2  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-18d.jsonl
