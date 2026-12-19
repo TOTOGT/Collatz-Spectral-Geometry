@@ -128,7 +128,7 @@ fa1c1006f7c8350ed0d5b610e996bafeda451bf4a8412500c05bb8013a8eb079  ./lean/BiasThe
 647c59f6db0df4ddbf1ef59839fd85b8b1b3cfe5eda59da57c5a8cf2ce179fed  ./lean/Collatz/JordanWitness.lean
 9e59a64317399bd63d427c64c2706b2748c135b9033cdff87753ea7145138734  ./lean/DECLARATIONS.md
 36afcba8b1075197ed2484de0b2342fda5779d938936d7fad31e7b6c5bcca5aa  ./lean/NodalObstruction.lean
-71208cc900955fe18212a80444e081817a05841637466d89e4af923f087ff939  ./lean/PLAN-ramanujan-jordan.md
+b689290e22873ee7cb44dd46ae18d3683f09f94089f009a1fca905caf17711b9  ./lean/PLAN-ramanujan-jordan.md
 638de573261e704cfdb6dae59a03845e0ffae53ab98a3f2db182f95a8c6134dd  ./lean/PermutationObstruction.lean
 1f50b7a036892bf85cf755f1ba67d9419497a4c97dd03d51ca0d4743c8fbaf9b  ./lean/PhaseV/ArithmeticZeroSets.lean
 b8a66d79e134940e4979d99f6219adbf12afa4db6c6f4cce65dd0db46fb44722  ./lean/PhaseV/CycleClosure.lean
@@ -146,7 +146,7 @@ cb54afaf60d62c52f8b942be7be3ae4b816b403a4b88999360495303f5d3321b  ./lean/Ramanuj
 76f6e1c24989900e001e0b3b50692315f6536cc126c4f7efa5f462f96d0a4b05  ./lean/RamanujanJordan/PrimitiveGaussSum.lean
 5e9101cacc5553fba10bff30f54f4cc1a2ba6706aa6e7718dd294a39293db00d  ./lean/RamanujanJordan/RamanujanSum.lean
 bfce91763af0b2632444cf3a95625478b77c795fa72f1716c821ac2d613a460a  ./lean/RamanujanJordan/RamanujanSumPrimePower.lean
-82cceac6ae0dd1ba768e6d95d82f40b963002365c81de28611ba24de6f75281b  ./lean/RamanujanJordan/ResonantChain.lean
+9d106b500227a07670da42736e22254b95a134297afcc1c73a1be6d11d4a3fed  ./lean/RamanujanJordan/ResonantChain.lean
 04f4d61ccdaf90389cb2f9172ca73470a6ddf63ffa4fd5d3c309745455bf5e51  ./lean/ci/lakefile.toml
 2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e  ./lean/ci/lean-toolchain
 6dee2f88f7b54c16a5eb24daea6e29d2dc9fca800a0804e3cc2df63d48baee42  ./mathematics/arithmetic/COLLATZ-460-AUDIT-2026-12-14.md
@@ -199,6 +199,7 @@ b86750e646a8173bd3ee31e96274c3e3c17551f5784b283c87fe1407d9aba229  ./slu/slu-reco
 747ed9c71fa3e8ee054dba28ed195021e9421ceda8552530fb6e4a224b8bab1d  ./slu/slu-records-landing-deep-2026-12-18.jsonl
 89ce616e34a2e26b2a19e7c8b4aebf8f51fca47e25dac178df0644439e347eac  ./slu/slu-records-lean-ci-receipts-this-repository-run1-2026-12-18.jsonl
 f67c70928415f23a70007fd7603684cac9270eb44ed7c8d89abafaa9ce1b68fa  ./slu/slu-records-lean-ci-receipts-this-repository-run2-2026-12-18.jsonl
+bf1fd2c3c8d1558314cb8ba2b17921e67713ba7b4ef00e6b3823ad4b59abe965  ./slu/slu-records-lean-ci-run14-2026-12-18.jsonl
 573aec3c02389d2392981fed06b5b71d1e8e8654f6cb0e2d82ff092f222b19de  ./slu/slu-records-lean-ci-run8-ramanujan-drafts-2026-12-18.jsonl
 0df2d6985ccf5eef09aaec0e70551fe733488919a99f30cac1a84d1bf2c9a813  ./slu/slu-records-lean-kernel-receipt-5-collatz-modules-2026-12-18.jsonl
 9d5e5f029c035a47f76d54513534321b39f1c607b0b4f14dcaddf40c3339bb33  ./slu/slu-records-nodal-heat-corrections-2026-12-19.jsonl
@@ -211,6 +212,7 @@ f67c70928415f23a70007fd7603684cac9270eb44ed7c8d89abafaa9ce1b68fa  ./slu/slu-reco
 425bd6484116517d3fb7be472786eace0b444eb6b8703e4b50e8cbffc113d23b  ./verification/CI-RECEIPT-lean-verify-5-ADDENDUM-artifact-pointer-2026-12-18.md
 131a2c4ad59c2d25629b4172ce59ee117fa5bd9860da3e564c271e1c2c7b2218  ./verification/CI-RECEIPT-this-repository-run-1-50383519557-2026-12-18.md
 c813b536f92e8499022bdd6036f652795c492bc9d1955cd0af09c0cb03cc0e5d  ./verification/CI-RECEIPT-this-repository-run-11-50415285324-2026-12-18.md
+99e10ce10eb1c4dfc81272fa3338046e35538b8667d0d8b100063665d7fa1fb9  ./verification/CI-RECEIPT-this-repository-run-14-50417077915-2026-12-18.md
 054ebbcc8dbbbe7b69dcf4c04714554e7c38fd91781306f823d0b4df5c320ca4  ./verification/CI-RECEIPT-this-repository-run-2-50384804711-2026-12-18.md
 d437129ac73c7c51cf61ed9e12230c9dc13fae89593779d4df20fc17ea239266  ./verification/CI-RECEIPT-this-repository-run-5-50406321327-2026-12-18.md
 a205345909bc278eabfdc5d93b47cbf68481d8c52298ad798463c784bb89988f  ./verification/CI-RECEIPT-this-repository-run-6-50406949991-2026-12-18.md

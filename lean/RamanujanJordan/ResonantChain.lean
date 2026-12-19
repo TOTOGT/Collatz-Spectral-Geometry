@@ -34,6 +34,7 @@ theorem chainOp_pow_single (l0 m : ℕ) (w : ℕ → ℂ) (j : ℕ) :
         rw [if_pos hc2, if_pos h3, Finset.prod_range_succ, mul_comm, ← smul_smul]
         have e : j - k - 1 = j - (k + 1) := by omega
         rw [e]
+        exact smul_comm _ _ _
       · have h3 : ¬ (l0 < j - k ∧ j - k ≤ m) := by omega
         rw [if_neg hc2, if_neg h3, smul_zero]
     · rw [if_neg hc, map_zero, if_neg (by omega)]
