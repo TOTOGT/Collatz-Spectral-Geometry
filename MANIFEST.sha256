@@ -67,6 +67,8 @@ a9ea87d6c6d22def4090edea511d273a5c724a5967f0475be054ba3f32466a97  ./experiments/
 481f0d996067a8f3be7bc7b0a755ebe7486fe1ac0328fe907530b8a5421c87ec  ./experiments/h_exact_roots.py
 0f7975a70c3b1feda42c0de7ceb58421371454804e3102f089325eb9a921c63f  ./experiments/h_prob_checks.log
 1c0c08488f793d243e9ae9c347c634f64a0d88ec78e202d1b56b1006b2509d6f  ./experiments/h_prob_checks.py
+075197556bd75089b6696969686449976a2be02edb75e4e68a4af7e608b9d57d  ./experiments/interval_histogram_check.log
+a3d384c9281aa736e1fd5056c50f7fc09a3ee2384b7b17c4f6e05224b7ed2f7c  ./experiments/interval_histogram_check.py
 37743801284d21f031c89c9f3d43e3b0e2684ba1141ecce5c51fc54a629f84d7  ./experiments/inverse_tree_deep_landing.log
 6a2c4afbdf15eee24c6f8584586ddc40c2439be386fe474874130388ece43103  ./experiments/inverse_tree_deep_landing.py
 6b2e912296bb5d3f8d1534d14a222c93da611b329e257334b3fb51f842b10d66  ./experiments/inverse_tree_mod3k.log
@@ -202,7 +204,7 @@ c9e77d38c9be621891d7cdad86f1741ba278224ecbda8043369b654cb8530bd7  ./mathematics/
 929efbfaa728df0cbae578dd43636e8b79367881301f7a4e74e3663294f5ca8b  ./mathematics/nodal/NODAL-MOD5-REGISTRATION-2026-12-14.md
 7e19fb8f009288ca2c15be048ed9059b830e6b6d409c1e2ed77cb27bee5ea429  ./mathematics/nodal/NODAL-SINGLE-EIGENFUNCTION-OBSTRUCTION-AND-HEAT-2026-12-19.md
 01559a8c480eb8edf3450cc6706f30b72d4467aa27b29c3040f69a9a7a4fc490  ./mathematics/parity/TRAILING-EVEN-THEOREM-2026-12-18.md
-9fe9ac137d0f3cdd258dd556455758b91bd41164402e18188cdbd108c3c3c47a  ./mathematics/spectral/COLLATZ-2026-LITERATURE-BRIDGE-NOTE-2026-12-18.md
+8421b9f91a5d1d476f68352e7a5b44ebb4d7cf26ac07135a9b10bf82b4e09482  ./mathematics/spectral/COLLATZ-2026-LITERATURE-BRIDGE-NOTE-2026-12-18.md
 5840fb1a465e156d459fc449f0e6ad8568890a4975f7d923885bd44c5bbb2811  ./mathematics/spectral/COLLATZ-CUBIC-CANCELLATION-THEOREM-AUDIT-2026-12-19.md
 0eecbf1c35534557a0aa378b932808201743244dca98fa2ea3e0c7922ec81629  ./mathematics/spectral/COLLATZ-JORDAN-OBSTRUCTION-AND-UNITS-CLASS-2026-12-19.md
 b6d17ca093be424b6cba93f57c2243b945c8717cc8c56df80628b3bf51cfdefd  ./mathematics/spectral/COLLATZ-PRIME-SPECTRAL-GEOMETRY-PHASES-I-IV-2026-12-19.md
@@ -239,6 +241,7 @@ ae5387681b0f2045ff64da44885f04615834574538406358c330448880610a40  ./slu/slu-reco
 a33f5cd93de9cfe806e4a0cc2f97411e7e13e979931a1b2fdf6ceae980ad0b2b  ./slu/slu-records-collatz-phase7f-strict-2026-12-18.jsonl
 54d91a08ac712db284a3b170d37535e87b3b59129b626728b1136e7568d29c32  ./slu/slu-records-collatz-phase7g-2026-12-19.jsonl
 e7c519ed6e48cccdd63301f892970e3799271fad5adb0ea75e9397ae06d42b15  ./slu/slu-records-collatz-phase7h-2026-12-19.jsonl
+9bd9a6bf1ebbe9a1a5ba6c7647c36c3078b581ed7f8e9b0315f789d17103e19c  ./slu/slu-records-collatz-phase7i-2026-12-19.jsonl
 bf5ce9228a6e1f3df88c63e71827c9f3e9a850adceca28f010e1d99951e2d358  ./slu/slu-records-collatz-prime-spectral-2026-12-19.jsonl
 ecde08e67412ead3d8379096269d3a9b865928920f6afc51a76d357d3186a996  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-18.jsonl
 63bd2f5aba8fdf31ca10e3160cbe64e2891b928f61421968724b92237fc04ba2  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-18d.jsonl

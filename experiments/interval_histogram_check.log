@@ -1,0 +1,5 @@
+admissible differences (h in 1..95, 3 not| h): 64 ; intervals per class: 64 64 ; total interval length 3072
+class 1: interval coverage equals brute histogram at all 243 positions: True ; sweep segments: 100 ; sum of 48 smallest = 199 (brute 199)
+class 2: interval coverage equals brute histogram at all 243 positions: True ; sweep segments: 103 ; sum of 48 smallest = 204 (brute 204)
+certificate from intervals: 199 + 204 = 403
+digit-lifting dlog verified at modulus exponents 20, 60, 200 (random elements)
