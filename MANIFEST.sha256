@@ -231,7 +231,7 @@ bfce91763af0b2632444cf3a95625478b77c795fa72f1716c821ac2d613a460a  ./lean/Ramanuj
 9d106b500227a07670da42736e22254b95a134297afcc1c73a1be6d11d4a3fed  ./lean/RamanujanJordan/ResonantChain.lean
 8e90bbcc2d12750580756e70dfc823285d832fff8c452f8a778979a2dcdd3a5e  ./lean/RamanujanJordan/StationaryEnergy.lean
 4f364ea652be3ea8228205a437d51c5b8988d5bce2b24f23186a2e30cfca748a  ./lean/RamanujanJordan/StationaryExistence.lean
-6c41c659e98db02a8b09429207cb8bb05d60ede1d3e6e3e0247aa59b497955bf  ./lean/RamanujanJordan/StationaryMassBound.lean
+58f42b2122ac0dc78048a9d3cf8741a89b3af8f6699169592ce4042de92ca615  ./lean/RamanujanJordan/StationaryMassBound.lean
 e6c9936b422b9478072c2e7e85c7fad3c126dd6157e2c84af116132d57dc94d4  ./lean/RamanujanJordan/StationaryTower.lean
 5e7fd1cef5ace62d549bb940d6e65c41adb693b1e992394ea72736d58cc07354  ./lean/RamanujanJordan/StationaryUnique.lean
 62b52d772e89cb685f8ae32a2c95f95a7cec2cf15f86fe12d9a20045b72d67b7  ./lean/RamanujanJordan/TernaryFibres.lean
@@ -282,6 +282,7 @@ b6217f57c80b2e5b21c33acaefcca37321e1470aef48f62636f2c2f583b97523  ./references/I
 2fb5311adc7c5f8f020d95e759240d30a39574db52447e344bb7ddb446ee6738  ./slu/slu-records-collatz-jordan-units-2026-12-19.jsonl
 26c62900df20be1ec69275d9469651eef8b2c555f4e789e588d725cabff8d239  ./slu/slu-records-collatz-literature-2026-12-18.jsonl
 9ea19d58557a33d16e8480862a7382faa316c19e2328e6eccb0cdcf5730cf8de  ./slu/slu-records-collatz-mass-bound-2026-12-19.jsonl
+0d267fa9f39ba5c5460bae5d21f0435502b429d505811a1b99c08bc07e76790d  ./slu/slu-records-collatz-mass-bound-universal-2026-12-19.jsonl
 b9f1731c89c8dc2d3f13bc85e04b0cb141ab8c17b55cb7e55a3d1b68bc6ea24c  ./slu/slu-records-collatz-mass-step-2026-12-19.jsonl
 1342228b3867d1cbe00aed5d5ce0f9f071eb67cf4c8d2a885c4ea1ecd157b01f  ./slu/slu-records-collatz-no-return-2026-12-18.jsonl
 51da62e4743591411203791729427552cf95be24a391b8469ab58de89a20ed51  ./slu/slu-records-collatz-phase-v-prime-resonance-2026-12-19.jsonl

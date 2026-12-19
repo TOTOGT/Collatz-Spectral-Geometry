@@ -155,4 +155,17 @@ theorem collatz_mass_bound (n : ℕ) :
     _ ≤ (1 / 63) * (11 / 21) ^ n * 22 := mul_le_mul_of_nonneg_left hw hpos
     _ = (22 / 63) * (11 / 21) ^ n := by ring
 
+/-- Universal form: EVERY stationary mass-1 weight on `ZMod (3^(n+2))` (in the averaging form) obeys the bound,
+because the stationary weight is unique (`collatz_stationary_unique`) and `collatz_mass_bound` bounds the one that
+exists.  No nonnegativity hypothesis is needed on `π`: it equals the nonnegative one. -/
+theorem stationary_mass_bound (n : ℕ) (π : X (n + 2) → ℝ)
+    (hs : ∀ h : X (n + 2) → ℝ,
+      ∑ x, π x * ((h (A (n + 2) x) + h (B (n + 2) x)) / 2) = ∑ x, π x * h x)
+    (hm : ∑ x, π x = 1) (x : X (n + 2)) :
+    π x ≤ (22 / 63) * (11 / 21) ^ n := by
+  obtain ⟨p, _, hp1, hps, hpb⟩ := collatz_mass_bound n
+  have : π = p := collatz_stationary_unique (n + 2) π p hs hps hm hp1
+  rw [this]
+  exact hpb x
+
 end RamanujanJordan.StationaryMassBound
