@@ -51,6 +51,8 @@ a03e03231225468a88e1960d97fcc3c524fba48c1b6c2af7e43f6d11a7d9e33a  ./experiments/
 2c596b45e72c882895c40db0b4e9c89b1640aaee28099abda1c002b7d27c535c  ./experiments/continuations_independent_audit.log
 53cbad2175c0642122024fbe771124326cc5dbc2d5492f699c0d5ccfbf627207  ./experiments/continuations_independent_audit.py
 5b70b53a4827fb7e9243506839376d0f5b1d979548a474c4b44d1f8e42f4abc4  ./experiments/continuations_shell_opt.py
+6aad3bb1b933835908cb7451c392959cbd4f08720930693b1a1ddf7521ef1775  ./experiments/exact_certificate_L48.log
+e190b856c58c54f92db9c934aae7214f984e234906143ec0e81a7d9569cc617c  ./experiments/exact_certificate_L48.py
 a0f884fb9900f59bc7514fc88e95cf572ef5d49ad7dbe9f8f84ee2d1cacf000e  ./experiments/exact_fourier_support_and_amplification_check.log
 7d4833654340065d3d29c3d9d61e629e68e47d7af227bbbb9acf7c496fc1cc36  ./experiments/exact_fourier_support_and_amplification_check.py
 c5ba1e97a62a9db960bb911e3f38f486abb0d40cfc193db2d4ef09a23f7d0e1c  ./experiments/gauss_twisted_magnitude_check.log
@@ -163,7 +165,7 @@ bfaf6a44ada530b3840e23786b09539b8afabaa36e503245a362cababc15291a  ./lean/Ramanuj
 4a50b13ec43666d059240c7cf6aff072c6d5262495c94f3b86b54b2bf345d6b2  ./lean/RamanujanJordan/ConductorReduction.lean
 d4700c8b235e38844b3ff55541474c43b248fd47482dc88382b6f9552a0bd951  ./lean/RamanujanJordan/ConductorSelection.lean
 2c5c7ce5021f556eab6645e21073194a2328375770cd4e2c91eed11fe2edd137  ./lean/RamanujanJordan/ConductorStatements.lean
-e8bd5540c0293027a1503fdb38cf399ee0a0a62ac56149c3d28d88183183d5f1  ./lean/RamanujanJordan/CoveringCriterion.lean
+8968efc5d4ca9627a90fe93844f6e5e51bd562d950c687a9c298cd6ea67d17b7  ./lean/RamanujanJordan/CoveringCriterion.lean
 1d90e6c85b65882ccb8eaf48a50f2d4b69a059ea3f80b04139670707e24ed99a  ./lean/RamanujanJordan/FullSum.lean
 cb54afaf60d62c52f8b942be7be3ae4b816b403a4b88999360495303f5d3321b  ./lean/RamanujanJordan/GaussInversion.lean
 5186a1bee820786373a3f162bd74e966f2eef669c52a8c42621a6b93b14a3276  ./lean/RamanujanJordan/GaussNorm.lean
@@ -189,7 +191,7 @@ c9e77d38c9be621891d7cdad86f1741ba278224ecbda8043369b654cb8530bd7  ./mathematics/
 929efbfaa728df0cbae578dd43636e8b79367881301f7a4e74e3663294f5ca8b  ./mathematics/nodal/NODAL-MOD5-REGISTRATION-2026-12-14.md
 7e19fb8f009288ca2c15be048ed9059b830e6b6d409c1e2ed77cb27bee5ea429  ./mathematics/nodal/NODAL-SINGLE-EIGENFUNCTION-OBSTRUCTION-AND-HEAT-2026-12-19.md
 01559a8c480eb8edf3450cc6706f30b72d4467aa27b29c3040f69a9a7a4fc490  ./mathematics/parity/TRAILING-EVEN-THEOREM-2026-12-18.md
-3654593ef9b84923d2b2f57e120da308686cf32d982aec2502b56e7e528a78dc  ./mathematics/spectral/COLLATZ-2026-LITERATURE-BRIDGE-NOTE-2026-12-18.md
+89c184a1a120a315b35a78033a32c13d8b8f4934548f32ddbabe87d2944e091c  ./mathematics/spectral/COLLATZ-2026-LITERATURE-BRIDGE-NOTE-2026-12-18.md
 5840fb1a465e156d459fc449f0e6ad8568890a4975f7d923885bd44c5bbb2811  ./mathematics/spectral/COLLATZ-CUBIC-CANCELLATION-THEOREM-AUDIT-2026-12-19.md
 0eecbf1c35534557a0aa378b932808201743244dca98fa2ea3e0c7922ec81629  ./mathematics/spectral/COLLATZ-JORDAN-OBSTRUCTION-AND-UNITS-CLASS-2026-12-19.md
 b6d17ca093be424b6cba93f57c2243b945c8717cc8c56df80628b3bf51cfdefd  ./mathematics/spectral/COLLATZ-PRIME-SPECTRAL-GEOMETRY-PHASES-I-IV-2026-12-19.md
@@ -221,6 +223,7 @@ ae5387681b0f2045ff64da44885f04615834574538406358c330448880610a40  ./slu/slu-reco
 36bfa8b2ef8d2742c3ebcfcf21b1ecaf4c5e46c56cea2449dbaf70945a072ef2  ./slu/slu-records-collatz-phase7c-2026-12-18.jsonl
 9a6cbfb7d396d3af840eaf42cf5c1f0c3a9a851c4618d295aff751a71289ba2d  ./slu/slu-records-collatz-phase7d-2026-12-18.jsonl
 8ab10520763406bb586b0b57eeed7babeea5a811ed930e2c59549463ad331103  ./slu/slu-records-collatz-phase7d-separating-2026-12-18.jsonl
+6fe9a551cd6a692b7cc11ce6ad0e0df47b66320ad63041f91b71611dd41498b7  ./slu/slu-records-collatz-phase7e-2026-12-18.jsonl
 bf5ce9228a6e1f3df88c63e71827c9f3e9a850adceca28f010e1d99951e2d358  ./slu/slu-records-collatz-prime-spectral-2026-12-19.jsonl
 ecde08e67412ead3d8379096269d3a9b865928920f6afc51a76d357d3186a996  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-18.jsonl
 63bd2f5aba8fdf31ca10e3160cbe64e2891b928f61421968724b92237fc04ba2  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-18d.jsonl
@@ -243,6 +246,7 @@ b1244f4a45fcc14e11672f00218a03bcb37cdd6e1e12162a870f35f494763f8b  ./slu/slu-reco
 30a986f7a37e7446735d0eb2f803beecdc9073af5a0f167f1b757bfa531d20b0  ./slu/slu-records-lean-ci-run23-2026-12-18.jsonl
 b5a9d6d25a23c673209c08e532742c10d08a57b3e8097c435483cf248fc74c76  ./slu/slu-records-lean-ci-run24-2026-12-18.jsonl
 16e9d13c68cd61e2e4c349f0b9d0e3f45238d94c13b091bf005e35a7cb0acfb9  ./slu/slu-records-lean-ci-run25-2026-12-18.jsonl
+80d3c85fabaabcb248e8d17378cbec550d78d616c22d8262deffdf3a13e44653  ./slu/slu-records-lean-ci-run27-2026-12-18.jsonl
 573aec3c02389d2392981fed06b5b71d1e8e8654f6cb0e2d82ff092f222b19de  ./slu/slu-records-lean-ci-run8-ramanujan-drafts-2026-12-18.jsonl
 0df2d6985ccf5eef09aaec0e70551fe733488919a99f30cac1a84d1bf2c9a813  ./slu/slu-records-lean-kernel-receipt-5-collatz-modules-2026-12-18.jsonl
 9d5e5f029c035a47f76d54513534321b39f1c607b0b4f14dcaddf40c3339bb33  ./slu/slu-records-nodal-heat-corrections-2026-12-19.jsonl

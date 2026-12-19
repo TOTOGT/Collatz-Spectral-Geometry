@@ -25,8 +25,8 @@ theorem covering_of_collision {ι : Type*} (S : Finset ι) (a b : ι → ℂ) (P
     (h : 4 * ((∑ c ∈ S, ‖a c‖ ^ 2) * (∑ c ∈ S, ‖b c‖ ^ 2)) < 9 * P ^ 2) :
     ‖∑ c ∈ S, a c * b c‖ < 3 / 2 * P := by
   have hcs := norm_sum_mul_le S a b
-  by_contra hne
-  push_neg at hne
+  rcases lt_or_ge ‖∑ c ∈ S, a c * b c‖ (3 / 2 * P) with hlt | hne
+  · exact hlt
   have h3 : (3 / 2 * P) ^ 2 ≤ ‖∑ c ∈ S, a c * b c‖ ^ 2 :=
     pow_le_pow_left₀ (by positivity) hne 2
   nlinarith

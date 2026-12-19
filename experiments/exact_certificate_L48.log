@@ -1,0 +1,8 @@
+(q,r,L)= (5, 6, 48) Q= 11 threshold T=(3/2)L^r= 18345885696 ; splits: 31
+aggregate passes: 0 / 31 ; resolved passes: 1 / 31
+A=(1, 2, 5) B=(3, 4, 6) agg_pass=False res_pass=True
+  D_A [2375082, 52894782, 1405444932, 3694971492, 13135686246]
+  D_B [204137496, 468678474, 1411244856, 4394229750, 12235425192]
+  resolved interval [18294839287, 18294839292] vs T=18345885696 ; aggregate bound/T = 1.008473 ; resolved/T = 0.997218
+  direct enumeration reproduces D_A, D_B: True
+min aggregate E_A*E_B over splits: 342299546607877916112  T^2 = 336571521970697404416
