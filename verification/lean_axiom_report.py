@@ -81,7 +81,7 @@ def check(src,out,outfile,tcfile,mods):
         rows.append(r)
     errlines=[l for l in text.split("\n") if re.search(r"\berror\b",l)]
     if errlines: errs.append(f"compiler output contains {len(errlines)} error line(s)")
-    receipt=dict(created_utc=datetime.datetime.utcnow().isoformat()+"Z",toolchain=open(tcfile).read().strip(),
+    receipt=dict(created_utc=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),toolchain=open(tcfile).read().strip(),
         sources={m:sha(os.path.join(src,m.replace(".","/")+".lean")) for m in mods},compiler_output_sha256=hashlib.sha256(text.encode()).hexdigest(),
         approved_axioms=sorted(APPROVED),declarations=rows,errors=errs,
         summary=dict(theorems_axiom_clean=sum(r["verdict"]=="KERNEL_ACCEPTED_AXIOM_CLEAN" for r in rows),statement_only=sum(r["verdict"]=="STATEMENT_ONLY" for r in rows),errors=len(errs)),

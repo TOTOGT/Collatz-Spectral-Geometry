@@ -1,4 +1,4 @@
-2b6524dd642fb7909a0c0181fc9390b978ac39bb68ff381eee08492f437b469c  ./.github/workflows/lean-verify.yml
+2f0a5540dbc21aa12e6cb11829cc1565adb8ac1f0466c1787c211ed35ddcd82d  ./.github/workflows/lean-verify.yml
 51125130e7d44ca4c52da143cc7b5e5096d14d47fea849041f4a624b8378acde  ./.github/workflows/pages.yml
 ec46a21af521d26bb9549ef9173b2bed093b87fafba5c947c3b29d4f70eec925  ./.gitignore
 4e918105d91ce57a50722d7b0fa206a3010619eb243aab4f8bed8f1db7b54134  ./CHANGELOG.md
@@ -194,6 +194,7 @@ b86750e646a8173bd3ee31e96274c3e3c17551f5784b283c87fe1407d9aba229  ./slu/slu-reco
 747ed9c71fa3e8ee054dba28ed195021e9421ceda8552530fb6e4a224b8bab1d  ./slu/slu-records-landing-deep-2026-12-18.jsonl
 89ce616e34a2e26b2a19e7c8b4aebf8f51fca47e25dac178df0644439e347eac  ./slu/slu-records-lean-ci-receipts-this-repository-run1-2026-12-18.jsonl
 f67c70928415f23a70007fd7603684cac9270eb44ed7c8d89abafaa9ce1b68fa  ./slu/slu-records-lean-ci-receipts-this-repository-run2-2026-12-18.jsonl
+ca2fd78727d6801b658b96c1348591593553b3d98a090ca6fad8b0c60623ee85  ./slu/slu-records-lean-ci-run8-ramanujan-drafts-2026-12-18.jsonl
 0df2d6985ccf5eef09aaec0e70551fe733488919a99f30cac1a84d1bf2c9a813  ./slu/slu-records-lean-kernel-receipt-5-collatz-modules-2026-12-18.jsonl
 9d5e5f029c035a47f76d54513534321b39f1c607b0b4f14dcaddf40c3339bb33  ./slu/slu-records-nodal-heat-corrections-2026-12-19.jsonl
 369649416892b63a599f2fa73606e00894bd24bbc8a8a323e615a4d3a5b24ec4  ./slu/slu-records-nodal-obstruction-2026-12-19.jsonl
@@ -207,5 +208,6 @@ f67c70928415f23a70007fd7603684cac9270eb44ed7c8d89abafaa9ce1b68fa  ./slu/slu-reco
 054ebbcc8dbbbe7b69dcf4c04714554e7c38fd91781306f823d0b4df5c320ca4  ./verification/CI-RECEIPT-this-repository-run-2-50384804711-2026-12-18.md
 d437129ac73c7c51cf61ed9e12230c9dc13fae89593779d4df20fc17ea239266  ./verification/CI-RECEIPT-this-repository-run-5-50406321327-2026-12-18.md
 a205345909bc278eabfdc5d93b47cbf68481d8c52298ad798463c784bb89988f  ./verification/CI-RECEIPT-this-repository-run-6-50406949991-2026-12-18.md
-078a3dd49f531804e3a014bf92d030ac20535c5d44b890322e273c8d6ebf4e7f  ./verification/lean_axiom_report.py
+783cd195aefd0fd228e4a75c2b91a66581796b8ad966d91fd0d311bef582d3f8  ./verification/CI-RECEIPT-this-repository-run-8-50413895975-2026-12-18.md
+e4c8b7d008d119d1415fdefa0ac9e742d96697962e293f1cb3d0bfe2a4170465  ./verification/lean_axiom_report.py
 a2c06ecf4d82eb1ac05c98b9fe3db3d13a85179848803802c3ceb805a9a0b145  ./verification/test_lean_axiom_report.py
