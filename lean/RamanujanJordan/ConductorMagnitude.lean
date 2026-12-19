@@ -9,14 +9,12 @@ Hand proof: reduce_gauss gives G = 3^d * chi_*^{-1}(m) * G(chi_*), d = j-f, m = 
 namespace RamanujanJordan
 theorem inv_mul_star_inv_of_isUnit {N : ℕ} (χ : MulChar (ZMod N) ℂ) (m : ZMod N) (hm : IsUnit m) :
     χ⁻¹ m * star (χ⁻¹ m) = 1 := by
-  have hne : χ m ≠ 0 := by
-    obtain ⟨u, rfl⟩ := hm
-    exact (χ.map_unit u).ne_zero
-  rw [MulChar.star_apply', inv_inv, MulChar.inv_apply_eq_inv]
-  exact inv_mul_cancel₀ hne
+  rw [MulChar.star_apply', inv_inv, ← MulChar.mul_apply, MulChar.inv_mul]
+  exact MulChar.one_apply hm
 theorem three_pow_eq_zero (f : ℕ) : ((3 : ZMod (3 ^ f)) ^ f) = 0 := by
-  have := ZMod.natCast_self (3 ^ f)
-  simpa using this
+  have h := ZMod.natCast_self (3 ^ f)
+  push_cast at h
+  exact h
 theorem isUnit_intCast_of_not_dvd {N f : ℕ} (hN : N = 3 ^ f) (m : ℤ) (hm : ¬ (3 : ℤ) ∣ m) :
     IsUnit ((m : ℤ) : ZMod N) := by
   subst hN
@@ -25,7 +23,7 @@ theorem isUnit_intCast_of_not_dvd {N f : ℕ} (hN : N = 3 ^ f) (m : ℤ) (hm : �
   have h := congrArg (fun z : ℤ => (z : ZMod (3 ^ f))) hab
   simp only [Int.cast_add, Int.cast_mul, Int.cast_one, Int.cast_pow, Int.cast_ofNat] at h
   rw [three_pow_eq_zero, mul_zero, zero_add] at h
-  exact isUnit_of_mul_eq_one ((m : ℤ) : ZMod (3 ^ f)) (b : ZMod (3 ^ f)) (by rw [mul_comm]; exact h)
+  exact ⟨⟨((m : ℤ) : ZMod (3 ^ f)), (b : ZMod (3 ^ f)), by rw [mul_comm]; exact h, h⟩, rfl⟩
 theorem not_isUnit_intCast_of_dvd {N f : ℕ} (hN : N = 3 ^ f) (hf : 1 ≤ f) (m : ℤ) (hm : (3 : ℤ) ∣ m) :
     ¬ IsUnit ((m : ℤ) : ZMod N) := by
   subst hN
@@ -108,4 +106,5 @@ theorem conductor_selection_iff (j f : ℕ) (hf : 1 ≤ f) (hfj : f ≤ j)
     have h := (gaussTwisted_magnitude j f hf hfj θ hc n).1 hcn
     rw [hz] at h
     simp at h
+    exact (pow_ne_zero _ (by norm_num : (3 : ℂ) ≠ 0)) h.symm
 end RamanujanJordan
