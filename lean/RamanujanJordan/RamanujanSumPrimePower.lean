@@ -29,7 +29,8 @@ theorem full_sum_nat {q : ℕ} (hq : 0 < q) (c : ℤ) :
       push_cast; field_simp
     have h1 : Complex.exp (2 * Real.pi * Complex.I * (((q : ℤ) * k : ℤ) : ℂ) / (q : ℂ)) = 1 := by
       rw [e]; exact Complex.exp_int_mul_two_pi_mul_I k
-    simp [h1]
+    rw [h1]
+    simp
   · have hne : Complex.exp (2 * Real.pi * Complex.I * (c : ℂ) / (q : ℂ)) ≠ 1 := by
       intro h1
       rw [Complex.exp_eq_one_iff] at h1
@@ -37,10 +38,8 @@ theorem full_sum_nat {q : ℕ} (hq : 0 < q) (c : ℤ) :
       apply h
       refine ⟨n, ?_⟩
       have h2 : (c : ℂ) = (q : ℂ) * (n : ℂ) := by
-        have h3 : (c : ℂ) * (2 * Real.pi * Complex.I) = ((q : ℂ) * (n : ℂ)) * (2 * Real.pi * Complex.I) := by
-          field_simp at hn
-          linear_combination hn
-        exact mul_right_cancel₀ hpi h3
+        field_simp at hn
+        exact hn
       exact_mod_cast h2
     rw [geom_sum_eq hne, hpow]
     simp
