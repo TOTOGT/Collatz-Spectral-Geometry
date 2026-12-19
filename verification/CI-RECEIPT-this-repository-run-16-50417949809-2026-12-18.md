@@ -1,0 +1,6 @@
+# CI receipt: lean-verify run #16 (50417949809), commit 808aa62
+
+Read by Claude from the run summary page (built-in browser), 2026-12-18. Status Success; drafts job: "No failed targets in the log." All 19 draft targets built.
+Non-gating per-module audit (gate counts as printed, script exit 0): CharacterOrthogonality 2; PrimePowerFibres 3; RamanujanSum 1 (+1 statement-only); PrimitiveGaussSum 2 (+1); FullSum 2; GaussNorm 1; GaussInversion 2; RamanujanSumPrimePower 3; ConductorSelection 1 (+2 statement-only: ConductorSelectionStatement and ConductorMagnitudeStatement, NOT proved); ResonantChain 7 (+1 statement-only: ChainRankStatement, NOT proved).
+Gate = only propext, Classical.choice, Quot.sound permitted. Per-declaration lists are in artifact draft-audit-receipts (sha256 85fda57600728a79efd9f4d92279fabf71dcc315251ef67c0b5d649e1fa6c965), not opened by Claude. Statement correspondence not reviewed.
+ResonantChain proves: basis action, iterated action, nilpotency index max(1, m+1-l0), non-vanishing of N^(m-l0) for l0<m, and the corrected normalised-basis relations (N f_j = f_{j-1} for l0<j<=m, N f_{l0}=0, N f_j=0 for j>m). It does NOT prove linear independence of the f_j, the rank sequence, or the Jordan partition on the finite span.
