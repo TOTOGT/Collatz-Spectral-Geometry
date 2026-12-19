@@ -143,6 +143,7 @@ b2bd827b50c8f43728c8c417f44c59a063a4a6e5f223ed042efcbf2c3fed4af6  ./lean/README.
 a9e707a889fa8c4ebf29e8aa9ba1f8bae1adc8fcdca163040092d26aeb15a161  ./lean/RamanujanJordan/ConductorBridge.lean
 559b00e66b332b5686590c825856180ffe9b76a6dcb517d3ab5478c9b6e43225  ./lean/RamanujanJordan/ConductorGauss.lean
 27acd6935ba6ba16504843fe7578f1ada08712cb42171e77234e69b7ccda8cda  ./lean/RamanujanJordan/ConductorMagnitude.lean
+bfaf6a44ada530b3840e23786b09539b8afabaa36e503245a362cababc15291a  ./lean/RamanujanJordan/ConductorPeriod.lean.wip
 4a50b13ec43666d059240c7cf6aff072c6d5262495c94f3b86b54b2bf345d6b2  ./lean/RamanujanJordan/ConductorReduction.lean
 d4700c8b235e38844b3ff55541474c43b248fd47482dc88382b6f9552a0bd951  ./lean/RamanujanJordan/ConductorSelection.lean
 2c5c7ce5021f556eab6645e21073194a2328375770cd4e2c91eed11fe2edd137  ./lean/RamanujanJordan/ConductorStatements.lean
@@ -171,6 +172,7 @@ c9e77d38c9be621891d7cdad86f1741ba278224ecbda8043369b654cb8530bd7  ./mathematics/
 929efbfaa728df0cbae578dd43636e8b79367881301f7a4e74e3663294f5ca8b  ./mathematics/nodal/NODAL-MOD5-REGISTRATION-2026-12-14.md
 7e19fb8f009288ca2c15be048ed9059b830e6b6d409c1e2ed77cb27bee5ea429  ./mathematics/nodal/NODAL-SINGLE-EIGENFUNCTION-OBSTRUCTION-AND-HEAT-2026-12-19.md
 01559a8c480eb8edf3450cc6706f30b72d4467aa27b29c3040f69a9a7a4fc490  ./mathematics/parity/TRAILING-EVEN-THEOREM-2026-12-18.md
+32a7e5b26376ec6f0ee35ca40e9bf751a44aa1f7e2545e6caf0f96d5f4f3640b  ./mathematics/spectral/COLLATZ-2026-LITERATURE-BRIDGE-NOTE-2026-12-18.md
 5840fb1a465e156d459fc449f0e6ad8568890a4975f7d923885bd44c5bbb2811  ./mathematics/spectral/COLLATZ-CUBIC-CANCELLATION-THEOREM-AUDIT-2026-12-19.md
 0eecbf1c35534557a0aa378b932808201743244dca98fa2ea3e0c7922ec81629  ./mathematics/spectral/COLLATZ-JORDAN-OBSTRUCTION-AND-UNITS-CLASS-2026-12-19.md
 b6d17ca093be424b6cba93f57c2243b945c8717cc8c56df80628b3bf51cfdefd  ./mathematics/spectral/COLLATZ-PRIME-SPECTRAL-GEOMETRY-PHASES-I-IV-2026-12-19.md
@@ -186,7 +188,7 @@ e081df2c66343b025a409f39c8da1a152e8e515118e70b2f743c616d744bd1f4  ./mathematics/
 ed27fcb262c8b715c7c80a6421731bd42caf33950d221ebdd56a71ef72cbc3b0  ./phat/test_check_slu.py
 ca074860dcf7fc19b97fa1039436f044202d2ea8fa0bf775691c4fc7dbaad841  ./phat/tests/good-sample.jsonl
 de1d41c317203a3cccb32bf9e56d81cc1f09a56c05efdf968c9158a8c3913d8b  ./phat/tests/regression-rejected-computed.jsonl
-0a7793514c25b78b5d199193fc7872e7f6dbfc0a027a0356a7b4b826e2a70be8  ./references/BIBLIOGRAPHY.md
+6a446235afc986a4c918e765b7b789520af51686da5b8bef6940cda2bbf0fecb  ./references/BIBLIOGRAPHY.md
 b6217f57c80b2e5b21c33acaefcca37321e1470aef48f62636f2c2f583b97523  ./references/INVENTORY.md
 86283bcc223dca7f228a8b169e1a11c6a2dc6d393d736259581343bc2646cc49  ./slu/README.md
 73a1657beb268f797affc4232995c38e2cf721691901b24b6ee74d34920d5e15  ./slu/slu-dependency-resolution-2026-12-19.jsonl
@@ -194,6 +196,7 @@ b6217f57c80b2e5b21c33acaefcca37321e1470aef48f62636f2c2f583b97523  ./references/I
 170745c9eab9665466a41472be222aee08e60516b7bc96b232ebdc0f75e60a84  ./slu/slu-records-bracket16-2026-12-18.jsonl
 409e78387e6bea9b7d7f0352819b538806329e3295cdabd87fe7f500bddfd297  ./slu/slu-records-collatz-cubic-cancellation-2026-12-19.jsonl
 2fb5311adc7c5f8f020d95e759240d30a39574db52447e344bb7ddb446ee6738  ./slu/slu-records-collatz-jordan-units-2026-12-19.jsonl
+9d3fd356686e6c9e8304cead47ad92fb2886aea74f551a1a0ce4bf6d871ab546  ./slu/slu-records-collatz-literature-2026-12-18.jsonl
 1342228b3867d1cbe00aed5d5ce0f9f071eb67cf4c8d2a885c4ea1ecd157b01f  ./slu/slu-records-collatz-no-return-2026-12-18.jsonl
 51da62e4743591411203791729427552cf95be24a391b8469ab58de89a20ed51  ./slu/slu-records-collatz-phase-v-prime-resonance-2026-12-19.jsonl
 bf5ce9228a6e1f3df88c63e71827c9f3e9a850adceca28f010e1d99951e2d358  ./slu/slu-records-collatz-prime-spectral-2026-12-19.jsonl
@@ -217,6 +220,7 @@ b1244f4a45fcc14e11672f00218a03bcb37cdd6e1e12162a870f35f494763f8b  ./slu/slu-reco
 60622f0cabb5f07efcf8ee3c0e82bfc5ed22d05c548007e2bd07868d34ecdae5  ./slu/slu-records-lean-ci-run22-2026-12-18.jsonl
 30a986f7a37e7446735d0eb2f803beecdc9073af5a0f167f1b757bfa531d20b0  ./slu/slu-records-lean-ci-run23-2026-12-18.jsonl
 b5a9d6d25a23c673209c08e532742c10d08a57b3e8097c435483cf248fc74c76  ./slu/slu-records-lean-ci-run24-2026-12-18.jsonl
+16e9d13c68cd61e2e4c349f0b9d0e3f45238d94c13b091bf005e35a7cb0acfb9  ./slu/slu-records-lean-ci-run25-2026-12-18.jsonl
 573aec3c02389d2392981fed06b5b71d1e8e8654f6cb0e2d82ff092f222b19de  ./slu/slu-records-lean-ci-run8-ramanujan-drafts-2026-12-18.jsonl
 0df2d6985ccf5eef09aaec0e70551fe733488919a99f30cac1a84d1bf2c9a813  ./slu/slu-records-lean-kernel-receipt-5-collatz-modules-2026-12-18.jsonl
 9d5e5f029c035a47f76d54513534321b39f1c607b0b4f14dcaddf40c3339bb33  ./slu/slu-records-nodal-heat-corrections-2026-12-19.jsonl
@@ -239,6 +243,7 @@ ee335189d20111dc9aa8f81a63088f2d4afbaf4ecb7cb6eedce72ccb3e048f16  ./verification
 fc3e486927e4c80f015f241f781b9a74128fb44dbdddcce16b99df2e66fbe78c  ./verification/CI-RECEIPT-this-repository-run-22-50421876975-2026-12-18.md
 da9c5321d6a92ed1a5098dd554792b7d37a8a2c79a1d1570f011b3e0008e91b1  ./verification/CI-RECEIPT-this-repository-run-23-50422537763-2026-12-18.md
 d5aee4881eb00374af5a9aaca5b46635d8273ac23fc946107559101e0e32dc65  ./verification/CI-RECEIPT-this-repository-run-24-50423346187-2026-12-18.md
+3157d1ec3024a3b62f4d17de5f3b51ccd2da3ed1399f13f770c9b6505a2d7af8  ./verification/CI-RECEIPT-this-repository-run-25-50424660002-2026-12-18.md
 d437129ac73c7c51cf61ed9e12230c9dc13fae89593779d4df20fc17ea239266  ./verification/CI-RECEIPT-this-repository-run-5-50406321327-2026-12-18.md
 a205345909bc278eabfdc5d93b47cbf68481d8c52298ad798463c784bb89988f  ./verification/CI-RECEIPT-this-repository-run-6-50406949991-2026-12-18.md
 783cd195aefd0fd228e4a75c2b91a66581796b8ad966d91fd0d311bef582d3f8  ./verification/CI-RECEIPT-this-repository-run-8-50413895975-2026-12-18.md
