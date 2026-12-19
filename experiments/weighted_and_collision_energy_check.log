@@ -1,0 +1,48 @@
+q,r,ell,delta,A,B = 4 6 4 0.15 (1, 2, 5) (3, 4, 6)
+ sum_{all c} w = 0.7994664494925522 (<=1 by Parseval+CS)
+   L = 162
+   Q = 10
+   weighted = 0.1468169903660142
+   Bmax = 2
+   budget = 5.4674999999999985
+   EA = 172932672870
+   EB = 338119416018
+   EA_fft = 172932672869.99982
+   pass_collision = True
+   err_over_main = 0.008918508607795897
+q,r,ell,delta,A,B = 5 6 4 0.15 (1, 2, 5) (3, 4, 6)
+ sum_{all c} w = 0.7862655622726795 (<=1 by Parseval+CS)
+   L = 162
+   Q = 11
+   weighted = 0.4714719341110283
+   Bmax = 2
+   budget = 16.402499999999996
+   EA = 769007881584
+   EB = 1022593103496
+   EA_fft = 769007881583.9994
+   pass_collision = True
+   err_over_main = 0.032706605971823476
+q,r,ell,delta,A,B = 4 7 4 0.15 (1, 2, 5, 7) (3, 4, 6)
+ sum_{all c} w = 0.7862655622726795 (<=1 by Parseval+CS)
+   L = 162
+   Q = 11
+   weighted = 0.07040756062360161
+   Bmax = 2
+   budget = 2.460374999999999
+   EA = 96818045382900
+   EB = 832861580616
+   EA_fft = 96818045382899.88
+   pass_collision = True
+   err_over_main = 0.0020444109992383453
+q,r,ell,delta,A,B = 5 7 4 0.15 (1, 2, 5, 7) (3, 4, 6)
+ sum_{all c} w = 0.7812876725777427 (<=1 by Parseval+CS)
+   L = 162
+   Q = 12
+   weighted = 0.2265665274683699
+   Bmax = 3
+   budget = 49.207499999999996
+   EA = 360387639263484
+   EB = 2462204416752
+   EA_fft = 360387639263483.5
+   pass_collision = True
+   err_over_main = 0.006781888348421851
