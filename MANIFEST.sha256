@@ -172,7 +172,7 @@ c9e77d38c9be621891d7cdad86f1741ba278224ecbda8043369b654cb8530bd7  ./mathematics/
 929efbfaa728df0cbae578dd43636e8b79367881301f7a4e74e3663294f5ca8b  ./mathematics/nodal/NODAL-MOD5-REGISTRATION-2026-12-14.md
 7e19fb8f009288ca2c15be048ed9059b830e6b6d409c1e2ed77cb27bee5ea429  ./mathematics/nodal/NODAL-SINGLE-EIGENFUNCTION-OBSTRUCTION-AND-HEAT-2026-12-19.md
 01559a8c480eb8edf3450cc6706f30b72d4467aa27b29c3040f69a9a7a4fc490  ./mathematics/parity/TRAILING-EVEN-THEOREM-2026-12-18.md
-32a7e5b26376ec6f0ee35ca40e9bf751a44aa1f7e2545e6caf0f96d5f4f3640b  ./mathematics/spectral/COLLATZ-2026-LITERATURE-BRIDGE-NOTE-2026-12-18.md
+fcbb355e56d000f7ef7ff4d0f098d55095c07340631204f253b73d050c3506ea  ./mathematics/spectral/COLLATZ-2026-LITERATURE-BRIDGE-NOTE-2026-12-18.md
 5840fb1a465e156d459fc449f0e6ad8568890a4975f7d923885bd44c5bbb2811  ./mathematics/spectral/COLLATZ-CUBIC-CANCELLATION-THEOREM-AUDIT-2026-12-19.md
 0eecbf1c35534557a0aa378b932808201743244dca98fa2ea3e0c7922ec81629  ./mathematics/spectral/COLLATZ-JORDAN-OBSTRUCTION-AND-UNITS-CLASS-2026-12-19.md
 b6d17ca093be424b6cba93f57c2243b945c8717cc8c56df80628b3bf51cfdefd  ./mathematics/spectral/COLLATZ-PRIME-SPECTRAL-GEOMETRY-PHASES-I-IV-2026-12-19.md
@@ -196,7 +196,7 @@ b6217f57c80b2e5b21c33acaefcca37321e1470aef48f62636f2c2f583b97523  ./references/I
 170745c9eab9665466a41472be222aee08e60516b7bc96b232ebdc0f75e60a84  ./slu/slu-records-bracket16-2026-12-18.jsonl
 409e78387e6bea9b7d7f0352819b538806329e3295cdabd87fe7f500bddfd297  ./slu/slu-records-collatz-cubic-cancellation-2026-12-19.jsonl
 2fb5311adc7c5f8f020d95e759240d30a39574db52447e344bb7ddb446ee6738  ./slu/slu-records-collatz-jordan-units-2026-12-19.jsonl
-9d3fd356686e6c9e8304cead47ad92fb2886aea74f551a1a0ce4bf6d871ab546  ./slu/slu-records-collatz-literature-2026-12-18.jsonl
+26c62900df20be1ec69275d9469651eef8b2c555f4e789e588d725cabff8d239  ./slu/slu-records-collatz-literature-2026-12-18.jsonl
 1342228b3867d1cbe00aed5d5ce0f9f071eb67cf4c8d2a885c4ea1ecd157b01f  ./slu/slu-records-collatz-no-return-2026-12-18.jsonl
 51da62e4743591411203791729427552cf95be24a391b8469ab58de89a20ed51  ./slu/slu-records-collatz-phase-v-prime-resonance-2026-12-19.jsonl
 bf5ce9228a6e1f3df88c63e71827c9f3e9a850adceca28f010e1d99951e2d358  ./slu/slu-records-collatz-prime-spectral-2026-12-19.jsonl
