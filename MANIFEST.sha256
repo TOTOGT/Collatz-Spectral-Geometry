@@ -220,7 +220,7 @@ cb54afaf60d62c52f8b942be7be3ae4b816b403a4b88999360495303f5d3321b  ./lean/Ramanuj
 5bbfb24ab804ff2c9cb4c7f230ac0fd7fe7578abef5e2bd1e2211c41a628e877  ./lean/RamanujanJordan/HalvingTower.lean
 b84b1f789c4a766523f34e52507c3e3fa6bb16415d6e30759ac3c871c7ded9cd  ./lean/RamanujanJordan/HistogramBound.lean
 3f7183d38872f3ea4c175e698ba9ce74b8a3d678e98c543eb0e16684033c42da  ./lean/RamanujanJordan/MassRecursion.lean
-63708f3dbc867baf1e2a20fb224402fe4cd01113114f5a0517bf1d921c089fb7  ./lean/RamanujanJordan/MassStep.lean
+78f6741aa090759513e7a44f3890f39360889b0783529b9e060eb267c8863a3b  ./lean/RamanujanJordan/MassStep.lean
 ca0435686ad880300d9779cc4fa19d25412cadda33278932f914d5e7e54e8555  ./lean/RamanujanJordan/NoReturn.lean
 1c4211b402baa4b5cb605517cee8552564f0a89db164e2192259022df5be84a4  ./lean/RamanujanJordan/PrimePowerFibres.lean
 76f6e1c24989900e001e0b3b50692315f6536cc126c4f7efa5f462f96d0a4b05  ./lean/RamanujanJordan/PrimitiveGaussSum.lean
@@ -279,7 +279,7 @@ b6217f57c80b2e5b21c33acaefcca37321e1470aef48f62636f2c2f583b97523  ./references/I
 409e78387e6bea9b7d7f0352819b538806329e3295cdabd87fe7f500bddfd297  ./slu/slu-records-collatz-cubic-cancellation-2026-12-19.jsonl
 2fb5311adc7c5f8f020d95e759240d30a39574db52447e344bb7ddb446ee6738  ./slu/slu-records-collatz-jordan-units-2026-12-19.jsonl
 26c62900df20be1ec69275d9469651eef8b2c555f4e789e588d725cabff8d239  ./slu/slu-records-collatz-literature-2026-12-18.jsonl
-3a386c5d21f9be2f5e6a86a61a22e554614d3e7ebdfda1a46dae3823aee8bd24  ./slu/slu-records-collatz-mass-step-2026-12-19.jsonl
+b9f1731c89c8dc2d3f13bc85e04b0cb141ab8c17b55cb7e55a3d1b68bc6ea24c  ./slu/slu-records-collatz-mass-step-2026-12-19.jsonl
 1342228b3867d1cbe00aed5d5ce0f9f071eb67cf4c8d2a885c4ea1ecd157b01f  ./slu/slu-records-collatz-no-return-2026-12-18.jsonl
 51da62e4743591411203791729427552cf95be24a391b8469ab58de89a20ed51  ./slu/slu-records-collatz-phase-v-prime-resonance-2026-12-19.jsonl
 3817a07a510ff129b97af89ef1194d1582171696cf92e96669af4ebdbd10efe2  ./slu/slu-records-collatz-phase-viii-2026-12-19.jsonl

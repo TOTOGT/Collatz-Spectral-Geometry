@@ -22,23 +22,26 @@ namespace RamanujanJordan.MassStep
 
 def δm (m c : ℕ) : ℕ := (2 * c) % m
 
-theorem δm_iter (m k c : ℕ) : (δm m)^[k] c = (2 ^ k * c) % m := by
+theorem δm_iter (m k c : ℕ) (hc : c < m) : (δm m)^[k] c = (2 ^ k * c) % m := by
   induction k generalizing c with
-  | zero => simp
+  | zero => simp [Nat.mod_eq_of_lt hc]
   | succ k ih =>
-    rw [Function.iterate_succ_apply, ih]
+    have hm : 0 < m := lt_of_le_of_lt (Nat.zero_le _) hc
+    have hlt : δm m c < m := by
+      unfold δm
+      exact Nat.mod_lt _ hm
+    rw [Function.iterate_succ_apply, ih (δm m c) hlt]
     unfold δm
-    rw [Nat.mul_mod, Nat.mod_mod, ← Nat.mul_mod]
-    rw [pow_succ]
-    congr 1
-    ring
+    first
+      | (rw [pow_succ, Nat.mul_mod_mod, mul_assoc])
+      | (rw [pow_succ]; simp [Nat.mul_mod, mul_assoc])
 
 theorem δ9_six (c : ℕ) : (δm 9)^[6] (c % 9) = c % 9 := by
-  rw [δm_iter]
+  rw [δm_iter 9 6 (c % 9) (Nat.mod_lt _ (by norm_num))]
   omega
 
 theorem δ3_six (c : ℕ) : (δm 3)^[6] (c % 3) = c % 3 := by
-  rw [δm_iter]
+  rw [δm_iter 3 6 (c % 3) (Nat.mod_lt _ (by norm_num))]
   omega
 
 def w9 : ℕ → ℝ
@@ -73,22 +76,19 @@ theorem cert_mod3 (c : ℕ) (hc : c < 3) :
     (∑ k ∈ Finset.range 6, (1 / 2 : ℝ) ^ (k + 1) * R0 ((δm 3)^[k] c)) / (1 - (1 / 2 : ℝ) ^ 6)
       ≤ u1 c := by
   interval_cases c <;>
-    simp only [Finset.sum_range_succ, Finset.sum_range_zero, δm_iter] <;>
-    norm_num [R0, u1]
+    norm_num [Finset.sum_range_succ, Function.iterate_succ, δm, R0, u1]
 
 theorem cert_mod9_base (c : ℕ) (hc : c < 9) :
     (∑ k ∈ Finset.range 6, (1 / 2 : ℝ) ^ (k + 1) * R1 ((δm 9)^[k] c)) / (1 - (1 / 2 : ℝ) ^ 6)
       ≤ w9 c / 63 := by
   interval_cases c <;>
-    simp only [Finset.sum_range_succ, Finset.sum_range_zero, δm_iter] <;>
-    norm_num [R1, w9]
+    norm_num [Finset.sum_range_succ, Function.iterate_succ, δm, R1, w9]
 
 theorem cert_mod9_step (c : ℕ) (hc : c < 9) :
     (∑ k ∈ Finset.range 6, (1 / 2 : ℝ) ^ (k + 1) * H9 ((δm 9)^[k] c)) / (1 - (1 / 2 : ℝ) ^ 6)
       ≤ (11 / 21) * w9 c := by
   interval_cases c <;>
-    simp only [Finset.sum_range_succ, Finset.sum_range_zero, δm_iter] <;>
-    norm_num [H9, w9]
+    norm_num [Finset.sum_range_succ, Function.iterate_succ, δm, H9, w9]
 
 /-- Which class of the predecessor `z` (mod 3) a class `c` (mod 9) of `x` can come from: `3 z + 1 ≡ 2 x (mod 9)`. -/
 theorem pred_class (c v : ℕ) (h : (2 * c) % 9 = (3 * v + 1) % 9) :
