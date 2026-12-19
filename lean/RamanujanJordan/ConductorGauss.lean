@@ -35,14 +35,13 @@ theorem Ssum_conductor_eq_gauss (c f : ℕ) [NeZero c] (hf : 1 ≤ f) (hc : c = 
   subst hc
   exact Ssum_eq_gauss f hf χ n
 theorem gaussTwisted_reduce_gauss (j f : ℕ) (hf : 1 ≤ f) (hfj : f ≤ j)
-    (θ : DirichletCharacter ℂ (3 ^ j)) (hc : θ.conductor = 3 ^ f) (n : ℤ) :
+    (θ : DirichletCharacter ℂ (3 ^ j)) [NeZero θ.conductor] (hc : θ.conductor = 3 ^ f) (n : ℤ) :
     gaussTwisted j θ n
       = if (3 : ℤ) ^ (j - f) ∣ n then
           (3 : ℂ) ^ (j - f) *
             (θ.primitiveCharacter⁻¹ ((n / 3 ^ (j - f) : ℤ) : ZMod θ.conductor)
               * gaussSum θ.primitiveCharacter (ZMod.stdAddChar (N := θ.conductor)))
         else 0 := by
-  haveI : NeZero θ.conductor := ⟨DirichletCharacter.conductor_ne_zero θ⟩
   rw [gaussTwisted_reduce j f hf hfj θ hc n]
   split_ifs with h
   · rw [Ssum_conductor_eq_gauss θ.conductor f hf hc θ.primitiveCharacter (n / 3 ^ (j - f)),
