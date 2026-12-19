@@ -1,0 +1,6 @@
+r=4 blocks; histogram over (X2,X3,X4); columns: window length L, exhaustive assignments, admissible runs (u,v,parity), histogram mismatches over all 486 unit residues, sum of unit-class counts
+6 216 20 0 24
+12 1728 85 0 192
+18 5832 200 0 648
+24 13824 364 0 1536
+30 27000 573 0 3000
