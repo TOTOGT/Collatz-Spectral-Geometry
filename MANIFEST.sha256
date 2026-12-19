@@ -24,6 +24,8 @@ c3f25e6081d319106b4a84c321b2d67f4ed8eafbf1fcb103ecf5497044ea4ed4  ./experiments/
 d4fd2dddbf50376c396115ae81de5b7acd191ed58b60825c55acbe98e010b406  ./experiments/audit_positive_bridge.py
 ed43607bd27ea4856d42431b0a21822dc4d6515fd6c140d5c38f18bd87c95ab8  ./experiments/autocorrelation_and_window_moment_check.log
 1c805208e192cbde76ef08bfcadd6621fc044cc3204f136aa36124d6b2d46007  ./experiments/autocorrelation_and_window_moment_check.py
+a42f709ef044134ef5cda627a7f51c2f538231aeb3295c4188196c6519ba0dc0  ./experiments/banthia_toy_window_budget_check.log
+415b06e5e92369d983f9b37dc0caa739de3f2ac67ae036067f76be6ba0b5ea1e  ./experiments/banthia_toy_window_budget_check.py
 190f270cff873a7f57b285b39d3cb1a52f2b7694e3522b717bfe69a328146ff8  ./experiments/bias_classes.log
 50b5810eb980d3b35ace5e046e858184e3d100416170ee421576b61cc8db836c  ./experiments/bias_classes.py
 e53f7277ed8f25ac9c0b1bff85c25edea405dcf266656d170464025125e0497c  ./experiments/bias_exact_tables.py
@@ -128,6 +130,8 @@ c6f88d00da3501a0b8f724741056b82bc114bf5120b59fe14dc6919ecf4492c0  ./experiments/
 948077cfaad83f55e2ab18f4055acd664cf993530827600bb9394482b664315a  ./experiments/tree_transfer_smallu.log
 26a3425886d1b42ff7036d9e0fc36399a2d80de662e40d7812f8a61c37aa4101  ./experiments/tree_transfer_smallu.py
 378d321770ed3cdad72c72a51ce5faec26196ebb29354f0ed2c5a2de843d51ef  ./experiments/tree_transfer_validation.log
+df5662cb0b71a530c4e1f25dfee916733c6bbefd48678704f6590d13d26c9097  ./experiments/window_moment_all_H_check.log
+111b0eb52f7787f1c15c485353544b458ed7cc65ddc27ba5d92b56cf2aa01e0f  ./experiments/window_moment_all_H_check.py
 bf8175ed29b04623c4e07326601c297da183a8d6f6708a1929691889df27b4c7  ./lean/BiasTheorem.lean
 fa1c1006f7c8350ed0d5b610e996bafeda451bf4a8412500c05bb8013a8eb079  ./lean/BiasTheorem16.lean
 566cc91945e9e70efdb5aa6b6326aaa00e3ccadef676758bedfed29537bfc913  ./lean/Collatz/CollatzMap.lean
@@ -176,7 +180,7 @@ c9e77d38c9be621891d7cdad86f1741ba278224ecbda8043369b654cb8530bd7  ./mathematics/
 929efbfaa728df0cbae578dd43636e8b79367881301f7a4e74e3663294f5ca8b  ./mathematics/nodal/NODAL-MOD5-REGISTRATION-2026-12-14.md
 7e19fb8f009288ca2c15be048ed9059b830e6b6d409c1e2ed77cb27bee5ea429  ./mathematics/nodal/NODAL-SINGLE-EIGENFUNCTION-OBSTRUCTION-AND-HEAT-2026-12-19.md
 01559a8c480eb8edf3450cc6706f30b72d4467aa27b29c3040f69a9a7a4fc490  ./mathematics/parity/TRAILING-EVEN-THEOREM-2026-12-18.md
-514b5bfd821aec12efd82ea143da848cfa0b42a2f89796afe75c6706df0260a3  ./mathematics/spectral/COLLATZ-2026-LITERATURE-BRIDGE-NOTE-2026-12-18.md
+8218c63800ac47066975c114738505c188f48542ef9770acb72de2e1e3b4c9e4  ./mathematics/spectral/COLLATZ-2026-LITERATURE-BRIDGE-NOTE-2026-12-18.md
 5840fb1a465e156d459fc449f0e6ad8568890a4975f7d923885bd44c5bbb2811  ./mathematics/spectral/COLLATZ-CUBIC-CANCELLATION-THEOREM-AUDIT-2026-12-19.md
 0eecbf1c35534557a0aa378b932808201743244dca98fa2ea3e0c7922ec81629  ./mathematics/spectral/COLLATZ-JORDAN-OBSTRUCTION-AND-UNITS-CLASS-2026-12-19.md
 b6d17ca093be424b6cba93f57c2243b945c8717cc8c56df80628b3bf51cfdefd  ./mathematics/spectral/COLLATZ-PRIME-SPECTRAL-GEOMETRY-PHASES-I-IV-2026-12-19.md
@@ -204,6 +208,7 @@ b6217f57c80b2e5b21c33acaefcca37321e1470aef48f62636f2c2f583b97523  ./references/I
 1342228b3867d1cbe00aed5d5ce0f9f071eb67cf4c8d2a885c4ea1ecd157b01f  ./slu/slu-records-collatz-no-return-2026-12-18.jsonl
 51da62e4743591411203791729427552cf95be24a391b8469ab58de89a20ed51  ./slu/slu-records-collatz-phase-v-prime-resonance-2026-12-19.jsonl
 c19bf55063c56bb4485f842ce910f777994bbc7a30e7ca819e40c610c629f463  ./slu/slu-records-collatz-phase7a-2026-12-18.jsonl
+ae5387681b0f2045ff64da44885f04615834574538406358c330448880610a40  ./slu/slu-records-collatz-phase7b-2026-12-18.jsonl
 bf5ce9228a6e1f3df88c63e71827c9f3e9a850adceca28f010e1d99951e2d358  ./slu/slu-records-collatz-prime-spectral-2026-12-19.jsonl
 ecde08e67412ead3d8379096269d3a9b865928920f6afc51a76d357d3186a996  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-18.jsonl
 63bd2f5aba8fdf31ca10e3160cbe64e2891b928f61421968724b92237fc04ba2  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-18d.jsonl

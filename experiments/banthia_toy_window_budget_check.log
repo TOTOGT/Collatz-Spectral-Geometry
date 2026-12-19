@@ -1,0 +1,33 @@
+q,r,ell,L,Q,delta: 3 6 4 162 9 0.3 num c: 18954
+distribution of #bad windows per c: {0: 18954, 1: 0, 2: 0, 3: 0, 4: 0}
+max over c of #bad windows: 0 ; max |Sigma|/L: 0.178136992396031
+B=0 product 0.6561 < rhs 1
+B=1 product 2.187 >= rhs 1
+B=2 product 7.29 >= rhs 1
+B=3 product 24.3 >= rhs 1
+B=4 product 81 >= rhs 1
+q,r,ell,L,Q,delta: 3 6 4 162 9 0.15 num c: 18954
+distribution of #bad windows per c: {0: 18852, 1: 102, 2: 0, 3: 0, 4: 0}
+max over c of #bad windows: 1 ; max |Sigma|/L: 0.178136992396031
+B=0 product 0.04101 < rhs 1
+B=1 product 0.2734 < rhs 1
+B=2 product 1.822 >= rhs 1
+B=3 product 12.15 >= rhs 1
+B=4 product 81 >= rhs 1
+q,r,ell,L,Q,delta: 4 6 5 486 10 0.12 num c: 58320
+distribution of #bad windows per c: {0: 58320, 1: 0, 2: 0, 3: 0, 4: 0}
+max over c of #bad windows: 0 ; max |Sigma|/L: 0.10621337531744253
+B=0 product 0.0168 < rhs 1
+B=1 product 0.14 < rhs 1
+B=2 product 1.166 >= rhs 1
+B=3 product 9.72 >= rhs 1
+B=4 product 81 >= rhs 1
+q,r,ell,L,Q,delta: 3 7 4 162 10 0.15 num c: 56862
+distribution of #bad windows per c: {0: 54690, 1: 2004, 2: 168, 3: 0, 4: 0, 5: 0}
+max over c of #bad windows: 2 ; max |Sigma|/L: 0.21935754607301328
+B=0 product 0.01845 < rhs 1
+B=1 product 0.123 < rhs 1
+B=2 product 0.8201 < rhs 1
+B=3 product 5.467 >= rhs 1
+B=4 product 36.45 >= rhs 1
+B=5 product 243 >= rhs 1
