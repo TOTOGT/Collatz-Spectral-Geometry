@@ -139,7 +139,7 @@ b2bd827b50c8f43728c8c417f44c59a063a4a6e5f223ed042efcbf2c3fed4af6  ./lean/README.
 488667117df31a18da9d7f4cfd550e2ff2a93865e23b2bee6ed652de3f1473f9  ./lean/RamanujanJordan/ConductorSelection.lean
 1d90e6c85b65882ccb8eaf48a50f2d4b69a059ea3f80b04139670707e24ed99a  ./lean/RamanujanJordan/FullSum.lean
 cb54afaf60d62c52f8b942be7be3ae4b816b403a4b88999360495303f5d3321b  ./lean/RamanujanJordan/GaussInversion.lean
-c60d62b2cb86e41b33a849615f02cea96be56b25e297869b9ea4f6e877aa1df6  ./lean/RamanujanJordan/GaussNorm.lean
+b694b5e00466c2da8ada4959347ada27d4014afeb41baf97dc8f771a29cede33  ./lean/RamanujanJordan/GaussNorm.lean
 1c4211b402baa4b5cb605517cee8552564f0a89db164e2192259022df5be84a4  ./lean/RamanujanJordan/PrimePowerFibres.lean
 76f6e1c24989900e001e0b3b50692315f6536cc126c4f7efa5f462f96d0a4b05  ./lean/RamanujanJordan/PrimitiveGaussSum.lean
 5e9101cacc5553fba10bff30f54f4cc1a2ba6706aa6e7718dd294a39293db00d  ./lean/RamanujanJordan/RamanujanSum.lean
@@ -196,7 +196,7 @@ b86750e646a8173bd3ee31e96274c3e3c17551f5784b283c87fe1407d9aba229  ./slu/slu-reco
 747ed9c71fa3e8ee054dba28ed195021e9421ceda8552530fb6e4a224b8bab1d  ./slu/slu-records-landing-deep-2026-12-18.jsonl
 89ce616e34a2e26b2a19e7c8b4aebf8f51fca47e25dac178df0644439e347eac  ./slu/slu-records-lean-ci-receipts-this-repository-run1-2026-12-18.jsonl
 f67c70928415f23a70007fd7603684cac9270eb44ed7c8d89abafaa9ce1b68fa  ./slu/slu-records-lean-ci-receipts-this-repository-run2-2026-12-18.jsonl
-ca2fd78727d6801b658b96c1348591593553b3d98a090ca6fad8b0c60623ee85  ./slu/slu-records-lean-ci-run8-ramanujan-drafts-2026-12-18.jsonl
+180dcf862873a18b50f3d352b3b3b7f1e8e1d846f24d91df3df928d44aee23fd  ./slu/slu-records-lean-ci-run8-ramanujan-drafts-2026-12-18.jsonl
 0df2d6985ccf5eef09aaec0e70551fe733488919a99f30cac1a84d1bf2c9a813  ./slu/slu-records-lean-kernel-receipt-5-collatz-modules-2026-12-18.jsonl
 9d5e5f029c035a47f76d54513534321b39f1c607b0b4f14dcaddf40c3339bb33  ./slu/slu-records-nodal-heat-corrections-2026-12-19.jsonl
 369649416892b63a599f2fa73606e00894bd24bbc8a8a323e615a4d3a5b24ec4  ./slu/slu-records-nodal-obstruction-2026-12-19.jsonl
@@ -207,6 +207,7 @@ ca2fd78727d6801b658b96c1348591593553b3d98a090ca6fad8b0c60623ee85  ./slu/slu-reco
 51195b20d5197a4197cd15d8bce978e37862f1e4424069b5ade34fe3ae8dfab1  ./verification/CI-RECEIPT-lean-verify-5-2026-12-18.md
 425bd6484116517d3fb7be472786eace0b444eb6b8703e4b50e8cbffc113d23b  ./verification/CI-RECEIPT-lean-verify-5-ADDENDUM-artifact-pointer-2026-12-18.md
 131a2c4ad59c2d25629b4172ce59ee117fa5bd9860da3e564c271e1c2c7b2218  ./verification/CI-RECEIPT-this-repository-run-1-50383519557-2026-12-18.md
+c813b536f92e8499022bdd6036f652795c492bc9d1955cd0af09c0cb03cc0e5d  ./verification/CI-RECEIPT-this-repository-run-11-50415285324-2026-12-18.md
 054ebbcc8dbbbe7b69dcf4c04714554e7c38fd91781306f823d0b4df5c320ca4  ./verification/CI-RECEIPT-this-repository-run-2-50384804711-2026-12-18.md
 d437129ac73c7c51cf61ed9e12230c9dc13fae89593779d4df20fc17ea239266  ./verification/CI-RECEIPT-this-repository-run-5-50406321327-2026-12-18.md
 a205345909bc278eabfdc5d93b47cbf68481d8c52298ad798463c784bb89988f  ./verification/CI-RECEIPT-this-repository-run-6-50406949991-2026-12-18.md
