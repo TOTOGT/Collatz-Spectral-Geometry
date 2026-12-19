@@ -156,6 +156,7 @@ c6f88d00da3501a0b8f724741056b82bc114bf5120b59fe14dc6919ecf4492c0  ./experiments/
 9ff889bf5197b0ff434b14e684b9b8263c4473bb93c147b2a0731c9b64facf47  ./experiments/weighted_and_collision_energy_check.py
 df5662cb0b71a530c4e1f25dfee916733c6bbefd48678704f6590d13d26c9097  ./experiments/window_moment_all_H_check.log
 111b0eb52f7787f1c15c485353544b458ed7cc65ddc27ba5d92b56cf2aa01e0f  ./experiments/window_moment_all_H_check.py
+20e35aedebc3486e3cde7387b172caa9a59a5cf1ab1fd9174028b2281f38342f  ./external-replay/abc-lean/replay.yml.draft
 bf8175ed29b04623c4e07326601c297da183a8d6f6708a1929691889df27b4c7  ./lean/BiasTheorem.lean
 fa1c1006f7c8350ed0d5b610e996bafeda451bf4a8412500c05bb8013a8eb079  ./lean/BiasTheorem16.lean
 566cc91945e9e70efdb5aa6b6326aaa00e3ccadef676758bedfed29537bfc913  ./lean/Collatz/CollatzMap.lean
@@ -223,6 +224,7 @@ ed27fcb262c8b715c7c80a6421731bd42caf33950d221ebdd56a71ef72cbc3b0  ./phat/test_ch
 ca074860dcf7fc19b97fa1039436f044202d2ea8fa0bf775691c4fc7dbaad841  ./phat/tests/good-sample.jsonl
 de1d41c317203a3cccb32bf9e56d81cc1f09a56c05efdf968c9158a8c3913d8b  ./phat/tests/regression-rejected-computed.jsonl
 6a446235afc986a4c918e765b7b789520af51686da5b8bef6940cda2bbf0fecb  ./references/BIBLIOGRAPHY.md
+226d1b631e2210e2c9becec2397d63fd1119d465dda74f2faa14e15fcbe74bd5  ./references/EXTERNAL-CLAIM-REGISTER-abc-lean-riemann-2026-12-19.md
 b6217f57c80b2e5b21c33acaefcca37321e1470aef48f62636f2c2f583b97523  ./references/INVENTORY.md
 86283bcc223dca7f228a8b169e1a11c6a2dc6d393d736259581343bc2646cc49  ./slu/README.md
 73a1657beb268f797affc4232995c38e2cf721691901b24b6ee74d34920d5e15  ./slu/slu-dependency-resolution-2026-12-19.jsonl
@@ -250,6 +252,7 @@ ecde08e67412ead3d8379096269d3a9b865928920f6afc51a76d357d3186a996  ./slu/slu-reco
 63bd2f5aba8fdf31ca10e3160cbe64e2891b928f61421968724b92237fc04ba2  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-18d.jsonl
 9936546a7416700a91f0debe0e09f3a7b613599fbfcaa2b83f8988941943b00f  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-19b.jsonl
 d2fcc9f193d2bbc642be98306a61408778228f0acf413262ca522d90afbf3775  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-19c.jsonl
+3184adfe913c39ef6873098cb83955c1951a705557fbf3d8f08ff7ec5107d71d  ./slu/slu-records-external-abc-lean-2026-12-19.jsonl
 5339c931f11483f954890dbbd763d480faa468e4e82d5bca6b839f9110b98c98  ./slu/slu-records-harmonic-2026-12-18.jsonl
 b86750e646a8173bd3ee31e96274c3e3c17551f5784b283c87fe1407d9aba229  ./slu/slu-records-harmonic-prob-2026-12-18.jsonl
 5921d8245a6117a239ef16465b15dd600ff6c12b4dcd2d481002c9e75e014c1b  ./slu/slu-records-joint-gap-2026-12-18.jsonl
