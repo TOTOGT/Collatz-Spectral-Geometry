@@ -170,3 +170,11 @@ Records: `slu/slu-records-collatz-phase-viii-d-2026-12-19.jsonl`.
 - With Fekete's lemma, lambda = lim M_a^(1/a) exists and equals inf M_a^(1/a). With M_a >= (4/3)2^-a and the j=11 integer certificate, 1/2 <= lambda <= 0.5002108. lambda = 1/2 is open. 1 - sigma_a^2 <= (3969/1888) M_a gives limsup (1-sigma_a^2)^(1/a) <= lambda.
 - Not established: rho_j monotone in j or convergent to lambda; any role of recurrent branches or exceptional cycles in the excess over 1/2.
 - Lean: `FeketeRate.lean` (abstract Fekete step), blind draft. The j=2 certificate checker in Lean is still to do.
+
+## 2026-12-19 (Phase VIII-E): CI #32, FeketeRate repair, class rates converge to lambda
+
+Records: `slu/slu-records-collatz-phase-viii-e-2026-12-19.jsonl`.
+
+- CI run #32 (e8d6577): FeketeRate failed to compile (signature mismatch for `lim_le_div`) and its conclusion was false at n=0 (counterexample M_n = 2^n); both recorded, statement repaired to n >= 1. Untested.
+- Relayed sandwich lambda <= rho_j <= M_j^(1/j): steps re-derived (F_j^k 1 <= pi_k, then w = sum r^-k F_j^k 1 with F_j subadditive and positively homogeneous) and checked numerically for j=2..7. So rho_j -> lambda. Monotonicity of rho_j in j is open. lambda = 1/2 is still open. Hand derivation pending independent audit.
+- j=2: exact eigenvector (8,16,11,4,2,22), F_2 w = (11/21) w. Lean drafts Certificate2 and CertificateWeights added, never compiled.

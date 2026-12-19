@@ -1,0 +1,6 @@
+j=2  F^k 1 <= pi_k(.mod 3^k) for k=1..j: True (max |diff| 5.08e-01)  |  rho_j~0.523810 <= M_j^(1/j)=0.590937 : True  lambda<=rho_j: M_10^(1/10)=0.5193
+j=3  F^k 1 <= pi_k(.mod 3^k) for k=1..j: True (max |diff| 5.08e-01)  |  rho_j~0.508896 <= M_j^(1/j)=0.562155 : True  lambda<=rho_j: M_10^(1/10)=0.5193
+j=4  F^k 1 <= pi_k(.mod 3^k) for k=1..j: True (max |diff| 5.08e-01)  |  rho_j~0.504655 <= M_j^(1/j)=0.547319 : True  lambda<=rho_j: M_10^(1/10)=0.5193
+j=5  F^k 1 <= pi_k(.mod 3^k) for k=1..j: True (max |diff| 5.08e-01)  |  rho_j~0.503292 <= M_j^(1/j)=0.538247 : True  lambda<=rho_j: M_10^(1/10)=0.5193
+j=6  F^k 1 <= pi_k(.mod 3^k) for k=1..j: True (max |diff| 5.08e-01)  |  rho_j~0.501411 <= M_j^(1/j)=0.531999 : True  lambda<=rho_j: M_10^(1/10)=0.5193
+j=7  F^k 1 <= pi_k(.mod 3^k) for k=1..j: True (max |diff| 5.08e-01)  |  rho_j~0.500724 <= M_j^(1/j)=0.527482 : True  lambda<=rho_j: M_10^(1/10)=0.5193

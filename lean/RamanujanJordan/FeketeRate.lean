@@ -4,7 +4,7 @@ import Mathlib
 # Fekete step for the stationary-mass rate (blind draft, never compiled)
 
 Abstract only. `fekete_rate`: a positive submultiplicative sequence `M` with `M n >= (1/2)^n` has a limit
-`l = lim log (M n) / n`, with `-log 2 <= l <= log (M n) / n` for every `n`.
+`l = lim log (M n) / n`, with `-log 2 <= l <= log (M n) / n` for every `n >= 1` (false at `n = 0`: the quotient is `0` there, while e.g. `M n = 2^n` has `l = log 2 > 0`).
 `weighted_sum_le`: a nonnegative-weight sum of values bounded by `m` is at most `m` times the total weight
 (the shape of the step `pi_{a+b}(x) = sum_y K_b(x,y) pi_a(y) <= M_a * sum_y K_b(x,y)`).
 
@@ -25,7 +25,7 @@ theorem fekete_rate (M : ℕ → ℝ) (hpos : ∀ n, 0 < M n)
     (hsub : ∀ m n, M (m + n) ≤ M m * M n)
     (hlow : ∀ n, 1 ≤ n → (1 / 2 : ℝ) ^ n ≤ M n) :
     ∃ l : ℝ, Filter.Tendsto (fun n : ℕ => Real.log (M n) / n) Filter.atTop (nhds l) ∧
-      -Real.log 2 ≤ l ∧ ∀ n : ℕ, l ≤ Real.log (M n) / n := by
+      -Real.log 2 ≤ l ∧ ∀ n : ℕ, 1 ≤ n → l ≤ Real.log (M n) / n := by
   have hu : Subadditive (fun n => Real.log (M n)) := by
     intro m n
     calc Real.log (M (m + n)) ≤ Real.log (M m * M n) :=
@@ -48,6 +48,6 @@ theorem fekete_rate (M : ℕ → ℝ) (hpos : ∀ n, 0 < M n)
   have hbdd : BddBelow (Set.range fun n : ℕ => Real.log (M n) / n) :=
     ⟨-Real.log 2, by rintro _ ⟨n, rfl⟩; exact hlb n⟩
   have ht := hu.tendsto_lim hbdd
-  exact ⟨hu.lim, ht, ge_of_tendsto' ht hlb, fun n => hu.lim_le_div hbdd n⟩
+  exact ⟨hu.lim, ht, ge_of_tendsto' ht hlb, fun n hn => hu.lim_le_div hbdd (by omega)⟩
 
 end RamanujanJordan.FeketeRate
