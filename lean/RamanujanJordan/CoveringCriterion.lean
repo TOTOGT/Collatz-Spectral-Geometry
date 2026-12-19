@@ -3,6 +3,7 @@ import Mathlib
 The abstract Cauchy-Schwarz step behind the Phase VII-C collision-energy covering test.
 `norm_sum_mul_le`: ||sum a_c b_c||^2 <= (sum ||a_c||^2)(sum ||b_c||^2).
 `covering_of_collision`: if 4 E_A E_B < 9 P^2 (P = L^r in the application) then ||sum a_c b_c|| < (3/2) P.
+Also: `norm_sum_le_levels` (conductor-resolved bound) and `sum_sqrt_mul_sqrt_le'` (it is never worse than the aggregate bound). All of this is blind and uncompiled.
 What this does NOT do: it does not define the exponential sums Sigma_m(c), does not prove the collision-count identity
 E_A = 3^Q C_A(3^Q) - 3^r C_A(3^r) (character orthogonality over Z/3^Q, minus the frequencies divisible by 3^q), and does not
 connect to Banthia's Theorem 6.3 main term (3/2) L^r. Those are the next obligations. -/
@@ -29,4 +30,34 @@ theorem covering_of_collision {ι : Type*} (S : Finset ι) (a b : ι → ℂ) (P
   have h3 : (3 / 2 * P) ^ 2 ≤ ‖∑ c ∈ S, a c * b c‖ ^ 2 :=
     pow_le_pow_left₀ (by positivity) hne 2
   nlinarith
+
+/-- Per-level Cauchy-Schwarz in square-root form. -/
+theorem norm_sum_mul_le_sqrt {ι : Type*} (S : Finset ι) (a b : ι → ℂ) :
+    ‖∑ c ∈ S, a c * b c‖ ≤ Real.sqrt (∑ c ∈ S, ‖a c‖ ^ 2) * Real.sqrt (∑ c ∈ S, ‖b c‖ ^ 2) := by
+  rw [← Real.sqrt_mul (Finset.sum_nonneg (fun _ _ => sq_nonneg _))]
+  exact le_trans (le_abs_self _) (Real.abs_le_sqrt (norm_sum_mul_le S a b))
+
+/-- Comparison inequality: sum_t sqrt(x_t) sqrt(y_t) <= sqrt(sum x) sqrt(sum y), for nonnegative x, y. -/
+theorem sum_sqrt_mul_sqrt_le' {κ : Type*} (T : Finset κ) (x y : κ → ℝ)
+    (hx : ∀ t, 0 ≤ x t) (hy : ∀ t, 0 ≤ y t) :
+    ∑ t ∈ T, Real.sqrt (x t) * Real.sqrt (y t) ≤ Real.sqrt (∑ t ∈ T, x t) * Real.sqrt (∑ t ∈ T, y t) := by
+  have h := Finset.sum_mul_sq_le_sq_mul_sq T (fun t => Real.sqrt (x t)) (fun t => Real.sqrt (y t))
+  have e1 : ∑ t ∈ T, Real.sqrt (x t) ^ 2 = ∑ t ∈ T, x t :=
+    Finset.sum_congr rfl (fun t _ => Real.sq_sqrt (hx t))
+  have e2 : ∑ t ∈ T, Real.sqrt (y t) ^ 2 = ∑ t ∈ T, y t :=
+    Finset.sum_congr rfl (fun t _ => Real.sq_sqrt (hy t))
+  rw [e1, e2] at h
+  rw [← Real.sqrt_mul (Finset.sum_nonneg (fun t _ => hx t))]
+  exact le_trans (le_abs_self _) (Real.abs_le_sqrt h)
+
+/-- Conductor-resolved bound: group the frequencies by a level function `lvl` with values in `T`. -/
+theorem norm_sum_le_levels {ι : Type*} (S : Finset ι) (lvl : ι → ℕ) (T : Finset ℕ)
+    (hT : ∀ c ∈ S, lvl c ∈ T) (a b : ι → ℂ) :
+    ‖∑ c ∈ S, a c * b c‖ ≤
+      ∑ t ∈ T, Real.sqrt (∑ c ∈ S.filter (fun c => lvl c = t), ‖a c‖ ^ 2) *
+               Real.sqrt (∑ c ∈ S.filter (fun c => lvl c = t), ‖b c‖ ^ 2) := by
+  classical
+  rw [← Finset.sum_fiberwise_of_maps_to hT (fun c => a c * b c)]
+  refine le_trans (norm_sum_le _ _) (Finset.sum_le_sum (fun t _ => ?_))
+  exact norm_sum_mul_le_sqrt _ a b
 end RamanujanJordan

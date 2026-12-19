@@ -1,0 +1,31 @@
+q,r,ell,L,Q = 4 6 4 162 10  (3/2)L^r = 2.71132e+13
+ best 3 splits by conductor-resolved bound/main (cond, agg, true, H=cond/agg):
+  cond 0.00686 agg 0.00803 true 0.00439 H 0.8544 A=(1, 4, 6) B=(2, 3, 5)
+  cond 0.00691 agg 0.00831 true 0.00439 H 0.8318 A=(1, 3, 4) B=(2, 5, 6)
+  cond 0.00697 agg 0.00822 true 0.00439 H 0.8483 A=(1, 4, 5) B=(2, 3, 6)
+ worst split: cond 0.01045 agg 0.01213 true 0.00439 H 0.8616 A=(1,) B=(2, 3, 4, 5, 6)
+ splits: 31 ; passing aggregate (<1): 31 ; passing conductor-resolved (<1): 31 ; min H 0.8040 max H 0.8854
+ D_A(t), t=r+1..Q for A=(1, 2, 5): [0, 0, 0, 172932672870]
+ D_B(t) for B=(3, 4, 6): [0, 18344162340, 70457660460, 249317593218]
+q,r,ell,L,Q = 5 6 4 162 11  (3/2)L^r = 2.71132e+13
+ best 3 splits by conductor-resolved bound/main (cond, agg, true, H=cond/agg):
+  cond 0.02663 agg 0.02832 true 0.01580 H 0.9403 A=(1, 4) B=(2, 3, 5, 6)
+  cond 0.02682 agg 0.02814 true 0.01580 H 0.9530 A=(1, 4, 5) B=(2, 3, 6)
+  cond 0.02696 agg 0.02815 true 0.01580 H 0.9580 A=(1, 4, 6) B=(2, 3, 5)
+ worst split: cond 0.03740 agg 0.03960 true 0.01580 H 0.9445 A=(1, 2, 3, 4, 6) B=(5,)
+ splits: 31 ; passing aggregate (<1): 31 ; passing conductor-resolved (<1): 31 ; min H 0.9368 max H 0.9630
+ D_A(t), t=r+1..Q for A=(1, 2, 5): [0, 0, 0, 172932672870, 596075208714]
+ D_B(t) for B=(3, 4, 6): [0, 18344162340, 70457660460, 249317593218, 684473687478]
+q,r,ell,L,Q = 4 7 4 162 11  (3/2)L^r = 4.39234e+15
+ best 3 splits by conductor-resolved bound/main (cond, agg, true, H=cond/agg):
+  cond 0.00152 agg 0.00178 true 0.00087 H 0.8544 A=(1, 4, 6, 7) B=(2, 3, 5)
+  cond 0.00158 agg 0.00184 true 0.00087 H 0.8553 A=(1, 4, 7) B=(2, 3, 5, 6)
+  cond 0.00158 agg 0.00183 true 0.00087 H 0.8640 A=(1, 4, 5) B=(2, 3, 6, 7)
+ worst split: cond 0.00238 agg 0.00290 true 0.00087 H 0.8216 A=(1, 2, 3, 4, 5, 7) B=(6,)
+ splits: 63 ; passing aggregate (<1): 63 ; passing conductor-resolved (<1): 63 ; min H 0.7704 max H 0.8869
+ D_A(t), t=r+1..Q for A=(1, 2, 5): [0, 0, 0, 518798018610]
+ D_B(t) for B=(3, 4, 6, 7): [0, 17828497343232, 37573898121936, 99355182626358]
+support rule (q,r,ell)=(4,6,4): 252 (subset,level) pairs, 136 forced to vanish, violations: 0
+  cross terms can be nonzero only for t >= r+ell = 10 (Q = 10 )
+support rule (q,r,ell)=(5,6,4): 315 (subset,level) pairs, 136 forced to vanish, violations: 0
+  cross terms can be nonzero only for t >= r+ell = 10 (Q = 11 )
