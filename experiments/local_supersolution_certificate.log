@@ -1,0 +1,10 @@
+j= 2 classes(units)=     6  local(1)=True  rate(2)=True  rho<=0.523809524  max|u|=39 bits  build 0.0s  check 0.00s  sha256(w,u by cycle)=77a2beefd3ea5c3d0c63fe4054c1bf7133b4aacfd45974442bd926422fcf3ac2
+j= 3 classes(units)=    18  local(1)=True  rate(2)=True  rho<=0.508895985  max|u|=39 bits  build 0.0s  check 0.00s  sha256(w,u by cycle)=35ec5513bc1ffa3658acc9e30a7091666c17bb2d6d4a2efaf1d4942ab9020ab5
+j= 4 classes(units)=    54  local(1)=True  rate(2)=True  rho<=0.504655451  max|u|=39 bits  build 0.0s  check 0.00s  sha256(w,u by cycle)=3fd0e6f7ee1cae3cd3de88747bd906d3eb37f4314d4abe14b5b6a4a49ac9d207
+j= 5 classes(units)=   162  local(1)=True  rate(2)=True  rho<=0.503291699  max|u|=39 bits  build 0.0s  check 0.00s  sha256(w,u by cycle)=c6d9154e1cbb2da61ca915ec4b2a70f5aa334a3b96c998154b096e75f9f7508f
+j= 6 classes(units)=   486  local(1)=True  rate(2)=True  rho<=0.501410545  max|u|=39 bits  build 0.0s  check 0.00s  sha256(w,u by cycle)=f486a999b8530b7b867a71a5ce55c1edc44c318d97809f1914647c17b91ac655
+j= 7 classes(units)=  1458  local(1)=True  rate(2)=True  rho<=0.500723908  max|u|=39 bits  build 0.1s  check 0.00s  sha256(w,u by cycle)=0ded946e2349872819df9d34b0dc701fe5fd9e0555c2f2fe0654bef5efc745d0
+j= 8 classes(units)=  4374  local(1)=True  rate(2)=True  rho<=0.500565759  max|u|=39 bits  build 0.2s  check 0.00s  sha256(w,u by cycle)=f9b4e37a70d25cfe47f2c73837670a21545c750ea059bb0d1861ae78605d8e5d
+j= 9 classes(units)= 13122  local(1)=True  rate(2)=True  rho<=0.500526732  max|u|=39 bits  build 0.8s  check 0.01s  sha256(w,u by cycle)=3a6d2eb5907411a306cc08d83aea2c7679c26f824a47bf2a7dc825ce214821fb
+j=10 classes(units)= 39366  local(1)=True  rate(2)=True  rho<=0.500224671  max|u|=39 bits  build 2.5s  check 0.02s  sha256(w,u by cycle)=5c45570a9dec01e2fc94607d78e74df7e6c490b4475b3d1ec233db99caa7aef4
+j=11 classes(units)=118098  local(1)=True  rate(2)=True  rho<=0.500210795  max|u|=39 bits  build 8.4s  check 0.08s  sha256(w,u by cycle)=3488c0f630eb60400a408e47ee7bbf5a00ca9f0217a066275da381767ca7cc31
