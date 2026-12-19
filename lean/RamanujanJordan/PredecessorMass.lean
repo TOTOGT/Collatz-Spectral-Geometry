@@ -14,7 +14,7 @@ bounds the fibre sum (`fibre_sum_le`).  Then the two class lemmas `hR3`, `hR9`.
 
 namespace RamanujanJordan.PredecessorMass
 
-open RamanujanJordan.CollatzTower RamanujanJordan.MassStep
+open RamanujanJordan.CollatzTower RamanujanJordan.MassStep RamanujanJordan.HalvingTower
 
 theorem A_symm (m : ℕ) (x : X m) : (A m).symm x = 2 * x := rfl
 
