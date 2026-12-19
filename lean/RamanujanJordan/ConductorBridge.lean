@@ -25,7 +25,7 @@ theorem gaussTwisted_eq_Ssum (j : ℕ) (hj : 1 ≤ j) (θ : DirichletCharacter �
     have hc : IsCoprime (r : ℤ) (((3 ^ j : ℕ)) : ℤ) := Nat.isCoprime_iff_coprime.mpr h.symm
     have h2 := θ.primitiveCharacter_apply_of_isCoprime hc
     rw [Int.cast_natCast, Int.cast_natCast] at h2
-    rw [h2]
+    simp only [h2]
   · have h3 : 3 ∣ r := by
       by_contra hh
       exact h ((coprime_pow_three_iff j hj r).mpr hh)
