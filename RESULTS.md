@@ -85,3 +85,5 @@ Appended; earlier sections are unchanged. Status vocabulary as above. KERNEL her
 | COLSTAT:lambda-equals-half | lambda = 1/2 | CONJECTURE (open); the proved window is 1/2 <= lambda <= 11/21 |
 
 Collatz.JordanWitness and Collatz.CollatzMap built in CI runs #44 and #47 (compile only; no axiom-audit line read for them). Nothing in this addendum says anything about the convergence of any individual 3x+1 trajectory.
+
+Correction 2026-12-19 (run #48): the row COLSTAT:probes-j5-j7 above stays as written at the time. In CI run #48 (id 50518796651, commit 41e2a71) LocalProbeJ5, J6 and J7 did NOT compile: maximum recursion depth in both decide lines, no axiom report. J3, J4 and Submultiplicative were axiom-clean in the same run. See slu/slu-records-lean-ci-run48-2026-12-19.jsonl.
