@@ -44,7 +44,7 @@ theorem δ3_six (c : ℕ) : (δm 3)^[6] (c % 3) = c % 3 := by
   rw [δm_iter 3 6 (c % 3) (Nat.mod_lt _ (by norm_num))]
   omega
 
-def w9 : ℕ → ℝ
+noncomputable def w9 : ℕ → ℝ
   | 1 => 8
   | 2 => 16
   | 4 => 11
@@ -53,21 +53,21 @@ def w9 : ℕ → ℝ
   | 8 => 22
   | _ => 0
 
-def H9 : ℕ → ℝ
+noncomputable def H9 : ℕ → ℝ
   | 2 => 11
   | 8 => 22
   | _ => 0
 
-def R1 : ℕ → ℝ
+noncomputable def R1 : ℕ → ℝ
   | 2 => 1 / 3
   | 8 => 2 / 3
   | _ => 0
 
-def R0 : ℕ → ℝ
+noncomputable def R0 : ℕ → ℝ
   | 2 => 1
   | _ => 0
 
-def u1 : ℕ → ℝ
+noncomputable def u1 : ℕ → ℝ
   | 1 => 1 / 3
   | 2 => 2 / 3
   | _ => 0
