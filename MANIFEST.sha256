@@ -1,4 +1,4 @@
-26552d2be6a3564f543ade7890d741942a7e2461bd093fb3bd2b1ab5aaef9307  ./.github/workflows/lean-verify.yml
+56cfed2cfd9c47e4fe0cf6473eecdb317d434fe67dfc91687f26114d00541e69  ./.github/workflows/lean-verify.yml
 51125130e7d44ca4c52da143cc7b5e5096d14d47fea849041f4a624b8378acde  ./.github/workflows/pages.yml
 ec46a21af521d26bb9549ef9173b2bed093b87fafba5c947c3b29d4f70eec925  ./.gitignore
 4e918105d91ce57a50722d7b0fa206a3010619eb243aab4f8bed8f1db7b54134  ./CHANGELOG.md
@@ -225,10 +225,11 @@ cedfd4000c16cd60770d7aead6e1acd9c6aa1a16e33da3229d706c6a1f226423  ./lean/Ramanuj
 bfce91763af0b2632444cf3a95625478b77c795fa72f1716c821ac2d613a460a  ./lean/RamanujanJordan/RamanujanSumPrimePower.lean
 9d106b500227a07670da42736e22254b95a134297afcc1c73a1be6d11d4a3fed  ./lean/RamanujanJordan/ResonantChain.lean
 8e90bbcc2d12750580756e70dfc823285d832fff8c452f8a778979a2dcdd3a5e  ./lean/RamanujanJordan/StationaryEnergy.lean
+e6c9936b422b9478072c2e7e85c7fad3c126dd6157e2c84af116132d57dc94d4  ./lean/RamanujanJordan/StationaryTower.lean
 5e7fd1cef5ace62d549bb940d6e65c41adb693b1e992394ea72736d58cc07354  ./lean/RamanujanJordan/StationaryUnique.lean
 62b52d772e89cb685f8ae32a2c95f95a7cec2cf15f86fe12d9a20045b72d67b7  ./lean/RamanujanJordan/TernaryFibres.lean
 be88ed3c67e702c6dcb905afb303d051ef43165e744b8bf7d8df99d7983f1dba  ./lean/RamanujanJordan/UnrollRecursion.lean
-f36ed0e5a1e92e3609d1e3868da93510505c6e16bbadc109a50f54b61dffe973  ./lean/ci/lakefile.toml
+24deb3915c8400bdd7acdffa588049fb35175e955abab0886c60b447477b953a  ./lean/ci/lakefile.toml
 2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e  ./lean/ci/lean-toolchain
 6dee2f88f7b54c16a5eb24daea6e29d2dc9fca800a0804e3cc2df63d48baee42  ./mathematics/arithmetic/COLLATZ-460-AUDIT-2026-12-14.md
 cf27226aa099ca2cf3be331594c3bc6a65a531cfa473cba3a24dd3d68703a93f  ./mathematics/arithmetic/COLLATZ-CONTINUATIONS-AUDIT-2026-12-14.md
@@ -298,6 +299,7 @@ ecde08e67412ead3d8379096269d3a9b865928920f6afc51a76d357d3186a996  ./slu/slu-reco
 9936546a7416700a91f0debe0e09f3a7b613599fbfcaa2b83f8988941943b00f  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-19b.jsonl
 d2fcc9f193d2bbc642be98306a61408778228f0acf413262ca522d90afbf3775  ./slu/slu-records-collatz-ramanujan-jordan-2026-12-19c.jsonl
 2d8f122c93c4f905f0a6b08f67072aff8e310beb04f3f17de3e61e442f8e6970  ./slu/slu-records-collatz-stationary-contraction-2026-12-19.jsonl
+b8bde6126d5f5419b33d7968999e43db9d6989e1964ac9d4355edc3e467c7a95  ./slu/slu-records-collatz-stationary-tower-2026-12-19.jsonl
 a36379b783e34ba81f02906b1c2b67e897e3458d7b5fc8e1f9e3823c66871fa8  ./slu/slu-records-collatz-stationary-uniqueness-2026-12-19.jsonl
 3184adfe913c39ef6873098cb83955c1951a705557fbf3d8f08ff7ec5107d71d  ./slu/slu-records-external-abc-lean-2026-12-19.jsonl
 5339c931f11483f954890dbbd763d480faa468e4e82d5bca6b839f9110b98c98  ./slu/slu-records-harmonic-2026-12-18.jsonl
