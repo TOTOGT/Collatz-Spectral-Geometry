@@ -161,3 +161,12 @@ Records: `slu/slu-records-collatz-phase-viii-b-2026-12-19.jsonl`. Earlier estima
 - Class-level recursion: reproduced the relayed integer certificates for j=2..11 exactly (R = 5238096 ... 5002108) and, independently, exact-fraction supersolutions for j=2..4. The induction from supersolution to stationary-mass bound was derived independently (see SLU record) and is a paper argument.
 - New rigorous lower bound: M_a >= M_{a-1}/2, hence M_a >= (4/3)2^-a. Combined with the certificates, M_a lies between (4/3)2^-a and C_11 (0.5002108)^a. That the true base is exactly 1/2 (lim rho_j = 1/2) is NOT proved.
 - No claim about Collatz orbits, density, or convergence follows.
+
+## 2026-12-19 (Phase VIII-D): submultiplicativity of the stationary maximum, existence of the exponential rate
+
+Records: `slu/slu-records-collatz-phase-viii-d-2026-12-19.jsonl`.
+
+- Audit of the relayed claim M_{a+b} <= M_a M_b: the claim holds. Independent derivation: the one-level unrolling kernel K has row sum pi_1(x mod 3); the b-fold composition has total weight pi_b(x mod 3^b) (the terminal boundary is the level-a stationary law), so pi_{a+b}(x) <= M_a pi_b(x mod 3^b) <= M_a M_b. Checked pointwise numerically for a+b <= 10 with 0 violations.
+- With Fekete's lemma, lambda = lim M_a^(1/a) exists and equals inf M_a^(1/a). With M_a >= (4/3)2^-a and the j=11 integer certificate, 1/2 <= lambda <= 0.5002108. lambda = 1/2 is open. 1 - sigma_a^2 <= (3969/1888) M_a gives limsup (1-sigma_a^2)^(1/a) <= lambda.
+- Not established: rho_j monotone in j or convergent to lambda; any role of recurrent branches or exceptional cycles in the excess over 1/2.
+- Lean: `FeketeRate.lean` (abstract Fekete step), blind draft. The j=2 certificate checker in Lean is still to do.

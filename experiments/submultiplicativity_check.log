@@ -1,0 +1,17 @@
+a=1 b=1  M_{a+b}=3.49206e-01  M_a M_b=4.44444e-01  ratio=0.7857  pointwise_ok=True  max pi_{a+b}/(pi_b)=0.52381 vs M_a=0.66667
+a=1 b=2  M_{a+b}=1.77651e-01  M_a M_b=2.32804e-01  ratio=0.7631  pointwise_ok=True  max pi_{a+b}/(pi_b)=0.51863 vs M_a=0.66667
+a=1 b=3  M_{a+b}=8.97350e-02  M_a M_b=1.18434e-01  ratio=0.7577  pointwise_ok=True  max pi_{a+b}/(pi_b)=0.66667 vs M_a=0.66667
+a=1 b=4  M_{a+b}=4.51760e-02  M_a M_b=5.98234e-02  ratio=0.7552  pointwise_ok=True  max pi_{a+b}/(pi_b)=0.50844 vs M_a=0.66667
+a=1 b=5  M_{a+b}=2.26708e-02  M_a M_b=3.01174e-02  ratio=0.7527  pointwise_ok=True  max pi_{a+b}/(pi_b)=0.50743 vs M_a=0.66667
+a=2 b=1  M_{a+b}=1.77651e-01  M_a M_b=2.32804e-01  ratio=0.7631  pointwise_ok=True  max pi_{a+b}/(pi_b)=0.26648 vs M_a=0.34921
+a=2 b=2  M_{a+b}=8.97350e-02  M_a M_b=1.21945e-01  ratio=0.7359  pointwise_ok=True  max pi_{a+b}/(pi_b)=0.26321 vs M_a=0.34921
+a=2 b=3  M_{a+b}=4.51760e-02  M_a M_b=6.20369e-02  ratio=0.7282  pointwise_ok=True  max pi_{a+b}/(pi_b)=0.25779 vs M_a=0.34921
+a=2 b=4  M_{a+b}=2.26708e-02  M_a M_b=3.13360e-02  ratio=0.7235  pointwise_ok=True  max pi_{a+b}/(pi_b)=0.25564 vs M_a=0.34921
+a=3 b=1  M_{a+b}=8.97350e-02  M_a M_b=1.18434e-01  ratio=0.7577  pointwise_ok=True  max pi_{a+b}/(pi_b)=0.13460 vs M_a=0.17765
+a=3 b=2  M_{a+b}=4.51760e-02  M_a M_b=6.20369e-02  ratio=0.7282  pointwise_ok=True  max pi_{a+b}/(pi_b)=0.13280 vs M_a=0.17765
+a=3 b=3  M_{a+b}=2.26708e-02  M_a M_b=3.15599e-02  ratio=0.7183  pointwise_ok=True  max pi_{a+b}/(pi_b)=0.12941 vs M_a=0.17765
+a=4 b=1  M_{a+b}=4.51760e-02  M_a M_b=5.98234e-02  ratio=0.7552  pointwise_ok=True  max pi_{a+b}/(pi_b)=0.06776 vs M_a=0.08974
+a=4 b=2  M_{a+b}=2.26708e-02  M_a M_b=3.13360e-02  ratio=0.7235  pointwise_ok=True  max pi_{a+b}/(pi_b)=0.06679 vs M_a=0.08974
+a=5 b=1  M_{a+b}=2.26708e-02  M_a M_b=3.01174e-02  ratio=0.7527  pointwise_ok=True  max pi_{a+b}/(pi_b)=0.03401 vs M_a=0.04518
+violations: 0
+M_a^(1/a): 1:0.66667 2:0.59094 3:0.56215 4:0.54732 5:0.53825 6:0.53200 7:0.52748 8:0.52407 9:0.52142 10:0.51928
