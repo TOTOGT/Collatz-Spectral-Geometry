@@ -1,6 +1,8 @@
 import Mathlib
 import RamanujanJordan.HalvingTower
 import RamanujanJordan.StationaryTower
+import RamanujanJordan.StationaryExistence
+import RamanujanJordan.Pushforward
 
 /-!
 # The Collatz tower over `ZMod (3^m)` and uniqueness of stationary laws (blind draft, never compiled)
@@ -81,5 +83,32 @@ theorem collatz_stationary_unique (m : ℕ) (p q : X m → ℝ)
     (mp : ∑ x, p x = 1) (mq : ∑ x, q x = 1) : p = q :=
   RamanujanJordan.StationaryTower.tower_unique (X := X) (fun m => ρ m) A B β ρ_A ρ_B B_factors
     (by show Subsingleton (ZMod 1); infer_instance) m p q hp hq mp mq
+
+theorem ρ_β (m : ℕ) (z : X m) : ρ m (β m z) = B m z := by
+  unfold β B
+  rw [hom_bMap (ρ m) _ _ (ρ_half m), ρ_val]
+
+/-- At every level of the Collatz tower there is a stationary weight of total mass 1 (existence by the
+finite geometric-sum lift; no series or Markov-chain theorem). -/
+theorem collatz_stationary_exists (m : ℕ) :
+    ∃ π : X m → ℝ, (∀ x, 0 ≤ π x) ∧ ∑ x, π x = 1 ∧
+      ∀ h : X m → ℝ, ∑ x, π x * ((h (A m x) + h (B m x)) / 2) = ∑ x, π x * h x :=
+  RamanujanJordan.StationaryExistence.tower_exists (X := X) (fun m => ρ m) A B β ρ_A ρ_β B_factors
+    (by show Subsingleton (ZMod 1); infer_instance) ⟨(0 : ZMod 1)⟩ m
+
+/-- Marginal consistency: the reduction of the stationary weight at level `m+1` is the stationary weight at
+level `m` (by pushforward of stationarity plus uniqueness). -/
+theorem collatz_marginal_consistency (m : ℕ) (p : X (m + 1) → ℝ) (q : X m → ℝ)
+    (hp : ∀ h : X (m + 1) → ℝ, ∑ x, p x * ((h (A (m + 1) x) + h (B (m + 1) x)) / 2) = ∑ x, p x * h x)
+    (hq : ∀ h : X m → ℝ, ∑ x, q x * ((h (A m x) + h (B m x)) / 2) = ∑ x, q x * h x)
+    (mp : ∑ x, p x = 1) (mq : ∑ x, q x = 1) :
+    ∀ z, ∑ y ∈ Finset.univ.filter (fun y => ρ m y = z), p y = q z := by
+  have spp := RamanujanJordan.Pushforward.pushforward_stat (fun y => ρ m y) (A (m + 1)) (B (m + 1))
+    (A m) (B m) (ρ_A m) (ρ_B m) p hp
+  have mpp : ∑ z, (∑ y ∈ Finset.univ.filter (fun y => ρ m y = z), p y) = 1 := by
+    rw [← mp]; exact Finset.sum_fiberwise Finset.univ (fun y => ρ m y) p
+  have := collatz_stationary_unique m _ q spp hq mpp mq
+  intro z
+  exact congrFun this z
 
 end RamanujanJordan.CollatzTower
