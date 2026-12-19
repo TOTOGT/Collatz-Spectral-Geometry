@@ -1,0 +1,32 @@
+claim 1
+ a=2 c=1 max|entry|=0
+ a=2 c=2 max|entry|=0
+ a=2 c=4 max|entry|=0
+ a=2 c=5 max|entry|=0
+ a=3 c=1 max|entry|=0
+ a=3 c=2 max|entry|=0
+ a=3 c=4 max|entry|=0
+ a=3 c=5 max|entry|=0
+ a=4 c=1 max|entry|=0
+ a=4 c=2 max|entry|=0
+ a=4 c=4 max|entry|=0
+ a=4 c=5 max|entry|=0
+ a=5 c=1 max|entry|=4.06e+32
+ a=5 c=2 max|entry|=5.68e+32
+ a=5 c=4 max|entry|=6.49e+32
+ a=5 c=5 max|entry|=6.49e+32
+claim 2
+ worst relative deviation over tau=2..7, 8 values of b: 2.3392353440661735e-15
+claim 3
+ a=1  mass(x=1 mod 3)=0.333333333  mass(x=2 mod 3)=0.666666667
+ a=2  mass(x=1 mod 3)=0.333333333  mass(x=2 mod 3)=0.666666667
+ a=3  mass(x=1 mod 3)=0.333333333  mass(x=2 mod 3)=0.666666667
+ a=4  mass(x=1 mod 3)=0.333333333  mass(x=2 mod 3)=0.666666667
+ a=5  mass(x=1 mod 3)=0.333333333  mass(x=2 mod 3)=0.666666667
+claim 4 (c=1)
+ a=1 L=2 max_r||Q'^r||_2=1.2910  max_r||Q'^r||_inf=2.0000  (Q'^L - (I-Pi) check 5.6e-17)
+ a=2 L=6 max_r||Q'^r||_2=3.5726  max_r||Q'^r||_inf=5.2381  (Q'^L - (I-Pi) check 1.8e-15)
+ a=3 L=18 max_r||Q'^r||_2=11.3424  max_r||Q'^r||_inf=16.7691  (Q'^L - (I-Pi) check 2.3e-14)
+ a=4 L=54 max_r||Q'^r||_2=50.1731  max_r||Q'^r||_inf=77.1331  (Q'^L - (I-Pi) check 3.1e-12)
+ a=5 L=162 max_r||Q'^r||_2=443.0163  max_r||Q'^r||_inf=668.7151  (Q'^L - (I-Pi) check 6.9e-09)
+ a=6 L=486 max_r||Q'^r||_2=8118.2840  max_r||Q'^r||_inf=12289.1636  (Q'^L - (I-Pi) check nan)
