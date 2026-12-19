@@ -1,4 +1,4 @@
-60e33693b9684f231cfc9f2f025b2c61ac4f4ae11ddf5b8251cf2386e303a4ee  ./.github/workflows/lean-verify.yml
+44d39006083e03bb5c4d309fd6f3283be773bf8277a5e5aed798d4ba7c821170  ./.github/workflows/lean-verify.yml
 51125130e7d44ca4c52da143cc7b5e5096d14d47fea849041f4a624b8378acde  ./.github/workflows/pages.yml
 ec46a21af521d26bb9549ef9173b2bed093b87fafba5c947c3b29d4f70eec925  ./.gitignore
 4e918105d91ce57a50722d7b0fa206a3010619eb243aab4f8bed8f1db7b54134  ./CHANGELOG.md
@@ -130,7 +130,7 @@ fa1c1006f7c8350ed0d5b610e996bafeda451bf4a8412500c05bb8013a8eb079  ./lean/BiasThe
 647c59f6db0df4ddbf1ef59839fd85b8b1b3cfe5eda59da57c5a8cf2ce179fed  ./lean/Collatz/JordanWitness.lean
 9e59a64317399bd63d427c64c2706b2748c135b9033cdff87753ea7145138734  ./lean/DECLARATIONS.md
 36afcba8b1075197ed2484de0b2342fda5779d938936d7fad31e7b6c5bcca5aa  ./lean/NodalObstruction.lean
-a9e58e2c676ebfaea15d3a1e93f5f29fa7899336f0440c6aa83199f467d80ac5  ./lean/PLAN-ramanujan-jordan.md
+5c172bcbba3e0f00db1118fd4eff1f2c90afcf2323f874b7bce95ca9d802b3f1  ./lean/PLAN-ramanujan-jordan.md
 638de573261e704cfdb6dae59a03845e0ffae53ab98a3f2db182f95a8c6134dd  ./lean/PermutationObstruction.lean
 1f50b7a036892bf85cf755f1ba67d9419497a4c97dd03d51ca0d4743c8fbaf9b  ./lean/PhaseV/ArithmeticZeroSets.lean
 b8a66d79e134940e4979d99f6219adbf12afa4db6c6f4cce65dd0db46fb44722  ./lean/PhaseV/CycleClosure.lean
@@ -140,6 +140,7 @@ e9dd4684df5c9f2136b3e63cecb41317c349d0d4617ecddbf7685c7d4744b574  ./lean/PhaseV/
 f57653df849215df7c911caf60939665f3e9c0eba9ba75d7ca97824153b3dc30  ./lean/PhaseV/RotationInvariance.lean
 b2bd827b50c8f43728c8c417f44c59a063a4a6e5f223ed042efcbf2c3fed4af6  ./lean/README.md
 4c33350eda8feb96696963a23073ae69f1b79924f169c35bb6b249686c960b13  ./lean/RamanujanJordan/CharacterOrthogonality.lean
+722d4a439b252f69eb3b8433e473915688befbefa2072abc03b182a7bad676bd  ./lean/RamanujanJordan/ConductorBridge.lean
 4a50b13ec43666d059240c7cf6aff072c6d5262495c94f3b86b54b2bf345d6b2  ./lean/RamanujanJordan/ConductorReduction.lean
 d4700c8b235e38844b3ff55541474c43b248fd47482dc88382b6f9552a0bd951  ./lean/RamanujanJordan/ConductorSelection.lean
 1d90e6c85b65882ccb8eaf48a50f2d4b69a059ea3f80b04139670707e24ed99a  ./lean/RamanujanJordan/FullSum.lean
@@ -150,7 +151,7 @@ cb54afaf60d62c52f8b942be7be3ae4b816b403a4b88999360495303f5d3321b  ./lean/Ramanuj
 5e9101cacc5553fba10bff30f54f4cc1a2ba6706aa6e7718dd294a39293db00d  ./lean/RamanujanJordan/RamanujanSum.lean
 bfce91763af0b2632444cf3a95625478b77c795fa72f1716c821ac2d613a460a  ./lean/RamanujanJordan/RamanujanSumPrimePower.lean
 9d106b500227a07670da42736e22254b95a134297afcc1c73a1be6d11d4a3fed  ./lean/RamanujanJordan/ResonantChain.lean
-67c51f1ee681d6929427ee5bdd04b50b846e60a9d5e0eab6d98c68d632ce6854  ./lean/ci/lakefile.toml
+b58880f41d8bc1ed0bb14f30682a56c0413f1afd812f4f11daa77c8c89a085da  ./lean/ci/lakefile.toml
 2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e  ./lean/ci/lean-toolchain
 6dee2f88f7b54c16a5eb24daea6e29d2dc9fca800a0804e3cc2df63d48baee42  ./mathematics/arithmetic/COLLATZ-460-AUDIT-2026-12-14.md
 cf27226aa099ca2cf3be331594c3bc6a65a531cfa473cba3a24dd3d68703a93f  ./mathematics/arithmetic/COLLATZ-CONTINUATIONS-AUDIT-2026-12-14.md
