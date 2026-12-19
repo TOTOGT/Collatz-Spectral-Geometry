@@ -32,6 +32,14 @@ theorem eq_of_two_mul_eq (n : ℕ) (x y : X n) (h : 2 * x = 2 * y) : x = y := by
     _ = (half n * 2) * y := by rw [mul_assoc]
     _ = y := by rw [mul_comm (half n) 2, half_spec, one_mul]
 
+theorem hom_two {R S : Type*} [CommRing R] [CommRing S] (f : R →+* S) : f (2 : R) = (2 : S) := by
+  rw [show (2 : R) = 1 + 1 by ring, map_add, map_one]
+  ring
+
+theorem hom_three {R S : Type*} [CommRing R] [CommRing S] (f : R →+* S) : f (3 : R) = (3 : S) := by
+  rw [show (3 : R) = 1 + 1 + 1 by ring, map_add, map_add, map_one]
+  ring
+
 theorem beta_spec (m : ℕ) (z : X m) (zh : X (m + 1)) (h : ρ m zh = z) :
     2 * β m z = 3 * zh + 1 := by
   have h1 : 3 * zh = 3 * ((z.val : ℕ) : X (m + 1)) := by
@@ -47,8 +55,9 @@ theorem beta_comm (m n : ℕ) (φ : X (m + 1) →+* X (n + 1)) (ψ : X m →+* X
   apply eq_of_two_mul_eq
   have h1 := beta_spec m z ((z.val : ℕ) : X (m + 1)) (ρ_val m z)
   have h2 : 2 * φ (β m z) = 3 * φ ((z.val : ℕ) : X (m + 1)) + 1 := by
-    have := congrArg φ h1
-    simpa using this
+    have h4 := congrArg φ h1
+    rw [map_mul, map_add, map_mul, map_one, hom_two φ, hom_three φ] at h4
+    exact h4
   have h3 := beta_spec n (ψ z) (φ ((z.val : ℕ) : X (m + 1))) (by rw [hc, ρ_val])
   rw [h2, h3]
 
@@ -119,7 +128,8 @@ theorem cond_bound (a : ℕ) : ∀ (b : ℕ) (x : X (a + b)),
       rw [pred_mass b (piLaw (b + 1)) (piLaw b) (piLaw_stat _) (piLaw_stat _)
         (piLaw_mass _) (piLaw_mass _) (red a (b + 1) x), A_symm] at hq
       have hf := fibre_le a b ih x
-      have hred : red a (b + 1) (2 * x) = 2 * red a (b + 1) x := by simp
+      have hred : red a (b + 1) (2 * x) = 2 * red a (b + 1) x := by
+        rw [map_mul, hom_two (red a (b + 1))]
       rw [hred]
       exact arith_step _ _ _ _ _ _ _ hq hp hf
     intro x

@@ -241,7 +241,7 @@ bfce91763af0b2632444cf3a95625478b77c795fa72f1716c821ac2d613a460a  ./lean/Ramanuj
 58f42b2122ac0dc78048a9d3cf8741a89b3af8f6699169592ce4042de92ca615  ./lean/RamanujanJordan/StationaryMassBound.lean
 e6c9936b422b9478072c2e7e85c7fad3c126dd6157e2c84af116132d57dc94d4  ./lean/RamanujanJordan/StationaryTower.lean
 5e7fd1cef5ace62d549bb940d6e65c41adb693b1e992394ea72736d58cc07354  ./lean/RamanujanJordan/StationaryUnique.lean
-055afc4a3710f626c65173af217f4b0e9c0fbb362287617d8454ad1e6023d01d  ./lean/RamanujanJordan/Submultiplicative.lean
+e3eaa80c073df1443deeb4d4bdf7c8c40afa3ab977ba3ec4cdea6983606649c8  ./lean/RamanujanJordan/Submultiplicative.lean
 62b52d772e89cb685f8ae32a2c95f95a7cec2cf15f86fe12d9a20045b72d67b7  ./lean/RamanujanJordan/TernaryFibres.lean
 be88ed3c67e702c6dcb905afb303d051ef43165e744b8bf7d8df99d7983f1dba  ./lean/RamanujanJordan/UnrollRecursion.lean
 7b4262bfe9361523d70f95507ef84394b668ae6ec289b2e100b078118de80901  ./lean/ci/lakefile.toml
@@ -360,6 +360,7 @@ cf062ea678170e5e8df88382b0cdf5c660ad0a70c3b07550e7f89934b9331fe9  ./slu/slu-reco
 737750c9d79850ff81f51ad2d35994c4a58f3a5428468cb94afe273517710250  ./slu/slu-records-lean-ci-run42-2026-12-19.jsonl
 73e3f5b227d87ea63a0202510c1cbc94d029aad59116bbb185a2dbd754a46842  ./slu/slu-records-lean-ci-run43-2026-12-19.jsonl
 c78f8a445bf0388327442f0595befdd92e4bf59bc3305b1489de3883d794d858  ./slu/slu-records-lean-ci-run44-2026-12-19.jsonl
+49279efa2b9c673a0ca22f299eb27929280178c7bf22b6c89d12fc08670cd83d  ./slu/slu-records-lean-ci-run45-2026-12-19.jsonl
 573aec3c02389d2392981fed06b5b71d1e8e8654f6cb0e2d82ff092f222b19de  ./slu/slu-records-lean-ci-run8-ramanujan-drafts-2026-12-18.jsonl
 0df2d6985ccf5eef09aaec0e70551fe733488919a99f30cac1a84d1bf2c9a813  ./slu/slu-records-lean-kernel-receipt-5-collatz-modules-2026-12-18.jsonl
 9d5e5f029c035a47f76d54513534321b39f1c607b0b4f14dcaddf40c3339bb33  ./slu/slu-records-nodal-heat-corrections-2026-12-19.jsonl
