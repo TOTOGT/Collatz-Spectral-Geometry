@@ -19,4 +19,12 @@ def ConductorSelectionStatement : Prop :=
   ∀ (j : ℕ) (θ : DirichletCharacter ℂ (3 ^ j)) (f : ℕ) (n : ℤ),
     1 ≤ j → 1 ≤ f → f ≤ j → θ.conductor = 3 ^ f →
       (gaussTwisted j θ n ≠ 0 ↔ ((3 : ℤ) ^ (j - f) ∣ n ∧ ¬ ((3 : ℤ) ^ (j - f + 1) ∣ n)))
+/-- Statement only, not proved (GPT's stronger form, 2026-12-18): exact magnitude. For conductor 3^f, 1 <= f <= j: if v_3(n) = j - f then |G_j(theta,n)|^2 = 3^(2j-f), otherwise G_j(theta,n) = 0.
+The selection rule above follows from this. Hand derivation: reduction to the primitive character mod 3^f (factor 3^(j-f) from the lifts, zero unless 3^(j-f) | n), then the primitive shift identity kills non-unit frequencies and the compiled Gauss-norm theorem gives |G_f|^2 = 3^f. -/
+def ConductorMagnitudeStatement : Prop :=
+  ∀ (j : ℕ) (θ : DirichletCharacter ℂ (3 ^ j)) (f : ℕ) (n : ℤ),
+    1 ≤ j → 1 ≤ f → f ≤ j → θ.conductor = 3 ^ f →
+      (((3 : ℤ) ^ (j - f) ∣ n ∧ ¬ ((3 : ℤ) ^ (j - f + 1) ∣ n)) →
+        Complex.normSq (gaussTwisted j θ n) = (3 : ℝ) ^ (2 * j - f)) ∧
+      (¬ ((3 : ℤ) ^ (j - f) ∣ n ∧ ¬ ((3 : ℤ) ^ (j - f + 1) ∣ n)) → gaussTwisted j θ n = 0)
 end RamanujanJordan
