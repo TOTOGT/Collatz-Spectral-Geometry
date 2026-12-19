@@ -178,3 +178,10 @@ Records: `slu/slu-records-collatz-phase-viii-e-2026-12-19.jsonl`.
 - CI run #32 (e8d6577): FeketeRate failed to compile (signature mismatch for `lim_le_div`) and its conclusion was false at n=0 (counterexample M_n = 2^n); both recorded, statement repaired to n >= 1. Untested.
 - Relayed sandwich lambda <= rho_j <= M_j^(1/j): steps re-derived (F_j^k 1 <= pi_k, then w = sum r^-k F_j^k 1 with F_j subadditive and positively homogeneous) and checked numerically for j=2..7. So rho_j -> lambda. Monotonicity of rho_j in j is open. lambda = 1/2 is still open. Hand derivation pending independent audit.
 - j=2: exact eigenvector (8,16,11,4,2,22), F_2 w = (11/21) w. Lean drafts Certificate2 and CertificateWeights added, never compiled.
+
+## 2026-12-19 (Phase VIII-F): CI #33 receipts, monotone class rates
+
+Records: `slu/slu-records-collatz-phase-viii-f-2026-12-19.jsonl`.
+
+- CI #33 (bf108c9): FeketeRate, Certificate2 and CertificateWeights compiled; draft audit CLEAN (2, 2, 1 theorems), no errors. Abstract/finite statements only.
+- Monotonicity rho_{j+1} <= rho_j: the lifted supersolution argument re-derived; at the finer level the max over lifts collapses to the class itself, which is one of the lifts the coarser operator maximizes over. Numerics: pointwise inequality holds on random vectors j=2..6. Hence 1/2 <= lambda <= rho_{j+1} <= rho_j <= M_j^(1/j) (hand derivation pending audit). Strict decrease: open (sketch only). lambda = 1/2: open.

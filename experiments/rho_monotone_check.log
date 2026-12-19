@@ -1,0 +1,6 @@
+j=2  max over 20 random w of [F_{j+1}(lift w)-lift(F_j w)] = -6.133e-05 (<=0 expected)  rho_j~0.523810
+j=3  max over 20 random w of [F_{j+1}(lift w)-lift(F_j w)] = -2.786e-06 (<=0 expected)  rho_j~0.508896
+j=4  max over 20 random w of [F_{j+1}(lift w)-lift(F_j w)] = -4.358e-07 (<=0 expected)  rho_j~0.504655
+j=5  max over 20 random w of [F_{j+1}(lift w)-lift(F_j w)] = -1.761e-09 (<=0 expected)  rho_j~0.503292
+j=6  max over 20 random w of [F_{j+1}(lift w)-lift(F_j w)] = -7.383e-10 (<=0 expected)  rho_j~0.501411
+rho_j decreasing: True
