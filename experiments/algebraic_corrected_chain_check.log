@@ -1,0 +1,23 @@
+a=2 c=1: tower checks 8, mismatches 0
+a=2 c=3: tower checks 8, mismatches 0
+a=2 c=0: tower checks 8, mismatches 0
+a=3 c=1: tower checks 26, mismatches 0
+a=3 c=3: tower checks 26, mismatches 0
+a=3 c=9: tower checks 26, mismatches 0
+a=3 c=27: tower checks 26, mismatches 0
+a=3 c=0: tower checks 26, mismatches 0
+a=3 c=-3: tower checks 26, mismatches 0
+a=3 c=5: tower checks 26, mismatches 0
+a=4 c=1: tower checks 80, mismatches 0
+a=4 c=3: tower checks 80, mismatches 0
+a=4 c=9: tower checks 80, mismatches 0
+a=4 c=27: tower checks 80, mismatches 0
+a=4 c=0: tower checks 80, mismatches 0
+a=4 c=5: tower checks 80, mismatches 0
+a=4 c=18: tower checks 80, mismatches 0
+a=4 c=-9: tower checks 80, mismatches 0
+a=5 c=1: tower checks 242, mismatches 0
+a=5 c=3: tower checks 242, mismatches 0
+a=5 c=9: tower checks 242, mismatches 0
+a=5 c=0: tower checks 242, mismatches 0
+total mismatches 0
