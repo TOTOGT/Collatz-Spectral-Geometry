@@ -1,0 +1,102 @@
+import Mathlib
+
+/-!
+# Residue arithmetic for the stationary-mass recursion (blind draft, never compiled)
+
+Pure arithmetic on natural-number residues; no stationary law appears.  `δm m c = 2c mod m` is the class dynamics
+(doubling).  Three finite inequalities feed `ClassUnroll.class_unroll_bound`:
+
+* `cert_mod3` (level 0 → 1): `R(c) = [c = 2]` on classes mod 3 gives the level-1 law `(0, 1/3, 2/3)`.
+* `cert_mod9_base` (level 1 → 2): `R = (c=2 ↦ 1/3, c=8 ↦ 2/3)` gives `π_2 ≤ w9 / 63`
+  (`w9 = (0,8,16,0,11,4,0,2,22)`, i.e. exactly the level-2 stationary law times 63).
+* `cert_mod9_step` (level n ≥ 2 → n+1): `R = H9 = (c=2 ↦ 11, c=8 ↦ 22)` gives
+  `(Σ_{k<6} 2^-(k+1) H9(δ^k c)) / (1 - 2^-6) ≤ (11/21) w9 c` for every class `c < 9`.  This is the
+  supersolution inequality `F_2 w ≤ (11/21) w` of `Certificate2` / `CertificateWeights`, re-derived here from the
+  recursion shape instead of the table.
+
+NOT formalized here: any link to the Collatz tower (see `ClassUnroll` for the abstract unroll, `CollatzTower` for
+the tower).
+-/
+
+namespace RamanujanJordan.MassStep
+
+def δm (m c : ℕ) : ℕ := (2 * c) % m
+
+theorem δm_iter (m k c : ℕ) : (δm m)^[k] c = (2 ^ k * c) % m := by
+  induction k generalizing c with
+  | zero => simp
+  | succ k ih =>
+    rw [Function.iterate_succ_apply, ih]
+    unfold δm
+    rw [Nat.mul_mod, Nat.mod_mod, ← Nat.mul_mod]
+    rw [pow_succ]
+    congr 1
+    ring
+
+theorem δ9_six (c : ℕ) : (δm 9)^[6] (c % 9) = c % 9 := by
+  rw [δm_iter]
+  omega
+
+theorem δ3_six (c : ℕ) : (δm 3)^[6] (c % 3) = c % 3 := by
+  rw [δm_iter]
+  omega
+
+def w9 : ℕ → ℝ
+  | 1 => 8
+  | 2 => 16
+  | 4 => 11
+  | 5 => 4
+  | 7 => 2
+  | 8 => 22
+  | _ => 0
+
+def H9 : ℕ → ℝ
+  | 2 => 11
+  | 8 => 22
+  | _ => 0
+
+def R1 : ℕ → ℝ
+  | 2 => 1 / 3
+  | 8 => 2 / 3
+  | _ => 0
+
+def R0 : ℕ → ℝ
+  | 2 => 1
+  | _ => 0
+
+def u1 : ℕ → ℝ
+  | 1 => 1 / 3
+  | 2 => 2 / 3
+  | _ => 0
+
+theorem cert_mod3 (c : ℕ) (hc : c < 3) :
+    (∑ k ∈ Finset.range 6, (1 / 2 : ℝ) ^ (k + 1) * R0 ((δm 3)^[k] c)) / (1 - (1 / 2 : ℝ) ^ 6)
+      ≤ u1 c := by
+  interval_cases c <;>
+    simp only [Finset.sum_range_succ, Finset.sum_range_zero, δm_iter] <;>
+    norm_num [R0, u1]
+
+theorem cert_mod9_base (c : ℕ) (hc : c < 9) :
+    (∑ k ∈ Finset.range 6, (1 / 2 : ℝ) ^ (k + 1) * R1 ((δm 9)^[k] c)) / (1 - (1 / 2 : ℝ) ^ 6)
+      ≤ w9 c / 63 := by
+  interval_cases c <;>
+    simp only [Finset.sum_range_succ, Finset.sum_range_zero, δm_iter] <;>
+    norm_num [R1, w9]
+
+theorem cert_mod9_step (c : ℕ) (hc : c < 9) :
+    (∑ k ∈ Finset.range 6, (1 / 2 : ℝ) ^ (k + 1) * H9 ((δm 9)^[k] c)) / (1 - (1 / 2 : ℝ) ^ 6)
+      ≤ (11 / 21) * w9 c := by
+  interval_cases c <;>
+    simp only [Finset.sum_range_succ, Finset.sum_range_zero, δm_iter] <;>
+    norm_num [H9, w9]
+
+/-- Which class of the predecessor `z` (mod 3) a class `c` (mod 9) of `x` can come from: `3 z + 1 ≡ 2 x (mod 9)`. -/
+theorem pred_class (c v : ℕ) (h : (2 * c) % 9 = (3 * v + 1) % 9) :
+    (c % 9 = 2 ∧ v % 3 = 1) ∨ (c % 9 = 5 ∧ v % 3 = 0) ∨ (c % 9 = 8 ∧ v % 3 = 2) := by
+  omega
+
+theorem w9_le_G (v : ℕ) (hv : v < 9) :
+    w9 v ≤ (if v % 3 = 1 then 11 else if v % 3 = 2 then 22 else 0) := by
+  interval_cases v <;> norm_num [w9]
+
+end RamanujanJordan.MassStep

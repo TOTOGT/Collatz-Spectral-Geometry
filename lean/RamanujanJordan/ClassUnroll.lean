@@ -50,7 +50,7 @@ theorem class_unroll_bound {X K : Type*} [Fintype X] [DecidableEq X]
     (p r : X → ℝ) (d : X → X) (κ : X → K) (δ : K → K) (R : K → ℝ)
     (hrec : ∀ x, p x = p (d x) / 2 + r x / 2)
     (hκ : ∀ x, κ (d x) = δ (κ x))
-    (hper : ∀ k0, δ^[6] k0 = k0)
+    (hper : ∀ x, δ^[6] (κ x) = κ x)
     (hr : ∀ x, r x ≤ R (κ x)) (x : X) :
     p x ≤ (∑ k ∈ Finset.range 6, (1 / 2 : ℝ) ^ (k + 1) * R (δ^[k] (κ x)))
             / (1 - (1 / 2 : ℝ) ^ 6) := by
@@ -67,7 +67,8 @@ theorem class_unroll_bound {X K : Type*} [Fintype X] [DecidableEq X]
     have := hr (d^[k] y)
     rwa [iter_class d κ δ hκ k y, hyc] at this
   have hcls : κ (d^[6] y) = κ x := by
-    rw [iter_class d κ δ hκ 6 y, hyc, hper]
+    rw [iter_class d κ δ hκ 6 y, hyc]
+    exact hper x
   have htail : p (d^[6] y) ≤ p y :=
     hmax _ (Finset.mem_filter.mpr ⟨Finset.mem_univ _, hcls⟩)
   have hpx : p x ≤ p y := hmax x (Finset.mem_filter.mpr ⟨Finset.mem_univ _, rfl⟩)
