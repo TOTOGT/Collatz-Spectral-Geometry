@@ -152,3 +152,12 @@ Audit of the relayed argument that sigma_a -> 1. Evidence statuses are kept sepa
 - Corrected: Var_pi(f) >= 236/3969 for all a>=2 (f=1 on z=3 mod 9, f=0 on states 1 mod 3), hence 1 - sigma_a^2 <= 12.61 (2/3)^a. So sigma_a -> 1: the one-step contraction on mean-zero L2(pi_a) is not uniform in a. This is a statement about the operator, not about Collatz orbits.
 - Open: M_a <= C 2^-a (numerically M_a 2^a -> about 1.46); a 2^-a rate for 1 - sigma_a^2 (observed about 0.04 2^-a); sup_a ||P^a|| < 1 (observed about 0.83 for a=4..7). The digit function is not the extremizer (|corr| <= 0.4) and its bound is loose by about 100x at a=7.
 - Lean: `lean/RamanujanJordan/StationaryEnergy.lean` is a blind draft, never compiled. It formalizes abstract pieces only.
+
+## 2026-12-19 (Phase VIII-B/C): exact digit loss, 40/63, class-level certificates, lower bound 1/2
+
+Records: `slu/slu-records-collatz-phase-viii-b-2026-12-19.jsonl`. Earlier estimates ((3/4)M_a, (2/3)^a, the false pi(5 mod 9)>=1/6) remain as superseded history in the previous addendum and records.
+
+- Re-derived by hand and checked a=2..10: the digit witness loss is exactly pi(x*)/4, pi(x*)<=M_a/2, M_a<=(40/63)M_{a-1}, so 1-sigma_a^2 <= (3969/1888) M_a.
+- Class-level recursion: reproduced the relayed integer certificates for j=2..11 exactly (R = 5238096 ... 5002108) and, independently, exact-fraction supersolutions for j=2..4. The induction from supersolution to stationary-mass bound was derived independently (see SLU record) and is a paper argument.
+- New rigorous lower bound: M_a >= M_{a-1}/2, hence M_a >= (4/3)2^-a. Combined with the certificates, M_a lies between (4/3)2^-a and C_11 (0.5002108)^a. That the true base is exactly 1/2 (lim rho_j = 1/2) is NOT proved.
+- No claim about Collatz orbits, density, or convergence follows.

@@ -1,0 +1,9 @@
+j=2  growth rate rho_j=0.523810  (max row weight 0.666667)
+j=3  growth rate rho_j=0.508896  (max row weight 0.666667)
+j=4  growth rate rho_j=0.504655  (max row weight 0.666667)
+j=5  growth rate rho_j=0.503292  (max row weight 0.666667)
+j=6  growth rate rho_j=0.501411  (max row weight 0.666667)
+j=7  growth rate rho_j=0.500724  (max row weight 0.666667)
+j=2 a=2:B/M=1.0000 a=3:B/M=1.0296 a=4:B/M=1.0677 a=5:B/M=1.1109 a=6:B/M=1.1596 a=7:B/M=1.2120 a=8:B/M=1.2676 a=9:B/M=1.3262 a=10:B/M=1.3883   valid(B>=M): True
+j=3 a=3:B/M=1.0000 a=4:B/M=1.0075 a=5:B/M=1.0184 a=6:B/M=1.0327 a=7:B/M=1.0487 a=8:B/M=1.0655 a=9:B/M=1.0831 a=10:B/M=1.1015   valid(B>=M): True
+j=4 a=4:B/M=1.0000 a=5:B/M=1.0025 a=6:B/M=1.0082 a=7:B/M=1.0152 a=8:B/M=1.0229 a=9:B/M=1.0311 a=10:B/M=1.0399   valid(B>=M): True
