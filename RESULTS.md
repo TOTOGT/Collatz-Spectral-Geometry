@@ -67,3 +67,21 @@ Hand proof (unreviewed, depends on a classical Gauss-sum fact cited from memory)
 
 ## Reconciliation addendum 2026-12-18 (baseline 8a0e03d, CI run #6)
 Supersedes earlier lines in this file where they disagree: (1) The block-size pattern is no longer only a conjecture: hand proof PROVED_INFORMAL_UNCHECKED, with exact checks a<=4 (23 cases, 0 mismatches), mod-p checks a=5, and 13 Riesz-projector checks. (2) The Gauss-sum input is no longer "cited from memory": a self-contained proof is in the Ramanujan chapter (also unreviewed). (3) Diagonalizable iff a=1 or 3 not dividing c (a=1 has distinct eigenvalues 2,1,-1). (4) Lean: run #6 built all 10 draft modules incl. RamanujanJordan.CharacterOrthogonality (compiled, no axiom audit receipt yet); 21 gated theorems axiom-clean (kernel-accepted, statement correspondence NOT reviewed). Modules PrimePowerFibres, RamanujanSum, PrimitiveGaussSum: untested drafts. Nothing in the Ramanujan/Jordan chain is yet kernel-verified beyond two wrappers of Mathlib lemmas.
+
+## Phase IX addendum 2026-12-19 (stationary laws on the ternary tower and the exponential rate)
+Appended; earlier sections are unchanged. Status vocabulary as above. KERNEL here means: compiled in the named public CI run with a clean axiom-audit line, recorded as a compile receipt in `slu/`; it says nothing about independent review, and statement-correspondence by a second reader has not been done for any row. M_a is the maximum of the stationary law pi_a of the chain P f(x) = (f(x/2) + f((3x+1)/2))/2 on Z/3^a.
+
+| Id | Statement | Status |
+|---|---|---|
+| COLSTAT:existence-uniqueness-marginals | existence and uniqueness of the stationary law on every Z/3^a, and consistency of its marginals across levels | PROVED-HAND; KERNEL (runs #36, #37, #39, #40; ids COLCI:run-50501783675-*, run-50502317085-*, run-50503558359-*, run-50504609085-*) |
+| COLSTAT:mass-bound | M_(n+2) <= (22/63)(11/21)^n for n >= 0 | PROVED-HAND; KERNEL (run #43, commit 71cd0a3, StationaryMassBound; COLCI:run-50508400383-*) |
+| COLSTAT:lower-step-and-window | M_(a+1) >= M_a / 2, hence (1/2)^a <= M_a; rate window (1/2)^a <= M_a <= (22/63)(11/21)^(a-2) | PROVED-HAND; KERNEL (run #44, commit afd9ff3, RateSandwich, 12 declarations) |
+| COLSTAT:submultiplicativity | M_(a+b) <= M_a M_b | PROVED-HAND; KERNEL (run #47, commit 625a496, Submultiplicative, 15 declarations; failed to compile in runs #45 and #46 on two simplification errors, kept as history records) |
+| COLSTAT:rate-limit-exists | lambda = lim M_a^(1/a) exists and 1/2 <= lambda <= 11/21 | PROVED-HAND; KERNEL (same run, theorem rate_limit, via the abstract Fekete lemma in FeketeRate) |
+| COLSTAT:local-comparison-principle | local inequality 2u(c) >= u(2c) + R_w(c) on a closed orbit gives F w <= u; certificates are checked by exact linear-size integer inequalities | PROVED-HAND; KERNEL (LocalCertificate, 7 declarations, runs #46 and #47) |
+| COLSTAT:finite-checks-j3-j4 | the two local inequalities for the Python integer vectors at j = 3 (27 classes, rate 0.508895985) and j = 4 (81 classes, rate 0.504655451), by decide | KERNEL (LocalProbeJ3, LocalProbeJ4, run #47): finite arithmetic only, not linked to the stationary laws |
+| COLSTAT:certificates-j2-j11 | exact-integer local certificates, rates 0.523809524 (j=2), 0.508895985, 0.504655451, 0.503291699, 0.501410545, 0.500723908, 0.500565759, 0.500526732, 0.500224671, 0.500210795 (j=11, 118,098 unit classes) | COMPUTED (exact integers, experiments/local_supersolution_certificate.py); for j > 2 the step from the certificate to a bound on M_a in the tower is NOT formalized and its hand derivation is unreviewed |
+| COLSTAT:probes-j5-j7 | Lean cost probes for j = 5, 6, 7 | Lean draft UNTESTED (written 2026-12-19, awaiting CI) |
+| COLSTAT:lambda-equals-half | lambda = 1/2 | CONJECTURE (open); the proved window is 1/2 <= lambda <= 11/21 |
+
+Collatz.JordanWitness and Collatz.CollatzMap built in CI runs #44 and #47 (compile only; no axiom-audit line read for them). Nothing in this addendum says anything about the convergence of any individual 3x+1 trajectory.

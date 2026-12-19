@@ -32,3 +32,10 @@ The 3-adic Jordan block pattern now has a hand proof (see RESULTS.md); remaining
 
 ## Reconciliation addendum 2026-12-18 (baseline 8a0e03d)
 Open now, in priority order: (1) independent review of the Jordan proof (steps 10-18); (2) Lean: modules 2-7 of lean/PLAN-ramanujan-jordan.md, the Jordan classification being the primary target; (3) odd-prime selection rule, then odd-prime Jordan classification (open on paper; Wieferich-type levels); (4) uniform obstruction to nontrivial positive cycles of primitive parity words (b=1); (5) exact checks beyond a=4; (6) statement-correspondence review of the 21 gated declarations. Closed since the older lines above: the block-size conjecture (now hand-proved, unreviewed), the units-class question for 3 not dividing c.
+
+## Phase IX update 2026-12-19
+Added to the list above; earlier items stand.
+- **The value of the exponential rate.** The limit lambda = lim M_a^(1/a) exists and 1/2 <= lambda <= 11/21 (Lean-compiled, run #47). Is lambda = 1/2? Exact computation at j = 11 gives a class-level rate 0.500210795, which would improve the upper end only after the next item.
+- **From certificates to bounds.** Formalize, for general j, the link between the class operator F_j and the stationary laws of the tower (the analogue of the j = 2 step in PredecessorMass with a maximum over unit lifts). Until then a certificate for j > 2 is arithmetic about integer vectors, not a bound on M_a.
+- **Kernel cost of large certificates.** Probes at j = 3, 4 are cheap (about 5 to 7 s each in CI); j = 5, 6, 7 are written and untested; j = 11 (118,098 classes) is unmeasured and may need partitioned checking. native_decide is excluded by project policy.
+- **Independent review** of all Phase IX statements (the Lean statements against the chain defined here, and the hand proofs of submultiplicativity and of the local comparison principle).
