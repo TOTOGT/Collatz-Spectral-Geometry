@@ -1,4 +1,4 @@
-cc5a4ffb0a2d85177235b926d5a6e0d8f8ae7a174f28f52551dfc6eea7a6a172  ./.github/workflows/lean-verify.yml
+86da0492a478eb9dd0a4e5565054c834c945cb871038e9936b88ced90d6dbc4f  ./.github/workflows/lean-verify.yml
 51125130e7d44ca4c52da143cc7b5e5096d14d47fea849041f4a624b8378acde  ./.github/workflows/pages.yml
 ec46a21af521d26bb9549ef9173b2bed093b87fafba5c947c3b29d4f70eec925  ./.gitignore
 4e918105d91ce57a50722d7b0fa206a3010619eb243aab4f8bed8f1db7b54134  ./CHANGELOG.md
@@ -203,6 +203,7 @@ b2bd827b50c8f43728c8c417f44c59a063a4a6e5f223ed042efcbf2c3fed4af6  ./lean/README.
 df472be87050a4dbaed948014541fbd52666e03977436ff0a5f73f5da0fbe319  ./lean/RamanujanJordan/CertificateWeights.lean
 4c33350eda8feb96696963a23073ae69f1b79924f169c35bb6b249686c960b13  ./lean/RamanujanJordan/CharacterOrthogonality.lean
 dfe1ae0a038aae738ba8e9c8ed658e3af14453897d4cf68196291bf7fd891fad  ./lean/RamanujanJordan/ClassInduction.lean
+4dd622d09ab52e208b4b8404cbc5e6977175fb1121a3cf0a3dabdf68bbb80f67  ./lean/RamanujanJordan/ClassUnroll.lean
 b6c31a1ebdaba89d96c4d9b52458d13168c126941a97bfdf85339db680f66863  ./lean/RamanujanJordan/CollatzTower.lean
 a9e707a889fa8c4ebf29e8aa9ba1f8bae1adc8fcdca163040092d26aeb15a161  ./lean/RamanujanJordan/ConductorBridge.lean
 559b00e66b332b5686590c825856180ffe9b76a6dcb517d3ab5478c9b6e43225  ./lean/RamanujanJordan/ConductorGauss.lean
@@ -232,7 +233,7 @@ e6c9936b422b9478072c2e7e85c7fad3c126dd6157e2c84af116132d57dc94d4  ./lean/Ramanuj
 5e7fd1cef5ace62d549bb940d6e65c41adb693b1e992394ea72736d58cc07354  ./lean/RamanujanJordan/StationaryUnique.lean
 62b52d772e89cb685f8ae32a2c95f95a7cec2cf15f86fe12d9a20045b72d67b7  ./lean/RamanujanJordan/TernaryFibres.lean
 be88ed3c67e702c6dcb905afb303d051ef43165e744b8bf7d8df99d7983f1dba  ./lean/RamanujanJordan/UnrollRecursion.lean
-270f086d7b5dc616c62e9533bd88f30aac9a770d0bcc21cc8c5fab363ffface7  ./lean/ci/lakefile.toml
+f6205e8095646ef2345614c6adef382c3d071a38da40db001fb9921022dcdb09  ./lean/ci/lakefile.toml
 2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e  ./lean/ci/lean-toolchain
 6dee2f88f7b54c16a5eb24daea6e29d2dc9fca800a0804e3cc2df63d48baee42  ./mathematics/arithmetic/COLLATZ-460-AUDIT-2026-12-14.md
 cf27226aa099ca2cf3be331594c3bc6a65a531cfa473cba3a24dd3d68703a93f  ./mathematics/arithmetic/COLLATZ-CONTINUATIONS-AUDIT-2026-12-14.md
@@ -273,6 +274,7 @@ b6217f57c80b2e5b21c33acaefcca37321e1470aef48f62636f2c2f583b97523  ./references/I
 31818c5141f726c87112f99fd8664b9bf6ed9d5e9aa438eef1790b571d858f1b  ./slu/slu-records-abc-lean-5-extras-2026-12-19.jsonl
 6f8f089f0730d4dd549d157fbe09337c808a676da8681eedcd317f7485dbbb4d  ./slu/slu-records-bias-theorem-2026-12-18.jsonl
 170745c9eab9665466a41472be222aee08e60516b7bc96b232ebdc0f75e60a84  ./slu/slu-records-bracket16-2026-12-18.jsonl
+08e1a095634767ccb8d0355fd18f28c52e822fffc354c733adaf914ac8df3ab9  ./slu/slu-records-collatz-class-unroll-2026-12-19.jsonl
 409e78387e6bea9b7d7f0352819b538806329e3295cdabd87fe7f500bddfd297  ./slu/slu-records-collatz-cubic-cancellation-2026-12-19.jsonl
 2fb5311adc7c5f8f020d95e759240d30a39574db52447e344bb7ddb446ee6738  ./slu/slu-records-collatz-jordan-units-2026-12-19.jsonl
 26c62900df20be1ec69275d9469651eef8b2c555f4e789e588d725cabff8d239  ./slu/slu-records-collatz-literature-2026-12-18.jsonl
