@@ -45,8 +45,7 @@ theorem d_pointwise {Y : Type*} [Fintype Y] [DecidableEq Y] (A : Y ≃ Y) (d : Y
     have hiff : ∀ x, (A x = z) ↔ (x = A.symm z) := fun x => A.apply_eq_iff_eq_symm_apply
     simp only [hiff]
     simp
-  rw [e1, e2] at key
-  exact key
+  simpa only [e1, e2] using key
 
 theorem tele (f : ℕ → ℝ) (n : ℕ) :
     ∑ k ∈ Finset.range n, (1/2:ℝ)^k * f k - ∑ k ∈ Finset.range n, (1/2:ℝ)^(k+1) * f (k+1)
