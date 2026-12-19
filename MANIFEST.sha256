@@ -8,6 +8,9 @@ cdac77146c847d2425a99fa9d3433017c2e9c39f4d8b808c171bc2003cbb3c88  ./OPEN-PROBLEM
 9aea6590a3bc60a24ad227ff06879187ab91fdbca9422bbf1e5559f14cc1de71  ./README.md
 43be9e52035538051b5300376db3041888aace800b3a4ff922c51581825354a8  ./RESEARCH-PROGRAMME.md
 46df2c2652161ed3f721e490af6fcc5a78a4aa6737edff639d00c8bca424e0e0  ./RESULTS.md
+7768eaa70257fc6bc803f92735cdc3b84ed9b7174b285f33e3d5db96fb3277a1  ./abc-riemann/README.md
+32c14d8281f7e953590ad05a25a9c84a17a0450b2442609cf3926711b5b96d41  ./abc-riemann/_scratch-names-input.txt
+91d933e7992f66aef0eecdd2e18b2c77d3c7c7cfda768c94f26beea5d75f1c32  ./abc-riemann/theorem-names-287.txt
 6bb8a0a27b12b932b6c12ef979cd151896c273e9e8ba90eb4a365a9020b3829c  ./certificates/bias_exact_tables.json
 d7c1c6b46cda70e9e386ae2a6d42f61a34c0bbc2a89be38e0b9cf776e6f72eef  ./certificates/exclusion_boundary_certificates.json
 542f705481bcd4730ef4c03eab0479c3e46d6fa55211d96a360686e1a79cfea9  ./counterexamples/README.md
@@ -228,6 +231,7 @@ de1d41c317203a3cccb32bf9e56d81cc1f09a56c05efdf968c9158a8c3913d8b  ./phat/tests/r
 b6217f57c80b2e5b21c33acaefcca37321e1470aef48f62636f2c2f583b97523  ./references/INVENTORY.md
 86283bcc223dca7f228a8b169e1a11c6a2dc6d393d736259581343bc2646cc49  ./slu/README.md
 73a1657beb268f797affc4232995c38e2cf721691901b24b6ee74d34920d5e15  ./slu/slu-dependency-resolution-2026-12-19.jsonl
+6fc1e15b809bdf77160de4eda40b8f757e98e61e487985e9ac52e5ef83326010  ./slu/slu-records-abc-lean-287-targets-2026-12-19.jsonl
 6f8f089f0730d4dd549d157fbe09337c808a676da8681eedcd317f7485dbbb4d  ./slu/slu-records-bias-theorem-2026-12-18.jsonl
 170745c9eab9665466a41472be222aee08e60516b7bc96b232ebdc0f75e60a84  ./slu/slu-records-bracket16-2026-12-18.jsonl
 409e78387e6bea9b7d7f0352819b538806329e3295cdabd87fe7f500bddfd297  ./slu/slu-records-collatz-cubic-cancellation-2026-12-19.jsonl
